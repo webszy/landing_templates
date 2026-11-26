@@ -4,6 +4,7 @@ import { access, cp, readFile, readdir, rm, stat } from 'node:fs/promises';
 import http from 'node:http';
 import { dirname, extname, join, relative, resolve, sep } from 'node:path';
 import { spawnSync } from 'node:child_process';
+import { pathToFileURL } from 'node:url';
 
 const appRoot = process.cwd();
 const manifest = JSON.parse(await readFile(join(appRoot, 'package.json'), 'utf8'));
@@ -59,9 +60,13 @@ if (action === 'build') {
     console.log(`PASS ${manifest.name}: script syntax and ${references} local asset/route references.`);
   }
 } else if (action === 'serve') {
+  const handleApi = manifest.config.previewApi
+    ? (await import(pathToFileURL(resolve(appRoot, manifest.config.previewApi)))).default
+    : null;
   const types = { '.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.json': 'application/json', '.svg': 'image/svg+xml', '.png': 'image/png', '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.webp': 'image/webp', '.avif': 'image/avif', '.gif': 'image/gif', '.ico': 'image/x-icon', '.woff': 'font/woff', '.woff2': 'font/woff2', '.ttf': 'font/ttf', '.mp4': 'video/mp4', '.webm': 'video/webm' };
   const server = http.createServer(async (request, response) => {
     try {
+      if (handleApi && await handleApi(request, response)) return;
       if (!['GET', 'HEAD'].includes(request.method)) {
         response.writeHead(405, { Allow: 'GET, HEAD' }).end('Static preview only.');
         return;

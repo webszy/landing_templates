@@ -1,0 +1,5 @@
+{
+  "declared:html>body>a[5][1]": {
+    "reason": "The idle sweep flags the Edit with Modulify link's will-change marker. A real pointer on both the original and the local About page produced the same hovered state: matrix(1, 0, 0, 1, 0, -2) and drop-shadow(rgba(0, 0, 0, 0.16) 0px 6px 16px). The captured CSS and outbound link are present."
+  }
+}

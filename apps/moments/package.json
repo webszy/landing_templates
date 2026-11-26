@@ -1,0 +1,14 @@
+{
+  "name": "@templates/moments",
+  "version": "1.0.0",
+  "private": true,
+  "config": {
+    "siteRoot": "targets/moments/clone",
+    "previewApi": "scripts/contact.mjs"
+  },
+  "scripts": {
+    "dev": "node ../../scripts/static-site.mjs serve",
+    "build": "node ../../scripts/static-site.mjs build",
+    "check": "node ../../scripts/static-site.mjs check"
+  }
+}

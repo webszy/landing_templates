@@ -1,0 +1,4311 @@
+{
+  "url": "https://moments-template.modulify.website/",
+  "viewport": {
+    "width": 1728,
+    "height": 982,
+    "dpr": 2
+  },
+  "mode": "CSS1Compat",
+  "discovery": {
+    "startedAt": "2026-11-25T23:11:18.380Z",
+    "endedAt": "2026-11-25T23:11:21.952Z",
+    "durationMs": 3571.9,
+    "documentHidden": false,
+    "scrollSweep": {
+      "from": 0,
+      "to": 0,
+      "steps": 6,
+      "positions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "observeMs": 1500,
+    "elementsScanned": 2142,
+    "staticCandidateCount": 1058,
+    "keyframesFound": [
+      "spin"
+    ],
+    "hoverTriggersProbed": [],
+    "marqueeSelectorsProbed": [],
+    "earlyMotionRecorder": {
+      "ran": true,
+      "durationMs": 4389.2,
+      "rowsObserved": 128,
+      "strongRows": 127
+    },
+    "runner": {
+      "kitVersion": "0.18.0",
+      "mode": "cdp-launched",
+      "chromeVersion": "Chrome/158.0.8127.37",
+      "headless": true,
+      "profile": "temp",
+      "viewport": {
+        "width": 1728,
+        "height": 982,
+        "dpr": 2,
+        "sources": {
+          "width": "target.json",
+          "height": "live.json",
+          "dpr": "live.json"
+        }
+      },
+      "rafProbe": {
+        "frames": 18,
+        "ms": 718,
+        "hz": 36,
+        "attempts": 1
+      },
+      "animProbe": {
+        "expectedPxPerSec": 100,
+        "measuredPxPerSec": 94.54
+      }
+    }
+  },
+  "behaviors": {
+    "reveal:div.absolute.left-0": {
+      "trigger": "scroll-sweep",
+      "kind": "class-toggle-or-style-mutation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(763)",
+      "hints": [
+        "class-marker",
+        "will-change:transform"
+      ],
+      "temporal": {
+        "trigger": "scroll-sweep",
+        "reason": "computed style changed during the measured scroll sweep"
+      },
+      "measured": {
+        "before": {
+          "opacity": 1,
+          "transform": "matrix(0.984561, 0.0293931, -0.0293931, 0.984561, 1843.57, 1113)",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "after": {
+          "opacity": 1,
+          "transform": "matrix(0.984561, 0.0293931, -0.0293931, 0.984561, 1875.74, 1113)",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "during": {
+          "atY": 0,
+          "snapshot": {
+            "opacity": 1,
+            "transform": "matrix(0.984561, 0.0293931, -0.0293931, 0.984561, 1845.85, 1113)",
+            "filter": "none",
+            "visibility": "visible",
+            "display": "block"
+          }
+        },
+        "changedDuringSweep": true,
+        "returnedToStart": false,
+        "maxChangedProperties": 1,
+        "sampleCount": 7,
+        "mutatedDuringSweep": true
+      }
+    },
+    "reveal:Open Slow Burn": {
+      "trigger": "scroll-sweep",
+      "kind": "class-toggle-or-style-mutation",
+      "selector": "div>main>section>div:nth-of-type(4)>div",
+      "hints": [
+        "transition-from-start-state"
+      ],
+      "temporal": {
+        "candidate": "weak",
+        "mechanism": "css-transition",
+        "durationMs": 250,
+        "delayMs": 0,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1), cubic-bezier(0.16, 1, 0.3, 1)",
+        "signals": [
+          "transition-from-start-state"
+        ],
+        "trigger": "scroll-sweep",
+        "reason": "computed style changed during the measured scroll sweep"
+      },
+      "measured": {
+        "before": {
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -105, -140)",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "after": {
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -200, -133.328)",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "during": {
+          "atY": 0,
+          "snapshot": {
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, -196.508, -133.57)",
+            "filter": "none",
+            "visibility": "visible",
+            "display": "block"
+          }
+        },
+        "changedDuringSweep": true,
+        "returnedToStart": false,
+        "maxChangedProperties": 1,
+        "sampleCount": 7,
+        "mutatedDuringSweep": true
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(5)>div": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(5)>div",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 1862,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0",
+          "transform": "matrix(1, 0, 0, 1, 0, 18)",
+          "filter": "blur(8px)"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)",
+          "filter": "blur(0px)"
+        },
+        "during": {
+          "opacity": "0.2145",
+          "transform": "matrix(1, 0, 0, 1, 0, 14.1391)",
+          "filter": "blur(6.284px)"
+        },
+        "sampleCount": 21,
+        "durationMs": 1862,
+        "returnedToStart": false
+      }
+    },
+    "startup:main>section>div:nth-of-type(5)>h1>span:nth-of-type(1)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "main>section>div:nth-of-type(5)>h1>span:nth-of-type(1)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2191,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0",
+          "transform": "matrix(0.8, 0, 0, 0.8, 0, 22)",
+          "filter": "blur(10px)"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)",
+          "filter": "blur(0px)"
+        },
+        "during": {
+          "opacity": "0.0649",
+          "transform": "matrix(0.813, 0, 0, 0.813, 0, 20.5719)",
+          "filter": "blur(9.3509px)"
+        },
+        "sampleCount": 32,
+        "durationMs": 2191,
+        "returnedToStart": false
+      }
+    },
+    "startup:main>section>div:nth-of-type(5)>h1>span:nth-of-type(2)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "main>section>div:nth-of-type(5)>h1>span:nth-of-type(2)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2215,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0",
+          "transform": "matrix(0.8, 0, 0, 0.8, 0, 22)",
+          "filter": "blur(10px)"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)",
+          "filter": "blur(0px)"
+        },
+        "during": {
+          "opacity": "0.0543",
+          "transform": "matrix(0.8109, 0, 0, 0.8109, 0, 20.8046)",
+          "filter": "blur(9.4567px)"
+        },
+        "sampleCount": 32,
+        "durationMs": 2215,
+        "returnedToStart": false
+      }
+    },
+    "startup:main>section>div:nth-of-type(5)>h1>span:nth-of-type(3)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "main>section>div:nth-of-type(5)>h1>span:nth-of-type(3)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2263,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0",
+          "transform": "matrix(0.8, 0, 0, 0.8, 0, 22)",
+          "filter": "blur(10px)"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)",
+          "filter": "blur(0px)"
+        },
+        "during": {
+          "opacity": "0.0383",
+          "transform": "matrix(0.8077, 0, 0, 0.8077, 0, 21.1576)",
+          "filter": "blur(9.6171px)"
+        },
+        "sampleCount": 33,
+        "durationMs": 2263,
+        "returnedToStart": false
+      }
+    },
+    "startup:main>section>div:nth-of-type(5)>h1>span:nth-of-type(4)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "main>section>div:nth-of-type(5)>h1>span:nth-of-type(4)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2312,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0",
+          "transform": "matrix(0.8, 0, 0, 0.8, 0, 22)",
+          "filter": "blur(10px)"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)",
+          "filter": "blur(0px)"
+        },
+        "during": {
+          "opacity": "0.0166",
+          "transform": "matrix(0.8033, 0, 0, 0.8033, 0, 21.6358)",
+          "filter": "blur(9.8344px)"
+        },
+        "sampleCount": 34,
+        "durationMs": 2312,
+        "returnedToStart": false
+      }
+    },
+    "startup:main>section>div:nth-of-type(5)>h1>span:nth-of-type(5)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "main>section>div:nth-of-type(5)>h1>span:nth-of-type(5)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2335,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0",
+          "transform": "matrix(0.8, 0, 0, 0.8, 0, 22)",
+          "filter": "blur(10px)"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)",
+          "filter": "blur(0px)"
+        },
+        "during": {
+          "opacity": "0.1608",
+          "transform": "matrix(0.8322, 0, 0, 0.8322, 0, 18.4633)",
+          "filter": "blur(8.3924px)"
+        },
+        "sampleCount": 33,
+        "durationMs": 2335,
+        "returnedToStart": false
+      }
+    },
+    "startup:main>section>div:nth-of-type(5)>h1>span:nth-of-type(6)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "main>section>div:nth-of-type(5)>h1>span:nth-of-type(6)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2383,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0",
+          "transform": "matrix(0.8, 0, 0, 0.8, 0, 22)",
+          "filter": "blur(10px)"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)",
+          "filter": "blur(0px)"
+        },
+        "during": {
+          "opacity": "0.1314",
+          "transform": "matrix(0.8263, 0, 0, 0.8263, 0, 19.1095)",
+          "filter": "blur(8.6862px)"
+        },
+        "sampleCount": 34,
+        "durationMs": 2383,
+        "returnedToStart": false
+      }
+    },
+    "startup:main>section>div:nth-of-type(5)>h1>span:nth-of-type(7)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "main>section>div:nth-of-type(5)>h1>span:nth-of-type(7)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2429,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0",
+          "transform": "matrix(0.8, 0, 0, 0.8, 0, 22)",
+          "filter": "blur(10px)"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)",
+          "filter": "blur(0px)"
+        },
+        "during": {
+          "opacity": "0.1012",
+          "transform": "matrix(0.8202, 0, 0, 0.8202, 0, 19.7738)",
+          "filter": "blur(8.9881px)"
+        },
+        "sampleCount": 35,
+        "durationMs": 2429,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(5)>p": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(5)>p",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2382,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0",
+          "transform": "matrix(1, 0, 0, 1, 0, 18)",
+          "filter": "blur(8px)"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)",
+          "filter": "blur(0px)"
+        },
+        "during": {
+          "opacity": "0.0394",
+          "transform": "matrix(1, 0, 0, 1, 0, 17.2907)",
+          "filter": "blur(7.6848px)"
+        },
+        "sampleCount": 30,
+        "durationMs": 2382,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>div>main>section>div:nth-of-type(6)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>div>main>section>div:nth-of-type(6)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2191,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0",
+          "transform": "matrix(1, 0, 0, 1, 0, 18)",
+          "filter": "blur(8px)"
+        },
+        "after": {
+          "opacity": "0.9672",
+          "transform": "matrix(1, 0, 0, 1, 0, 0.5912)",
+          "filter": "blur(0.2628px)"
+        },
+        "during": {
+          "opacity": "0.1354",
+          "transform": "matrix(1, 0, 0, 1, 0, 15.5631)",
+          "filter": "blur(6.9169px)"
+        },
+        "sampleCount": 18,
+        "durationMs": 2191,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(248)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(248)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2036,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0.481",
+          "transform": "matrix(0.650727, 0.0188584, -0.0188584, 0.650727, -469.6, -471.05)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(1.02157, 0.0296057, -0.0296057, 1.02157, -298.78, -343)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "0.525",
+          "transform": "matrix(0.681714, 0.0197565, -0.0197565, 0.681714, -454.86, -460.3)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2036,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(249)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(249)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2036,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0.541",
+          "transform": "matrix(0.662864, -0.0134221, 0.0134221, 0.662864, -279.18, -465.36)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(0.9758, -0.0197586, 0.0197586, 0.9758, -135.78, -343)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "0.585",
+          "transform": "matrix(0.691858, -0.0140091, 0.0140091, 0.691858, -265.1, -453.74)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2036,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(250)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(250)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2036,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0.598",
+          "transform": "matrix(0.725998, 0.00164724, -0.00164724, 0.725998, -164.92, -459.05)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(1.011, 0.00229388, -0.00229388, 1.011, -47.78, -343)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "0.642",
+          "transform": "matrix(0.756998, 0.00171758, -0.00171758, 0.756998, -151.69, -446.47)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2036,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(251)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(251)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2036,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0.666",
+          "transform": "matrix(0.762824, 0.0163785, -0.0163785, 0.762824, 29.88, -450.01)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(0.99577, 0.02138, -0.02138, 0.99577, 115.22, -343)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "0.709",
+          "transform": "matrix(0.792817, 0.0170225, -0.0170225, 0.792817, 41.65, -436.06)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2036,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(252)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(252)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2036,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0.712",
+          "transform": "matrix(0.808, 0.000423068, -0.000423068, 0.808, 215.08, -442.65)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(1.012, 0.000529882, -0.000529882, 1.012, 278.22, -343)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "0.755",
+          "transform": "matrix(0.839, 0.000439299, -0.000439299, 0.839, 225.4, -427.57)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2036,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(253)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(253)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2036,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0.74",
+          "transform": "matrix(0.827991, 0.00375733, -0.00375733, 0.827991, 317.24, -437.5)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(1.01199, 0.00459229, -0.00459229, 1.01199, 366.22, -343)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "0.784",
+          "transform": "matrix(0.858991, 0.00389801, -0.00389801, 0.858991, 326.31, -421.64)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2036,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(254)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(254)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2036,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0.774",
+          "transform": "matrix(0.837697, -0.0225211, 0.0225211, 0.837697, 423.21, -430.66)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(0.99564, -0.0267673, 0.0267673, 0.99564, 454.22, -343)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "0.818",
+          "transform": "matrix(0.868686, -0.0233542, 0.0233542, 0.868686, 430.18, -413.76)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2036,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(255)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(255)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2036,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0.8",
+          "transform": "matrix(0.860824, 0.0174305, -0.0174305, 0.860824, 603.06, -424.74)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(1.00079, 0.0202647, -0.0202647, 1.00079, 617.22, -343)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "0.843",
+          "transform": "matrix(0.890817, 0.0180378, -0.0180378, 0.890817, 607.27, -406.94)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2036,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(256)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(256)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2035,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0.812",
+          "transform": "matrix(0.889985, 0.005126, -0.005126, 0.889985, 730.65, -421.65)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(1.02498, 0.00590354, -0.00590354, 1.02498, 730.22, -343)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "0.856",
+          "transform": "matrix(0.920985, 0.00530455, -0.00530455, 0.920985, 731.76, -403.39)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2035,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(257)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(257)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2035,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0.808",
+          "transform": "matrix(0.854906, 0.0126837, -0.0126837, 0.854906, 910.14, -422.62)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(0.986891, 0.0146419, -0.0146419, 0.986891, 893.22, -343)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "0.852",
+          "transform": "matrix(0.884903, 0.0131288, -0.0131288, 0.884903, 907.47, -404.51)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2035,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(258)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(258)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2035,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0.792",
+          "transform": "matrix(0.83687, -0.0147537, 0.0147537, 0.83687, 1087.09, -426.59)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(0.979848, -0.0172744, 0.0172744, 0.979848, 1056.22, -343)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "0.836",
+          "transform": "matrix(0.866865, -0.0152825, 0.0152825, 0.866865, 1081.71, -409.08)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2035,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(259)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(259)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2035,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0.765",
+          "transform": "matrix(0.818802, -0.0180093, 0.0180093, 0.818802, 1191.25, -432.57)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(0.980763, -0.0215716, 0.0215716, 0.980763, 1144.22, -343)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "0.809",
+          "transform": "matrix(0.848795, -0.018669, 0.018669, 0.848795, 1183.48, -415.97)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2035,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(260)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(260)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2035,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0.729",
+          "transform": "matrix(0.797, -0.000834616, 0.000834616, 0.797, 1373, -439.65)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(0.983999, -0.00103044, 0.00103044, 0.983999, 1307.22, -343)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "0.772",
+          "transform": "matrix(0.827, -0.000866032, 0.000866032, 0.827, 1363.24, -424.12)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2035,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(261)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(261)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2035,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0.699",
+          "transform": "matrix(0.807738, 0.0205871, -0.0205871, 0.807738, 1475.66, -444.83)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(1.02367, 0.0260905, -0.0260905, 1.02367, 1395.22, -343)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "0.743",
+          "transform": "matrix(0.838728, 0.0213769, -0.0213769, 0.838728, 1464.75, -430.09)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2035,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(262)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(262)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2035,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0.651",
+          "transform": "matrix(0.748916, -0.0112419, 0.0112419, 0.748916, 1586.51, -452.14)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(0.990888, -0.0148742, 0.0148742, 0.990888, 1483.22, -343)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "0.695",
+          "transform": "matrix(0.778912, -0.0116922, 0.0116922, 0.778912, 1574.22, -438.5)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2035,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(263)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(263)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2035,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0.582",
+          "transform": "matrix(0.707714, 0.0201391, -0.0201391, 0.707714, 1781.95, -460.97)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(1.00159, 0.0285019, -0.0285019, 1.00159, 1646.22, -343)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "0.625",
+          "transform": "matrix(0.738701, 0.0210209, -0.0210209, 0.738701, 1768.32, -448.69)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2035,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(264)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(264)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2035,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0.524",
+          "transform": "matrix(0.663744, 0.0184241, -0.0184241, 0.663744, 1971.59, -467.1)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(0.995617, 0.0276362, -0.0276362, 0.995617, 1809.22, -343)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "0.567",
+          "transform": "matrix(0.693733, 0.0192565, -0.0192565, 0.693733, 1957.16, -455.75)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2035,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(286)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(286)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2035,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0.496",
+          "transform": "matrix(0.656753, -0.0180006, 0.0180006, 0.656753, -513.69, -339.61)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(1.01462, -0.0278092, 0.0278092, 1.01462, -326.56, -231)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "0.54",
+          "transform": "matrix(0.687742, -0.01885, 0.01885, 0.687742, -497.91, -330.22)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2035,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(287)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(287)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2035,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0.578",
+          "transform": "matrix(0.691924, 0.0102656, -0.0102656, 0.691924, -314.85, -332.43)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(0.980892, 0.0145529, -0.0145529, 0.980892, -164.22, -231)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "0.622",
+          "transform": "matrix(0.721921, 0.0107107, -0.0107107, 0.721921, -299.77, -321.95)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2035,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(288)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(288)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2035,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0.639",
+          "transform": "matrix(0.757932, -0.0101865, 0.0101865, 0.757932, -125.67, -326.01)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(1.01391, -0.0136268, 0.0136268, 1.01391, -1.89, -231)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "0.682",
+          "transform": "matrix(0.788929, -0.0106031, 0.0106031, 0.788929, -111.33, -314.55)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2035,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(289)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(289)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2034,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0.679",
+          "transform": "matrix(0.785975, 0.00631034, -0.00631034, 0.785975, -20.43, -321.02)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(1.01297, 0.0081328, -0.0081328, 1.01297, 85.44, -231)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "0.723",
+          "transform": "matrix(0.815974, 0.0065512, -0.0065512, 0.815974, -6.73, -308.8)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2034,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(290)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(290)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2034,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0.733",
+          "transform": "matrix(0.799924, 0.0110301, -0.0110301, 0.799924, 90.89, -313.21)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(0.983906, 0.0135671, -0.0135671, 0.983906, 172.78, -231)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "0.776",
+          "transform": "matrix(0.829921, 0.0114438, -0.0114438, 0.829921, 103.42, -299.8)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2034,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(291)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(291)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2034,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0.794",
+          "transform": "matrix(0.863997, 0.00226194, -0.00226194, 0.863997, 280.65, -302.2)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(1.01, 0.00264417, -0.00264417, 1.01, 335.11, -231)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "0.838",
+          "transform": "matrix(0.894997, 0.0023431, -0.0023431, 0.894997, 291.09, -287.12)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2034,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(292)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(292)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2034,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0.842",
+          "transform": "matrix(0.888986, 0.00496509, -0.00496509, 0.888986, 464.98, -291.45)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(0.998984, 0.00557944, -0.00557944, 0.998984, 497.44, -231)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "0.886",
+          "transform": "matrix(0.918986, 0.00513264, -0.00513264, 0.918986, 472.5, -274.73)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2034,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(293)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(293)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2034,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0.873",
+          "transform": "matrix(0.901876, 0.014955, -0.014955, 0.901876, 643.55, -283.45)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(0.989864, 0.0164141, -0.0164141, 0.989864, 659.78, -231)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "0.916",
+          "transform": "matrix(0.931872, 0.0154524, -0.0154524, 0.931872, 647.29, -265.51)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2034,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(294)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(294)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2034,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0.881",
+          "transform": "matrix(0.935906, 0.0132319, -0.0132319, 0.935906, 815.67, -281.02)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(1.0219, 0.0144477, -0.0144477, 1.0219, 822.11, -231)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "0.924",
+          "transform": "matrix(0.967903, 0.0136843, -0.0136843, 0.967903, 816.09, -262.72)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2034,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(295)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(295)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2034,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0.875",
+          "transform": "matrix(0.921585, 0.027674, -0.027674, 0.921585, 912.57, -282.64)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(1.01054, 0.0303453, -0.0303453, 1.01054, 909.44, -231)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "0.919",
+          "transform": "matrix(0.952571, 0.0286044, -0.0286044, 0.952571, 909.63, -264.59)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2034,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(296)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(296)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2034,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0.856",
+          "transform": "matrix(0.918939, -0.0105859, 0.0105859, 0.918939, 1086.33, -287.86)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(1.02193, -0.0117723, 0.0117723, 1.02193, 1071.78, -231)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "0.9",
+          "transform": "matrix(0.949937, -0.010943, 0.010943, 0.949937, 1080.32, -270.59)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2034,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(297)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(297)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2034,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0.833",
+          "transform": "matrix(0.891973, 0.00700568, -0.00700568, 0.891973, 1185.08, -293.77)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(1.00997, 0.00793244, -0.00793244, 1.00997, 1159.11, -231)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "0.876",
+          "transform": "matrix(0.922972, 0.00724915, -0.00724915, 0.922972, 1176.94, -277.4)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2034,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(298)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(298)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2034,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0.79",
+          "transform": "matrix(0.863757, 0.0205064, -0.0205064, 0.863757, 1316.77, -303.03)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(1.01271, 0.0240428, -0.0240428, 1.01271, 1271.44, -231)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "0.834",
+          "transform": "matrix(0.894748, 0.0212422, -0.0212422, 0.894748, 1306.29, -288.07)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2034,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(299)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(299)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2034,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0.743",
+          "transform": "matrix(0.839922, 0.011435, -0.011435, 0.839922, 1500.06, -311.53)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(1.02391, 0.0139399, -0.0139399, 1.02391, 1433.78, -231)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "0.787",
+          "transform": "matrix(0.870919, 0.0118571, -0.0118571, 0.870919, 1487.95, -297.86)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2034,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(300)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(300)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2033,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0.69",
+          "transform": "matrix(0.766781, -0.018338, 0.018338, 0.766781, 1610.93, -319.49)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(0.97872, -0.0234066, 0.0234066, 0.97872, 1521.11, -231)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "0.734",
+          "transform": "matrix(0.796772, -0.0190553, 0.0190553, 0.796772, 1597.58, -307.03)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2033,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(301)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(301)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2033,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0.615",
+          "transform": "matrix(0.736961, -0.00758908, 0.00758908, 0.736961, 1806.72, -328.65)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(1.00795, -0.0103796, 0.0103796, 1.00795, 1683.44, -231)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "0.659",
+          "transform": "matrix(0.767959, -0.0079083, 0.0079083, 0.767959, 1792.21, -317.59)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2033,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(302)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(302)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2033,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0.535",
+          "transform": "matrix(0.684977, 0.00561902, -0.00561902, 0.684977, 2004.79, -336.44)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(1.01597, 0.0083342, -0.0083342, 1.01597, 1845.78, -231)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "0.578",
+          "transform": "matrix(0.715976, 0.00587332, -0.00587332, 0.715976, 1989.45, -326.56)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2033,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(324)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(324)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 309,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0",
+          "transform": "matrix(0.303955, -0.00525248, 0.00525248, 0.303955, -847, -290.43)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "0",
+          "transform": "matrix(0.303955, -0.00525248, 0.00525248, 0.303955, -848.31, -290.43)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "0",
+          "transform": "matrix(0.303955, -0.00525248, 0.00525248, 0.303955, -847.11, -290.43)",
+          "filter": "none"
+        },
+        "sampleCount": 13,
+        "durationMs": 309,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(325)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(325)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2033,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0.549",
+          "transform": "matrix(0.669872, -0.0130961, 0.0130961, 0.669872, -470.7, -205.85)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(0.979813, -0.0191555, 0.0191555, 0.979813, -310.78, -119)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "0.592",
+          "transform": "matrix(0.699866, -0.0136825, 0.0136825, 0.699866, -454.54, -197.47)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2033,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(326)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(326)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2033,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0.616",
+          "transform": "matrix(0.727776, -0.0180407, 0.0180407, 0.727776, -275.55, -200.27)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(0.994694, -0.0246572, 0.0246572, 0.994694, -145.08, -119)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "0.66",
+          "transform": "matrix(0.758767, -0.0188089, 0.0188089, 0.758767, -259.86, -191.04)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2033,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(327)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(327)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2033,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0.682",
+          "transform": "matrix(0.766876, 0.0137875, -0.0137875, 0.766876, -156.48, -193.68)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(0.985841, 0.0177243, -0.0177243, 0.985841, -54.38, -119)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "0.726",
+          "transform": "matrix(0.796871, 0.0143268, -0.0143268, 0.796871, -141.41, -183.45)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2033,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(328)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(328)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2033,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0.75",
+          "transform": "matrix(0.807851, 0.0155115, -0.0155115, 0.807851, 38.55, -185.11)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(0.97882, 0.0187943, -0.0187943, 0.97882, 111.33, -119)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "0.794",
+          "transform": "matrix(0.837846, 0.0160875, -0.0160875, 0.837846, 52.65, -173.57)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2033,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(329)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(329)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2033,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0.813",
+          "transform": "matrix(0.847713, 0.0220501, -0.0220501, 0.847713, 180.75, -175.02)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(0.97467, 0.0253524, -0.0253524, 0.97467, 227.03, -119)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "0.857",
+          "transform": "matrix(0.876703, 0.0228042, -0.0228042, 0.876703, 193.45, -161.95)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2033,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(330)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(330)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2033,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0.868",
+          "transform": "matrix(0.898732, -0.0219645, 0.0219645, 0.898732, 368.77, -163.71)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(0.990704, -0.0242123, 0.0242123, 0.990704, 392.73, -119)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "0.912",
+          "transform": "matrix(0.929722, -0.0227219, 0.0227219, 0.929722, 379.45, -148.92)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2033,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(331)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(331)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2033,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0.912",
+          "transform": "matrix(0.93586, -0.0161721, 0.0161721, 0.93586, 501.13, -152.36)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(0.997851, -0.0172433, 0.0172433, 0.997851, 508.43, -119)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "0.956",
+          "transform": "matrix(0.966856, -0.0167077, 0.0167077, 0.966856, 508.91, -135.85)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2033,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(332)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(332)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2033,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0.94",
+          "transform": "matrix(0.955681, 0.0246916, -0.0246916, 0.955681, 677.21, -143.58)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(0.997667, 0.0257763, -0.0257763, 0.997667, 674.14, -119)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "0.984",
+          "transform": "matrix(0.986671, 0.0254922, -0.0254922, 0.986671, 681.14, -125.72)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2033,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(333)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(333)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2033,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0.948",
+          "transform": "matrix(0.986, 0.000688358, -0.000688358, 0.986, 799.01, -140.64)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(1.023, 0.000714189, -0.000714189, 1.023, 789.84, -119)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "0.992",
+          "transform": "matrix(1.017, 0.00071, -0.00071, 1.017, 798.45, -122.34)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2033,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(334)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(334)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2032,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0.938",
+          "transform": "matrix(0.956984, -0.00551189, 0.00551189, 0.956984, 970.6, -144.3)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(0.999983, -0.00575955, 0.00575955, 0.999983, 955.54, -119)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "0.981",
+          "transform": "matrix(0.986984, -0.00568468, 0.00568468, 0.986984, 965.99, -126.56)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2032,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(335)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(335)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2032,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0.911",
+          "transform": "matrix(0.95191, -0.0131259, 0.0131259, 0.95191, 1071.08, -152.57)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(1.0159, -0.0140083, 0.0140083, 1.0159, 1046.24, -119)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "0.955",
+          "transform": "matrix(0.982907, -0.0135533, 0.0135533, 0.982907, 1063.02, -136.08)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2032,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(336)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(336)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2032,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0.858",
+          "transform": "matrix(0.885828, 0.0174728, -0.0174728, 0.885828, 1257.17, -166)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(0.983809, 0.0194054, -0.0194054, 0.983809, 1211.95, -119)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "0.902",
+          "transform": "matrix(0.915822, 0.0180644, -0.0180644, 0.915822, 1245.82, -151.55)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2032,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(337)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(337)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2032,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0.79",
+          "transform": "matrix(0.843998, 0.00162036, -0.00162036, 0.843998, 1450.72, -178.97)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(0.988998, 0.00189874, -0.00189874, 0.988998, 1377.65, -119)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "0.834",
+          "transform": "matrix(0.873998, 0.00167796, -0.00167796, 0.873998, 1437.21, -166.5)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2032,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(338)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(338)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2032,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0.731",
+          "transform": "matrix(0.827731, -0.0210967, 0.0210967, 0.827731, 1641.54, -187.71)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(1.01867, -0.0259632, 0.0259632, 1.01867, 1543.35, -119)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "0.775",
+          "transform": "matrix(0.858721, -0.0218865, 0.0218865, 0.858721, 1626.91, -176.57)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2032,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(339)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(339)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2032,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0.668",
+          "transform": "matrix(0.779866, 0.0144296, -0.0144296, 0.779866, 1759.45, -195.2)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(1.01683, 0.0188139, -0.0188139, 1.01683, 1634.05, -119)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "0.712",
+          "transform": "matrix(0.810861, 0.015003, -0.015003, 0.810861, 1744.01, -185.2)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2032,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(340)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(340)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2032,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0.595",
+          "transform": "matrix(0.714682, 0.0213361, -0.0213361, 0.714682, 1956.64, -202.12)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(0.996556, 0.0297512, -0.0297512, 0.996556, 1799.76, -119)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "0.639",
+          "transform": "matrix(0.744668, 0.0222313, -0.0222313, 0.744668, 1940.57, -193.17)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2032,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(362)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(362)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2032,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0.544",
+          "transform": "matrix(0.66571, 0.0196415, -0.0196415, 0.66571, -532.66, -76.75)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(0.977575, 0.028843, -0.028843, 0.977575, -349.65, -7)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "0.588",
+          "transform": "matrix(0.695697, 0.0205263, -0.0205263, 0.695697, -515.55, -70.09)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2032,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(363)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(363)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2032,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0.622",
+          "transform": "matrix(0.747888, -0.0129239, 0.0129239, 0.747888, -334.43, -71.61)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(1.01685, -0.0175716, 0.0175716, 1.01685, -184.76, -7)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "0.666",
+          "transform": "matrix(0.778884, -0.0134595, 0.0134595, 0.778884, -317.66, -64.16)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2032,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(364)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(364)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2032,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0.678",
+          "transform": "matrix(0.764881, 0.0134846, -0.0134846, 0.764881, -195.69, -67.11)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(0.987846, 0.0174154, -0.0174154, 0.987846, -69.86, -7)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "0.721",
+          "transform": "matrix(0.794877, 0.0140134, -0.0140134, 0.794877, -179.23, -58.98)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2032,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(365)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(365)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2032,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0.746",
+          "transform": "matrix(0.811729, 0.0209723, -0.0209723, 0.811729, -77.08, -60.4)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(0.98767, 0.0255181, -0.0255181, 0.98767, 20.04, -7)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "0.789",
+          "transform": "matrix(0.841719, 0.0217472, -0.0217472, 0.841719, -61.17, -51.25)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2032,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(366)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(366)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2032,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0.811",
+          "transform": "matrix(0.863896, -0.0134203, 0.0134203, 0.863896, 114.92, -52.17)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(0.99488, -0.0154551, 0.0154551, 0.99488, 184.94, -7)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "0.854",
+          "transform": "matrix(0.893892, -0.0138863, 0.0138863, 0.893892, 130.03, -41.77)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2032,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(367)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(367)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2031,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0.86",
+          "transform": "matrix(0.914786, 0.019801, -0.019801, 0.914786, 224.8, -44.24)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(1.01376, 0.0219434, -0.0219434, 1.01376, 274.83, -7)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "0.904",
+          "transform": "matrix(0.945778, 0.0204718, -0.0204718, 0.945778, 239.01, -32.63)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2031,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(368)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(368)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2031,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0.922",
+          "transform": "matrix(0.935997, 0.00228708, -0.00228708, 0.935997, 362.97, -31.41)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(0.990997, 0.00242147, -0.00242147, 0.990997, 389.73, -7)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "0.965",
+          "transform": "matrix(0.966997, 0.00236282, -0.00236282, 0.966997, 375.32, -17.85)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2031,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(369)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(369)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2031,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0.968",
+          "transform": "matrix(0.987808, -0.0194843, 0.0194843, 0.987808, 542.91, -18.38)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(1.0108, -0.0199379, 0.0199379, 1.0108, 554.63, -7)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "1",
+          "transform": "matrix(1.0108, -0.0199379, 0.0199379, 1.0108, 550.06, -7)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2031,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(370)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(370)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2031,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0.993",
+          "transform": "matrix(1.01596, -0.00851152, 0.00851152, 1.01596, 638.77, -9.66)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(1.01996, -0.00854503, 0.00854503, 1.01996, 644.53, -7)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "1",
+          "transform": "matrix(1.01996, -0.00854503, 0.00854503, 1.01996, 639.95, -7)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2031,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(371)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(371)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2031,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "1",
+          "transform": "matrix(1.014, 0.00159279, -0.00159279, 1.014, 729.79, -7)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(1.014, 0.00159279, -0.00159279, 1.014, 734.42, -7)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "1",
+          "transform": "matrix(1.014, 0.00159279, -0.00159279, 1.014, 729.85, -7)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2031,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(372)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(372)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2031,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "1",
+          "transform": "matrix(1.01599, 0.0042558, -0.0042558, 1.01599, 894.69, -7)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(1.01599, 0.0042558, -0.0042558, 1.01599, 899.32, -7)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "1",
+          "transform": "matrix(1.01599, 0.0042558, -0.0042558, 1.01599, 894.75, -7)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2031,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(373)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(373)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2031,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0.971",
+          "transform": "matrix(0.992954, 0.00953197, -0.00953197, 0.992954, 1065.76, -17.3)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(1.01395, 0.00973355, -0.00973355, 1.01395, 1064.22, -7)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "1",
+          "transform": "matrix(1.01395, 0.00973355, -0.00973355, 1.01395, 1059.65, -7)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2031,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(374)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(374)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2031,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0.91",
+          "transform": "matrix(0.940651, 0.0256176, -0.0256176, 0.940651, 1250.63, -34.04)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(1.00363, 0.0273327, -0.0273327, 1.00363, 1229.12, -7)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "0.954",
+          "transform": "matrix(0.97164, 0.0264615, -0.0264615, 0.97164, 1237.97, -20.88)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2031,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(375)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(375)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2031,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0.836",
+          "transform": "matrix(0.890836, -0.0171049, 0.0171049, 0.890836, 1444.67, -48.42)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(1.00681, -0.0193318, 0.0193318, 1.00681, 1394.01, -7)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "0.879",
+          "transform": "matrix(0.92183, -0.0177, 0.0177, 0.92183, 1430.08, -37.44)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2031,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(376)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(376)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2031,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0.772",
+          "transform": "matrix(0.840731, -0.0212811, 0.0212811, 0.840731, 1635.79, -57.34)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(1.00068, -0.0253299, 0.0253299, 1.00068, 1558.91, -7)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "0.815",
+          "transform": "matrix(0.871721, -0.0220656, 0.0220656, 0.871721, 1620.28, -47.72)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2031,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(377)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(377)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2031,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0.705",
+          "transform": "matrix(0.811845, 0.0158717, -0.0158717, 0.811845, 1753.85, -64.61)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(1.0238, 0.0200156, -0.0200156, 1.0238, 1648.81, -7)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "0.749",
+          "transform": "matrix(0.843839, 0.0164972, -0.0164972, 0.843839, 1737.7, -56.1)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2031,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(378)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(378)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2030,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0.615",
+          "transform": "matrix(0.729835, -0.0155427, 0.0155427, 0.729835, 1956.95, -72.09)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(0.998774, -0.0212701, 0.0212701, 0.998774, 1813.71, -7)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "0.659",
+          "transform": "matrix(0.759828, -0.0161815, 0.0161815, 0.759828, 1940.26, -64.72)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2030,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(401)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(401)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2030,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0.576",
+          "transform": "matrix(0.718867, 0.013803, -0.013803, 0.718867, -515.16, 54.18)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(1.02181, 0.0196198, -0.0196198, 1.02181, -356.76, 105)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "0.62",
+          "transform": "matrix(0.749862, 0.0143981, -0.0143981, 0.749862, -497.77, 59.41)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2030,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(402)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(402)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2030,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0.669",
+          "transform": "matrix(0.771903, -0.0122608, 0.0122608, 0.771903, -313.75, 59.37)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(1.00487, -0.0159612, 0.0159612, 1.00487, -194.76, 105)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "0.713",
+          "transform": "matrix(0.802899, -0.0127531, 0.0127531, 0.802899, -296.62, 65.39)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2030,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(403)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(403)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2030,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0.761",
+          "transform": "matrix(0.852917, 0.0119097, -0.0119097, 0.852917, -113.31, 66.25)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(1.0239, 0.0142973, -0.0142973, 1.0239, -32.76, 105)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "0.804",
+          "transform": "matrix(0.883914, 0.0123426, -0.0123426, 0.883914, -96.57, 73.31)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2030,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(404)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(404)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2030,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0.836",
+          "transform": "matrix(0.878968, 0.00751722, -0.00751722, 0.878968, 79.87, 74)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(0.992964, 0.00849214, -0.00849214, 0.992964, 129.24, 105)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "0.88",
+          "transform": "matrix(0.909967, 0.00778233, -0.00778233, 0.909967, 96.06, 82.24)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2030,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(405)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(405)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2030,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0.908",
+          "transform": "matrix(0.932645, 0.0257253, -0.0257253, 0.932645, 220.76, 84.31)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(0.996621, 0.02749, -0.02749, 0.996621, 241.24, 105)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "0.952",
+          "transform": "matrix(0.962634, 0.0265525, -0.0265525, 0.962634, 236.06, 94.12)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2030,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(406)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(406)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2030,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0.986",
+          "transform": "matrix(0.969883, 0.0150668, -0.0150668, 0.969883, 411.03, 101.04)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(0.978882, 0.0152066, -0.0152066, 0.978882, 403.24, 105)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "1",
+          "transform": "matrix(0.978882, 0.0152066, -0.0152066, 0.978882, 415.21, 105)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2030,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(407)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(407)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2030,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "1",
+          "transform": "matrix(1.00158, 0.0290263, -0.0290263, 1.00158, 577.36, 105)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(1.00158, 0.0290263, -0.0290263, 1.00158, 565.24, 105)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "1",
+          "transform": "matrix(1.00158, 0.0290263, -0.0290263, 1.00158, 577.21, 105)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2030,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(408)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(408)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2030,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "1",
+          "transform": "matrix(1.02163, -0.0274661, 0.0274661, 1.02163, 739.36, 105)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(1.02163, -0.0274661, 0.0274661, 1.02163, 727.06, 103.99)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "1",
+          "transform": "matrix(1.02163, -0.0274661, 0.0274661, 1.02163, 739.21, 105)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2030,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(409)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(409)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2030,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "1",
+          "transform": "matrix(0.996928, 0.0120064, -0.0120064, 0.996928, 901.36, 105)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(0.996928, 0.0120064, -0.0120064, 0.996928, 889.42, 104.23)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "1",
+          "transform": "matrix(0.996928, 0.0120064, -0.0120064, 0.996928, 901.21, 105)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2030,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(410)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(410)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2030,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "1",
+          "transform": "matrix(1.00691, -0.0135327, 0.0135327, 1.00691, 1013.36, 105)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(1.00691, -0.0135327, 0.0135327, 1.00691, 1001.24, 105)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "1",
+          "transform": "matrix(1.00691, -0.0135327, 0.0135327, 1.00691, 1013.21, 105)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2030,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(411)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(411)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2030,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "1",
+          "transform": "matrix(0.98199, 0.00445616, -0.00445616, 0.98199, 1125.36, 105)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(0.98199, 0.00445616, -0.00445616, 0.98199, 1113.24, 105)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "1",
+          "transform": "matrix(0.98199, 0.00445616, -0.00445616, 0.98199, 1125.21, 105)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2030,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(412)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(412)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2030,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0.975",
+          "transform": "matrix(0.991997, -0.00242391, 0.00242391, 0.991997, 1220.35, 98.15)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(1.01, -0.00246789, 0.00246789, 1.01, 1200.24, 105)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "1",
+          "transform": "matrix(1.01, -0.00246789, 0.00246789, 1.01, 1212.21, 105)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2030,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(413)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(413)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2030,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0.915",
+          "transform": "matrix(0.96194, 0.0107454, -0.0107454, 0.96194, 1329.41, 85.45)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(1.02294, 0.0114268, -0.0114268, 1.02294, 1287.24, 105)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "0.958",
+          "transform": "matrix(0.993938, 0.0111029, -0.0111029, 0.993938, 1313.91, 95.43)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2030,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(414)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(414)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2029,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0.83",
+          "transform": "matrix(0.864957, -0.0086052, 0.0086052, 0.864957, 1525.52, 73.23)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(0.981951, -0.00976914, 0.00976914, 0.981951, 1449.24, 105)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "0.873",
+          "transform": "matrix(0.894956, -0.00890365, 0.00890365, 0.894956, 1508.96, 81.35)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2029,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(415)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(415)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2029,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0.74",
+          "transform": "matrix(0.826874, 0.0144331, -0.0144331, 0.826874, 1724.7, 64.49)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(1.01085, 0.0176444, -0.0176444, 1.01085, 1611.24, 105)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "0.784",
+          "transform": "matrix(0.857869, 0.0149742, -0.0149742, 0.857869, 1707.55, 71.29)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2029,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(416)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(416)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2029,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0.648",
+          "transform": "matrix(0.76875, -0.0195934, 0.0195934, 0.76875, 1925.42, 58.06)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(1.01967, -0.0259886, 0.0259886, 1.01967, 1773.24, 105)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "0.692",
+          "transform": "matrix(0.79974, -0.0203832, 0.0203832, 0.79974, 1907.91, 63.88)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2029,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(439)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(439)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2029,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0.537",
+          "transform": "matrix(0.678999, -0.00106657, 0.00106657, 0.678999, -619.77, 181.93)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(1.004, -0.00157708, 0.00157708, 1.004, -422.83, 217)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "0.581",
+          "transform": "matrix(0.709999, -0.00111526, 0.00111526, 0.709999, -601.69, 185.23)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2029,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(440)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(440)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2029,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0.635",
+          "transform": "matrix(0.735672, -0.0219628, 0.0219628, 0.735672, -413.7, 185.19)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(0.98856, -0.0295125, 0.0295125, 0.98856, -257.93, 217)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "0.679",
+          "transform": "matrix(0.765659, -0.022858, 0.022858, 0.765659, -395.72, 188.99)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2029,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(441)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(441)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2029,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0.732",
+          "transform": "matrix(0.795, 0.000555015, -0.000555015, 0.795, -208, 189.56)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(0.979, 0.000683471, -0.000683471, 0.979, -93.03, 217)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "0.776",
+          "transform": "matrix(0.825, 0.000575959, -0.000575959, 0.825, -190.18, 194.02)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2029,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(442)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(442)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2029,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0.828",
+          "transform": "matrix(0.863655, -0.0244258, 0.0244258, 0.863655, -3.01, 195.7)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(0.981607, -0.0277617, 0.0277617, 0.981607, 71.86, 217)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "0.872",
+          "transform": "matrix(0.893643, -0.0252739, 0.0252739, 0.893643, 14.55, 201.1)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2029,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(443)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(443)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2029,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0.901",
+          "transform": "matrix(0.914852, 0.016448, -0.016448, 0.914852, 191.91, 202.4)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(0.982841, 0.0176703, -0.0176703, 0.982841, 236.76, 217)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "0.944",
+          "transform": "matrix(0.944847, 0.0169872, -0.0169872, 0.944847, 209.12, 208.82)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2029,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(444)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(444)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2029,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0.972",
+          "transform": "matrix(0.987811, 0.0193119, -0.0193119, 0.987811, 310.08, 211.9)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(1.00781, 0.0197028, -0.0197028, 1.00781, 326.66, 217)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "1",
+          "transform": "matrix(1.00781, 0.0197028, -0.0197028, 1.00781, 320.89, 217)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2029,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(445)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(445)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2029,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "1",
+          "transform": "matrix(1.00199, 0.00454692, -0.00454692, 1.00199, 485.71, 217)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(1.00199, 0.00454692, -0.00454692, 1.00199, 491.56, 217)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "1",
+          "transform": "matrix(1.00199, 0.00454692, -0.00454692, 1.00199, 485.79, 217)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2029,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(446)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(446)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2029,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "1",
+          "transform": "matrix(1.0215, -0.0319235, 0.0319235, 1.0215, 650.61, 217)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(1.06048, -0.0331417, 0.0331417, 1.06048, 644.95, 197.55)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "1",
+          "transform": "matrix(1.0215, -0.0319235, 0.0319235, 1.0215, 650.69, 217)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2029,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(447)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(447)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2029,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "1",
+          "transform": "matrix(1.0239, -0.0142973, 0.0142973, 1.0239, 815.4, 214.81)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(1.08489, -0.015149, 0.015149, 1.08489, 820.4, 175.8)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "1",
+          "transform": "matrix(1.0239, -0.0142973, 0.0142973, 1.0239, 815.41, 213.44)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2029,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(448)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(448)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2029,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "1",
+          "transform": "matrix(0.98959, -0.028506, 0.028506, 0.98959, 905.59, 216.47)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(1.04956, -0.0302336, 0.0302336, 1.04956, 922.78, 186.51)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "1",
+          "transform": "matrix(0.98959, -0.028506, 0.028506, 0.98959, 905.93, 215.72)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2029,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(449)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(449)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2029,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "1",
+          "transform": "matrix(0.993936, -0.0112763, 0.0112763, 0.993936, 995.3, 217)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(0.993936, -0.0112763, 0.0112763, 0.993936, 1008.13, 208.64)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "1",
+          "transform": "matrix(0.993936, -0.0112763, 0.0112763, 0.993936, 995.38, 217)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2029,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(450)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(450)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2029,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "1",
+          "transform": "matrix(1.00799, 0.00387043, -0.00387043, 1.00799, 1110.2, 217)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(1.00799, 0.00387043, -0.00387043, 1.00799, 1116.04, 217)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "1",
+          "transform": "matrix(1.00799, 0.00387043, -0.00387043, 1.00799, 1110.28, 217)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2029,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(451)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(451)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2029,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0.979",
+          "transform": "matrix(0.97772, -0.0233827, 0.0233827, 0.97772, 1283.11, 213.08)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(0.992716, -0.0237414, 0.0237414, 0.992716, 1280.94, 217)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "1",
+          "transform": "matrix(0.992716, -0.0237414, 0.0237414, 0.992716, 1275.17, 217)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2029,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(452)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(452)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2029,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0.922",
+          "transform": "matrix(0.967992, -0.00405474, 0.00405474, 0.967992, 1420.33, 204.88)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(1.02299, -0.00428512, 0.00428512, 1.02299, 1395.84, 217)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "0.966",
+          "transform": "matrix(0.998991, -0.00418459, 0.00418459, 0.998991, 1403.41, 211.67)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2029,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(453)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(453)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2029,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0.864",
+          "transform": "matrix(0.907814, -0.0183819, 0.0183819, 0.907814, 1533.93, 198.74)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(1.00379, -0.0203254, 0.0203254, 1.00379, 1485.74, 217)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "0.908",
+          "transform": "matrix(0.938808, -0.0190095, 0.0190095, 0.938808, 1516.67, 204.6)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2029,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(454)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(454)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2028,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0.783",
+          "transform": "matrix(0.829936, -0.010285, 0.010285, 0.829936, 1682.4, 192.56)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(0.977925, -0.0121189, 0.0121189, 0.977925, 1600.63, 217)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "0.827",
+          "transform": "matrix(0.859934, -0.0106567, 0.0106567, 0.859934, 1664.84, 197.48)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2028,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(455)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(455)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2028,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0.709",
+          "transform": "matrix(0.794977, -0.0061051, 0.0061051, 0.794977, 1878.52, 188.39)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(0.998971, -0.00767169, 0.00767169, 0.998971, 1765.53, 217)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "0.753",
+          "transform": "matrix(0.825976, -0.00634316, 0.00634316, 0.825976, 1860.8, 192.67)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2028,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(456)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(456)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2028,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0.656",
+          "transform": "matrix(0.755647, 0.0230871, -0.0230871, 0.755647, 1990.67, 186.02)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(0.994536, 0.0303858, -0.0303858, 0.994536, 1855.43, 217)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "0.7",
+          "transform": "matrix(0.785633, 0.0240033, -0.0240033, 0.785633, 1972.86, 189.95)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2028,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(478)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(478)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2028,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0.589",
+          "transform": "matrix(0.708962, 0.00730076, -0.00730076, 0.708962, -538.24, 312.27)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(0.994947, 0.0102458, -0.0102458, 0.994947, -378, 329)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "0.633",
+          "transform": "matrix(0.738961, 0.00760968, -0.00760968, 0.738961, -520.17, 314.05)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2028,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(479)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(479)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2028,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0.688",
+          "transform": "matrix(0.783866, 0.0145036, -0.0145036, 0.783866, -332.2, 314.2)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(1.00383, 0.0185734, -0.0185734, 1.00383, -213.47, 329)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "0.732",
+          "transform": "matrix(0.814861, 0.015077, -0.015077, 0.814861, -314.16, 316.27)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2028,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(480)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(480)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2028,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0.772",
+          "transform": "matrix(0.859728, 0.0216119, -0.0216119, 0.859728, -132.57, 316.41)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(1.02368, 0.0257332, -0.0257332, 1.02368, -48.95, 329)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "0.815",
+          "transform": "matrix(0.890719, 0.0223909, -0.0223909, 0.890719, -114.57, 318.81)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2028,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(481)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(481)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2028,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0.855",
+          "transform": "matrix(0.881985, -0.00507993, 0.00507993, 0.881985, 16.9, 319.46)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(0.981984, -0.00565588, 0.00565588, 0.981984, 65.58, 329)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "0.899",
+          "transform": "matrix(0.911985, -0.00525271, 0.00525271, 0.911985, 34.83, 322.33)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2028,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(482)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(482)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2028,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0.931",
+          "transform": "matrix(0.955, -0.000833395, 0.000833395, 0.955, 212.93, 323.46)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(1.004, -0.000876155, 0.000876155, 1.004, 230.1, 329)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "0.974",
+          "transform": "matrix(0.985, -0.000859575, 0.000859575, 0.985, 230.75, 326.94)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2028,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(483)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(483)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2028,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0.991",
+          "transform": "matrix(0.981986, 0.00531311, -0.00531311, 0.981986, 327.33, 328.12)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(0.987986, 0.00534557, -0.00534557, 0.987986, 319.63, 329)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "1",
+          "transform": "matrix(0.987986, 0.00534557, -0.00534557, 0.987986, 330.95, 329)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2028,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(484)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(484)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2028,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "1",
+          "transform": "matrix(1.00689, -0.0151143, 0.0151143, 1.00689, 445.62, 329)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(1.00689, -0.0151143, 0.0151143, 1.00689, 434.15, 329)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "1",
+          "transform": "matrix(1.00689, -0.0151143, 0.0151143, 1.00689, 445.47, 329)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2028,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(485)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(485)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2028,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "1",
+          "transform": "matrix(0.979993, -0.00359188, 0.00359188, 0.979993, 535.14, 329)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(0.981993, -0.00359921, 0.00359921, 0.981993, 512.53, 324.29)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "1",
+          "transform": "matrix(0.979993, -0.00359188, 0.00359188, 0.979993, 535, 329)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2028,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(486)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(486)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2028,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "1",
+          "transform": "matrix(1.03063, -0.0275281, 0.0275281, 1.03063, 677.48, 301.19)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(0.979651, -0.0261664, 0.0261664, 0.979651, 624.03, 257.69)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "1",
+          "transform": "matrix(1.02463, -0.0273679, 0.0273679, 1.02463, 674.77, 298.01)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2028,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(487)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(487)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2028,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "1",
+          "transform": "matrix(1.04864, -0.0276426, 0.0276426, 1.04864, 887.22, 294.7)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(1.00965, -0.0266149, 0.0266149, 1.00965, 910.39, 227.66)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "1",
+          "transform": "matrix(1.04064, -0.0274318, 0.0274318, 1.04064, 889.51, 291)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2028,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(488)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(488)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2027,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "1",
+          "transform": "matrix(1.01387, -0.0164581, 0.0164581, 1.01387, 1028.72, 329)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(1.06186, -0.0172372, 0.0172372, 1.06186, 1039.97, 317.85)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "1",
+          "transform": "matrix(1.01387, -0.0164581, 0.0164581, 1.01387, 1028.57, 329)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2027,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(489)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(489)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2028,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "1",
+          "transform": "matrix(0.992782, 0.0207958, -0.0207958, 0.992782, 1193.24, 329)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(0.992782, 0.0207958, -0.0207958, 0.992782, 1181.78, 329)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "1",
+          "transform": "matrix(0.992782, 0.0207958, -0.0207958, 0.992782, 1193.1, 329)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2028,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(490)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(490)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2027,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0.978",
+          "transform": "matrix(0.974634, 0.0267133, -0.0267133, 0.974634, 1291.96, 326.94)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(0.989628, 0.0271243, -0.0271243, 0.989628, 1271.3, 329)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "1",
+          "transform": "matrix(0.989628, 0.0271243, -0.0271243, 0.989628, 1282.62, 329)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2027,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(491)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(491)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2027,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0.895",
+          "transform": "matrix(0.920659, 0.0250731, -0.0250731, 0.920659, 1490.76, 321.38)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(0.993632, 0.0270604, -0.0270604, 0.993632, 1435.83, 329)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "0.939",
+          "transform": "matrix(0.951647, 0.025917, -0.025917, 0.951647, 1472.59, 324.54)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2027,
+        "returnedToStart": false
+      }
+    },
+    "startup:div>main>section>div:nth-of-type(1)>div:nth-of-type(492)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(492)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 2027,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0.827",
+          "transform": "matrix(0.867997, -0.00242391, 0.00242391, 0.867997, 1633.83, 318.3)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "matrix(0.987996, -0.00275901, 0.00275901, 0.987996, 1550.35, 329)",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "0.87",
+          "transform": "matrix(0.897997, -0.00250769, 0.00250769, 0.897997, 1615.58, 320.99)",
+          "filter": "none"
+        },
+        "sampleCount": 80,
+        "durationMs": 2027,
+        "returnedToStart": false
+      }
+    }
+  },
+  "declared": {
+    "declared:div.absolute.left-0": {
+      "hints": [
+        "class-marker",
+        "will-change:transform"
+      ],
+      "startState": {
+        "opacity": 0,
+        "transform": "none",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "block"
+      },
+      "text": null
+    },
+    "declared:div.absolute.inset-0": {
+      "hints": [
+        "transition-from-start-state"
+      ],
+      "temporal": {
+        "candidate": "weak",
+        "mechanism": "css-transition",
+        "durationMs": 300,
+        "delayMs": 0,
+        "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+        "signals": [
+          "transition-from-start-state"
+        ]
+      },
+      "startState": {
+        "opacity": 0,
+        "transform": "none",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "block"
+      },
+      "text": null
+    },
+    "declared:div.pointer-events-none.absolute": {
+      "hints": [
+        "class-marker",
+        "will-change:transform"
+      ],
+      "startState": {
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 864, 491)",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "block"
+      },
+      "text": "LandscapeSlow Burn"
+    },
+    "declared:span.inline-block.whitespace-pre": {
+      "hints": [
+        "class-marker",
+        "will-change:transform"
+      ],
+      "startState": {
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)",
+        "filter": "blur(0px)",
+        "visibility": "visible",
+        "display": "inline-block"
+      },
+      "text": "M"
+    },
+    "declared:html>body>a[5][1]": {
+      "hints": [
+        "will-change:transform"
+      ],
+      "startState": {
+        "opacity": 1,
+        "transform": "none",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "block"
+      },
+      "text": null
+    }
+  }
+}

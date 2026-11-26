@@ -1,0 +1,126 @@
+{
+  "name": "moments-about",
+  "url": "https://moments-template.modulify.website/about",
+  "width": 1728,
+  "createdAt": "2026-11-25T22:57:59.730Z",
+  "phaseOrder": [
+    "target",
+    "assets",
+    "measure",
+    "build",
+    "visual",
+    "coverage",
+    "strict",
+    "behavior",
+    "review",
+    "done"
+  ],
+  "phases": {
+    "target": {
+      "status": "pass",
+      "kind": "machine",
+      "runId": "326b9dfabd",
+      "sha256": "cce23f153f650b82",
+      "evidence": "Navigation destination /about, matched desktop viewport",
+      "ts": "2026-11-25T22:57:59.800Z",
+      "forced": false,
+      "blocked": false,
+      "overrode": []
+    },
+    "assets": {
+      "status": "pass",
+      "kind": "attested",
+      "runId": "12558bfa6f",
+      "sha256": "3445c3a395c925e6",
+      "evidence": "Stable live capture plus 15 local WOFF2 fonts and captured stylesheet",
+      "ts": "2026-11-25T23:00:41.785Z",
+      "forced": false,
+      "blocked": false,
+      "overrode": []
+    },
+    "measure": {
+      "status": "pass",
+      "kind": "machine",
+      "runId": "f7208c022f",
+      "sha256": "b841e6a2f282c704",
+      "evidence": "Stable live capture plus 15 local WOFF2 fonts and captured stylesheet",
+      "ts": "2026-11-25T23:00:41.872Z",
+      "forced": false,
+      "blocked": false,
+      "overrode": []
+    },
+    "build": {
+      "status": "pass",
+      "kind": "machine",
+      "runId": "4a01e4c14f",
+      "sha256": "edd0950d7d1c81df",
+      "evidence": "Final full-page capture with working relative asset paths and original gallery runtime",
+      "ts": "2026-11-25T23:12:32.588Z",
+      "forced": false,
+      "blocked": false,
+      "overrode": []
+    },
+    "visual": {
+      "status": "pass",
+      "kind": "machine",
+      "runId": "5ae8ad142d",
+      "sha256": "edd0950d7d1c81df",
+      "evidence": "Final full-page capture with working relative asset paths and original gallery runtime",
+      "ts": "2026-11-25T23:12:32.647Z",
+      "forced": false,
+      "blocked": false,
+      "overrode": []
+    },
+    "coverage": {
+      "status": "pass",
+      "kind": "machine",
+      "runId": "338d898387",
+      "sha256": "bc8edf6902ee1268",
+      "evidence": "Final full-page capture with working relative asset paths and original gallery runtime",
+      "ts": "2026-11-25T23:12:32.704Z",
+      "forced": false,
+      "blocked": false,
+      "overrode": []
+    },
+    "strict": {
+      "status": "pass",
+      "kind": "machine",
+      "runId": "83dc607b9a",
+      "sha256": "edd0950d7d1c81df",
+      "evidence": "Final full-page capture with working relative asset paths and original gallery runtime",
+      "ts": "2026-11-25T23:12:32.763Z",
+      "forced": false,
+      "blocked": false,
+      "overrode": []
+    },
+    "behavior": {
+      "status": "pass",
+      "kind": "machine",
+      "runId": "103be4b94e",
+      "sha256": "fc235b34d6d73d5f",
+      "evidence": "Trusted pointer confirmed identical badge hover on both pages; see behavior-deviations.json and worksheet",
+      "ts": "2026-11-25T23:12:38.541Z",
+      "forced": false,
+      "blocked": false,
+      "overrode": []
+    },
+    "review": {
+      "status": "pending",
+      "kind": "machine",
+      "runId": null,
+      "sha256": null,
+      "evidence": null,
+      "ts": null,
+      "forced": false
+    },
+    "done": {
+      "status": "pending",
+      "kind": "machine",
+      "runId": null,
+      "sha256": null,
+      "evidence": null,
+      "ts": null,
+      "forced": false
+    }
+  }
+}

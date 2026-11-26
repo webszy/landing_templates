@@ -1,0 +1,100 @@
+{
+  "schema": "pingfusi/verify-sampled@1",
+  "at": "2026-11-25T23:18:11.080Z",
+  "target": "moments",
+  "item": "pass-sampled-aa683fee",
+  "scope": "div>main>section>div:nth-of-type(1)>div:nth-of-type(485)",
+  "trigger": "load",
+  "fps": 60,
+  "frames": 240,
+  "stepMs": 16.666666666666668,
+  "scopes": [
+    "div>main>section>div:nth-of-type(1)>div:nth-of-type(485)"
+  ],
+  "props": [
+    "transform",
+    "opacity",
+    "filter",
+    "visibility"
+  ],
+  "tolerance": {
+    "translatePx": 1,
+    "scale": 0.02,
+    "rotateDeg": 0.5,
+    "opacity": 0.02,
+    "numeric": 0.02
+  },
+  "virtualTime": {
+    "live": {
+      "mode": "hooked-clock",
+      "fallbackReason": "virtual time does not drive frames on this Chrome (1 rAF frame(s) across a 200 virtual-ms advance; headless=new has no begin-frame control)",
+      "epochMs": 1700000000000,
+      "hookedSurface": "performance.now+Date.now+rAF+setTimeout/Interval+IntersectionObserver",
+      "settlePolicy": "drain+step+freeze",
+      "networkPinning": "fetch-batch+layout-batch",
+      "cacheDisabled": true,
+      "wallBarrierMs": 3000,
+      "freezeMs": 250
+    },
+    "clone": {
+      "mode": "hooked-clock",
+      "fallbackReason": "virtual time does not drive frames on this Chrome (1 rAF frame(s) across a 200 virtual-ms advance; headless=new has no begin-frame control)",
+      "epochMs": 1700000000000,
+      "hookedSurface": "performance.now+Date.now+rAF+setTimeout/Interval+IntersectionObserver",
+      "settlePolicy": "drain+step+freeze",
+      "networkPinning": "fetch-batch+layout-batch",
+      "cacheDisabled": true,
+      "wallBarrierMs": 3000,
+      "freezeMs": 250,
+      "waapiDrive": "currentTime-per-step"
+    }
+  },
+  "liveDoc": {
+    "file": "targets/moments/motion-doc.json",
+    "sha256_16": "dc3f42a476c88998"
+  },
+  "cloneDoc": {
+    "file": "targets/moments/motion-doc-clone-sampled.json",
+    "sha256_16": "14331beadafc158b"
+  },
+  "ok": true,
+  "tracks": [
+    {
+      "docTrackId": "t-4701c18051b4",
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(485)",
+      "cloneSelector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(485)",
+      "property": "transform",
+      "ongoing": true,
+      "frames": 240,
+      "fingerprint": "4701c18051b47b78752215f803b54cd86cb348eaa0e5d2ddf7ffc06b4300fae0",
+      "ok": true,
+      "misses": [],
+      "cloneTrackId": "t-00b558a6a8f3",
+      "missCount": 0
+    }
+  ],
+  "postWindow": {
+    "frames": 30,
+    "ok": true,
+    "tracks": [
+      {
+        "docTrackId": "t-4701c18051b4",
+        "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(485)",
+        "cloneSelector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(485)",
+        "property": "transform",
+        "ongoing": true,
+        "cloneMoving": true,
+        "medianPerFrame": {
+          "tx": -0.12,
+          "ty": 0.01,
+          "sx": 0,
+          "sy": 0,
+          "rot": 0
+        },
+        "ok": true
+      }
+    ],
+    "firstMismatch": null
+  },
+  "firstMismatch": null
+}

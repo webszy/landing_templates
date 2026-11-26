@@ -1,0 +1,128 @@
+{
+  "name": "moments",
+  "url": "https://moments-template.modulify.website/",
+  "width": 1728,
+  "createdAt": "2026-11-25T22:57:01.136Z",
+  "phaseOrder": [
+    "target",
+    "assets",
+    "measure",
+    "build",
+    "visual",
+    "coverage",
+    "strict",
+    "behavior",
+    "review",
+    "done"
+  ],
+  "phases": {
+    "target": {
+      "status": "pass",
+      "kind": "machine",
+      "runId": "33759cd65e",
+      "sha256": "a492dc8c9b24a342",
+      "evidence": "Requested Moments homepage at 1728 CSS pixels",
+      "ts": "2026-11-25T22:57:01.258Z",
+      "forced": false,
+      "blocked": false,
+      "overrode": []
+    },
+    "assets": {
+      "status": "pass",
+      "kind": "attested",
+      "runId": "bad76fe10b",
+      "sha256": "a4097e20449d36a8",
+      "evidence": "Captured DOM, local assets and full-width dual measurements; exact gate result in ledger",
+      "ts": "2026-11-25T23:05:53.542Z",
+      "forced": false,
+      "blocked": false,
+      "overrode": []
+    },
+    "measure": {
+      "status": "pass",
+      "kind": "machine",
+      "runId": "9ca8916e9d",
+      "sha256": "97be5da78cabfc6f",
+      "evidence": "Captured DOM, local assets and full-width dual measurements; exact gate result in ledger",
+      "ts": "2026-11-25T23:05:53.648Z",
+      "forced": false,
+      "blocked": false,
+      "overrode": []
+    },
+    "build": {
+      "status": "pass",
+      "kind": "machine",
+      "runId": "525db89744",
+      "sha256": "ecffd2f2cf3d7d9f",
+      "evidence": "Final full-page capture with working relative asset paths and original gallery runtime",
+      "ts": "2026-11-25T23:12:32.295Z",
+      "forced": false,
+      "blocked": false,
+      "overrode": []
+    },
+    "visual": {
+      "status": "pass",
+      "kind": "machine",
+      "runId": "b9f2b0632d",
+      "sha256": "ecffd2f2cf3d7d9f",
+      "evidence": "Final full-page capture with working relative asset paths and original gallery runtime",
+      "ts": "2026-11-25T23:12:32.366Z",
+      "forced": false,
+      "blocked": false,
+      "overrode": []
+    },
+    "coverage": {
+      "status": "pass",
+      "kind": "machine",
+      "runId": "c6381a5256",
+      "sha256": "7608ce5d1d13b868",
+      "evidence": "Final full-page capture with working relative asset paths and original gallery runtime",
+      "ts": "2026-11-25T23:12:32.435Z",
+      "forced": false,
+      "blocked": false,
+      "overrode": []
+    },
+    "strict": {
+      "status": "pass",
+      "kind": "machine",
+      "runId": "7baae92a2c",
+      "sha256": "ecffd2f2cf3d7d9f",
+      "evidence": "Final full-page capture with working relative asset paths and original gallery runtime",
+      "ts": "2026-11-25T23:12:32.529Z",
+      "forced": false,
+      "blocked": false,
+      "overrode": []
+    },
+    "behavior": {
+      "status": "pass",
+      "kind": "machine",
+      "runId": "fd50dc3f19",
+      "sha256": null,
+      "evidence": "Repeated full behavior-capture with visible Chrome measured continuous requestAnimationFrame movement at different wall-clock phases; latest run has 48 rows outside the real-time tolerance. Original gallery runtime is local. Routed virtual-clock sampling passed determinism and verify-sampled for pass-sampled-339ed9b6 over 240 frames plus 30 post-window frames. This single track cannot certify the entire wall. Request independent side-by-side review of cursor and gallery behavior.",
+      "ts": "2026-11-25T23:14:20.527Z",
+      "forced": true,
+      "blocked": true,
+      "overrode": [
+        "blocked-env"
+      ]
+    },
+    "review": {
+      "status": "pending",
+      "kind": "machine",
+      "runId": null,
+      "sha256": null,
+      "evidence": null,
+      "ts": null,
+      "forced": false
+    },
+    "done": {
+      "status": "pending",
+      "kind": "machine",
+      "runId": null,
+      "sha256": null,
+      "evidence": null,
+      "ts": null,
+      "forced": false
+    }
+  }
+}

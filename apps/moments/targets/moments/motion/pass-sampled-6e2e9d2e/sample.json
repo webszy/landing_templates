@@ -1,0 +1,133 @@
+{
+  "schema": "pingfusi/motion-sample@1",
+  "at": "2026-11-25T23:20:36.252Z",
+  "target": "moments",
+  "item": "pass-sampled-6e2e9d2e",
+  "url": "https://moments-template.modulify.website/",
+  "viewport": {
+    "width": 1728,
+    "height": 982,
+    "dpr": 2,
+    "sources": {
+      "width": "target.json",
+      "height": "live.json",
+      "dpr": "live.json"
+    }
+  },
+  "fps": 60,
+  "frames": 240,
+  "stepMs": 16.666666666666668,
+  "trigger": "load",
+  "scopes": [
+    "div>main>section>div:nth-of-type(1)>div:nth-of-type(563)"
+  ],
+  "props": [
+    "transform",
+    "opacity",
+    "filter",
+    "visibility"
+  ],
+  "virtualTime": {
+    "mode": "hooked-clock",
+    "fallbackReason": "virtual time does not drive frames on this Chrome (1 rAF frame(s) across a 200 virtual-ms advance; headless=new has no begin-frame control)",
+    "epochMs": 1700000000000,
+    "hookedSurface": "performance.now+Date.now+rAF+setTimeout/Interval+IntersectionObserver",
+    "settlePolicy": "drain+step+freeze",
+    "networkPinning": "fetch-batch+layout-batch",
+    "cacheDisabled": true,
+    "wallBarrierMs": 3000,
+    "freezeMs": 250
+  },
+  "settle": {
+    "loadFrames": 0,
+    "preTriggerFrames": 120,
+    "loadDriftMs": null,
+    "preTriggerMs": null,
+    "frames": 120,
+    "policy": "hooked-clock-step",
+    "resourcesAtRecord": 86,
+    "network": {
+      "batches": 10,
+      "released": 87,
+      "streamingExcluded": 0,
+      "layoutBatchReleased": 61,
+      "heldAtStop": 0
+    }
+  },
+  "probe": {
+    "where": "about:blank (a stepped clock cannot re-prove rAF on the loaded page)",
+    "rafHz": 64
+  },
+  "recorder": {
+    "tracking": 1,
+    "skipped": {
+      "agentDom": 0
+    },
+    "writesObserved": true,
+    "truncated": false,
+    "writes": 240
+  },
+  "sampling": {
+    "fps": 60,
+    "stepMs": 16.666666666666668,
+    "frames": 240,
+    "elements": 1,
+    "tracks": 1,
+    "staticDropped": 3,
+    "unaddressable": 0,
+    "writesTotal": 240,
+    "writesMerged": 240,
+    "truncated": false,
+    "ongoing": 1
+  },
+  "determinism": {
+    "runs": 2,
+    "identical": true,
+    "resourcesAtRecord": [
+      86,
+      85
+    ],
+    "loadFrames": [
+      0,
+      0
+    ]
+  },
+  "fit": {
+    "attempted": 2,
+    "attached": [
+      {
+        "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(563)",
+        "property": "transform",
+        "channel": "tx",
+        "kind": "marquee",
+        "nrmse": 0.00971
+      },
+      {
+        "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(563)",
+        "property": "transform",
+        "channel": "ty",
+        "kind": "tween",
+        "nrmse": 0.00019
+      }
+    ],
+    "rejected": 0,
+    "reclassified": [
+      {
+        "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(563)",
+        "property": "transform",
+        "channel": "tx",
+        "from": "tween",
+        "to": "marquee",
+        "velocityPxPerSec": 7.8353
+      }
+    ]
+  },
+  "ok": true,
+  "sampledTrackIds": [
+    "t-68d066a53728"
+  ],
+  "doc": {
+    "file": "targets/moments/motion-doc.json",
+    "tracks": 199
+  }
+}

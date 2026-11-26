@@ -1,0 +1,3754 @@
+{
+  "schema": "pingfusi/motion-sample@1",
+  "at": "2026-11-25T23:05:42.061Z",
+  "target": "moments",
+  "item": "auto (capture-run)",
+  "url": "https://moments-template.modulify.website/",
+  "viewport": {
+    "width": 1728,
+    "height": 982,
+    "dpr": 2,
+    "sources": {
+      "width": "target.json",
+      "height": "live.json",
+      "dpr": "live.json"
+    }
+  },
+  "detected": [
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(248)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(249)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(250)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(251)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(252)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(253)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(254)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(255)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(256)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(257)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(258)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(259)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(260)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(261)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(262)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(263)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(264)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(265)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(286)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(287)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(288)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(289)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(290)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(291)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(292)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(293)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(294)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(295)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(296)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(297)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(298)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(299)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(300)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(301)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(302)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(325)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(326)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(327)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(328)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(329)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(330)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(331)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(332)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(333)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(334)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(335)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(336)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(337)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(338)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(339)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(340)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(341)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(362)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(363)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(364)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(365)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(366)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(367)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(368)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(369)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(370)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(371)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(372)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(373)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(374)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(375)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(376)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(377)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(378)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(401)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(402)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(403)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(404)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(405)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(406)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(407)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(408)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(409)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(410)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(411)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(412)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(413)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(414)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(415)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(416)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(417)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(439)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(440)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(441)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(442)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(443)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(444)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(445)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(446)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(447)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(448)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(449)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(450)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(451)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(452)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(453)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(454)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(455)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(456)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(478)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(479)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(480)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(481)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(482)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(483)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(484)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(485)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(486)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(487)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(488)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(489)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(490)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(491)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(492)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(493)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(494)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(495)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(517)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(518)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(519)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(520)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(521)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(522)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(523)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(524)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(525)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(526)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(527)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(528)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(529)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(530)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(531)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(532)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(555)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(556)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(557)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(558)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(559)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(560)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(561)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(562)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(563)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(564)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(565)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(566)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(567)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(568)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(569)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(570)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(571)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(572)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(593)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(594)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(595)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(596)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(597)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(598)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(599)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(600)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(601)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(602)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(603)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(604)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(605)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(606)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(607)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(608)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(609)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(631)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(632)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(633)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(634)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(635)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(636)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(637)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(638)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(639)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(640)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(641)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(642)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(643)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(644)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(645)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(646)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(667)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(668)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(669)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(670)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(671)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(672)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(673)",
+      "property": "transform",
+      "depth": 0
+    },
+    {
+      "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(674)",
+      "property": "transform",
+      "depth": 0
+    }
+  ],
+  "depthsProbed": 1,
+  "runs": [
+    {
+      "trigger": "load",
+      "scopes": [
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(248)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(254)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(256)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(261)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(263)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(265)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(250)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(251)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(252)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(253)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(255)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(259)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(262)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(264)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(249)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(257)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(258)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(260)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(286)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(295)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(294)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(296)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(298)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(299)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(288)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(289)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(291)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(293)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(297)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(300)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(301)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(302)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(287)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(290)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(292)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(335)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(338)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(339)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(326)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(327)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(329)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(330)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(331)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(332)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(333)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(336)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(340)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(325)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(328)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(334)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(337)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(341)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(377)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(363)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(367)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(374)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(375)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(378)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(362)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(365)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(369)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(370)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(371)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(372)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(373)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(376)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(364)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(366)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(368)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(401)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(408)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(416)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(403)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(405)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(407)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(409)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(413)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(415)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(402)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(410)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(412)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(417)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(404)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(406)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(414)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(411)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(447)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(446)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(448)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(487)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(449)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(440)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(444)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(442)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(445)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(450)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(451)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(452)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(453)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(456)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(439)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(443)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(454)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(455)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(441)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(486)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(488)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(479)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(480)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(489)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(490)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(478)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(484)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(491)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(494)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(495)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(481)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(482)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(483)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(485)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(492)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(493)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(526)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(520)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(522)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(523)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(528)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(532)"
+      ],
+      "fps": 60,
+      "frames": 240,
+      "stepMs": 16.666666666666668,
+      "virtualTime": {
+        "mode": "hooked-clock",
+        "fallbackReason": "virtual time does not drive frames on this Chrome (0 rAF frame(s) across a 200 virtual-ms advance; headless=new has no begin-frame control)",
+        "epochMs": 1700000000000,
+        "hookedSurface": "performance.now+Date.now+rAF+setTimeout/Interval+IntersectionObserver",
+        "settlePolicy": "drain+step+freeze",
+        "networkPinning": "fetch-batch+layout-batch",
+        "cacheDisabled": true,
+        "wallBarrierMs": 3000,
+        "freezeMs": 250
+      },
+      "settle": {
+        "loadFrames": 0,
+        "preTriggerFrames": 120,
+        "loadDriftMs": null,
+        "preTriggerMs": null,
+        "frames": 120,
+        "policy": "hooked-clock-step",
+        "resourcesAtRecord": 85,
+        "network": {
+          "batches": 10,
+          "released": 86,
+          "streamingExcluded": 0,
+          "layoutBatchReleased": 61,
+          "heldAtStop": 0
+        }
+      },
+      "recorder": {
+        "tracking": 128,
+        "truncated": true,
+        "writes": 5000
+      },
+      "sampling": {
+        "fps": 60,
+        "stepMs": 16.666666666666668,
+        "frames": 240,
+        "elements": 128,
+        "tracks": 129,
+        "staticDropped": 383,
+        "unaddressable": 0,
+        "writesTotal": 5000,
+        "writesMerged": 5000,
+        "truncated": true,
+        "ongoing": 55
+      },
+      "determinism": {
+        "runs": 1
+      },
+      "fit": {
+        "attempted": 158,
+        "attached": [
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(248)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.00021
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(254)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.00021
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(256)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.00021
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(261)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.00021
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(263)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.00021
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(265)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.00021
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(250)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.00021
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(251)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.00021
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(252)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.00021
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(253)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.00021
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(255)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.00021
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(259)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.00021
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(262)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.00021
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(264)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.00021
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(249)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.00021
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(257)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.00021
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(258)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.00021
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(260)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.00021
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(286)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.00019
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(295)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.00019
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(294)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.00023
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(296)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.00021
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(298)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.00019
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(299)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.00021
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(288)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.00023
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(289)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.00019
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(291)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.00023
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(293)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.00021
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(297)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.00023
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(300)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.00023
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(301)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.00019
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(302)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.00021
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(287)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.00021
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(290)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.00021
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(292)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.00019
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(335)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "marquee",
+            "nrmse": 0.00011
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(338)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "marquee",
+            "nrmse": 0.00011
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(339)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "marquee",
+            "nrmse": 0.00011
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(326)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "marquee",
+            "nrmse": 0.00011
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(327)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "marquee",
+            "nrmse": 0.00011
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(329)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "marquee",
+            "nrmse": 0.00011
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(330)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "marquee",
+            "nrmse": 0.00011
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(331)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "marquee",
+            "nrmse": 0.00011
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(332)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "marquee",
+            "nrmse": 0.00011
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(333)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "marquee",
+            "nrmse": 0.00011
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(336)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "marquee",
+            "nrmse": 0.00011
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(340)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "marquee",
+            "nrmse": 0.00011
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(325)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "marquee",
+            "nrmse": 0.00011
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(328)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "marquee",
+            "nrmse": 0.00011
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(334)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "marquee",
+            "nrmse": 0.00011
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(337)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "marquee",
+            "nrmse": 0.00011
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(341)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "marquee",
+            "nrmse": 0.00011
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(377)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.00024
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(363)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.00025
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(367)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.00026
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(374)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.00026
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(375)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.00025
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(378)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.00026
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(362)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.00025
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(365)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.00023
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(369)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.00023
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(370)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.00026
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(371)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.00025
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(372)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.00022
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(373)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.00024
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(376)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.00022
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(364)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.00023
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(366)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.00025
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(368)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.00023
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(401)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "marquee",
+            "nrmse": 0.00008
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(408)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "marquee",
+            "nrmse": 0.00009
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(416)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "marquee",
+            "nrmse": 0.00008
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(403)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "marquee",
+            "nrmse": 0.00008
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(405)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "marquee",
+            "nrmse": 0.00008
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(407)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "marquee",
+            "nrmse": 0.00008
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(409)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "marquee",
+            "nrmse": 0.00016
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(413)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "marquee",
+            "nrmse": 0.00008
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(415)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "marquee",
+            "nrmse": 0.00008
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(402)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "marquee",
+            "nrmse": 0.00008
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(410)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "marquee",
+            "nrmse": 0.00008
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(412)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "marquee",
+            "nrmse": 0.00008
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(417)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "spring",
+            "nrmse": 0.00025
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(417)",
+            "property": "transform",
+            "channel": "ty",
+            "kind": "tween",
+            "nrmse": 0
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(417)",
+            "property": "opacity",
+            "channel": "opacity",
+            "kind": "tween",
+            "nrmse": 0
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(404)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "marquee",
+            "nrmse": 0.00008
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(406)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "marquee",
+            "nrmse": 0.00008
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(414)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "marquee",
+            "nrmse": 0.00008
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(411)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "marquee",
+            "nrmse": 0.00008
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(447)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.0002
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(446)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.00022
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(446)",
+            "property": "transform",
+            "channel": "ty",
+            "kind": "tween",
+            "nrmse": 0.00071
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(448)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.00022
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(448)",
+            "property": "transform",
+            "channel": "ty",
+            "kind": "tween",
+            "nrmse": 0.00077
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(487)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "marquee",
+            "nrmse": 0.00849
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(487)",
+            "property": "transform",
+            "channel": "ty",
+            "kind": "tween",
+            "nrmse": 0.0002
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(449)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.00023
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(449)",
+            "property": "transform",
+            "channel": "ty",
+            "kind": "tween",
+            "nrmse": 0.00108
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(440)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.00021
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(444)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.00021
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(442)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.00022
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(445)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.00022
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(450)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.00021
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(451)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.00017
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(452)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.00021
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(453)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.0002
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(456)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.00021
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(439)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.00017
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(443)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.00017
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(454)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.00021
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(455)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.00017
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(441)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.0002
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(486)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "marquee",
+            "nrmse": 0.00851
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(486)",
+            "property": "transform",
+            "channel": "ty",
+            "kind": "marquee",
+            "nrmse": 0.01095
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(486)",
+            "property": "transform",
+            "channel": "sx",
+            "kind": "tween",
+            "nrmse": 0.011
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(486)",
+            "property": "transform",
+            "channel": "sy",
+            "kind": "tween",
+            "nrmse": 0.011
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(488)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.00019
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(488)",
+            "property": "transform",
+            "channel": "ty",
+            "kind": "tween",
+            "nrmse": 0.00029
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(479)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "marquee",
+            "nrmse": 0.00008
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(480)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "marquee",
+            "nrmse": 0.00008
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(489)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "marquee",
+            "nrmse": 0.00495
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(490)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "marquee",
+            "nrmse": 0.00008
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(478)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "marquee",
+            "nrmse": 0.00008
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(484)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "marquee",
+            "nrmse": 0.00008
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(491)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "marquee",
+            "nrmse": 0.00008
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(494)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "marquee",
+            "nrmse": 0.00008
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(495)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "marquee",
+            "nrmse": 0.00008
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(481)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "marquee",
+            "nrmse": 0.00008
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(482)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "marquee",
+            "nrmse": 0.00008
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(483)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "marquee",
+            "nrmse": 0.00008
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(485)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "marquee",
+            "nrmse": 0.00505
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(485)",
+            "property": "transform",
+            "channel": "ty",
+            "kind": "tween",
+            "nrmse": 0.00129
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(492)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "marquee",
+            "nrmse": 0.00008
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(493)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "marquee",
+            "nrmse": 0.00008
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(526)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.00025
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(520)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "marquee",
+            "nrmse": 0.00007
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(522)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "marquee",
+            "nrmse": 0.00634
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(523)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.00038
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(523)",
+            "property": "transform",
+            "channel": "sx",
+            "kind": "tween",
+            "nrmse": 0.00669
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(523)",
+            "property": "transform",
+            "channel": "sy",
+            "kind": "tween",
+            "nrmse": 0.00669
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(528)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "marquee",
+            "nrmse": 0.00007
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(532)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "marquee",
+            "nrmse": 0.00007
+          }
+        ],
+        "rejected": 0,
+        "reclassified": [
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(335)",
+            "property": "transform",
+            "channel": "tx",
+            "from": "tween",
+            "to": "marquee",
+            "velocityPxPerSec": 6.561
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(338)",
+            "property": "transform",
+            "channel": "tx",
+            "from": "tween",
+            "to": "marquee",
+            "velocityPxPerSec": 6.5609
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(339)",
+            "property": "transform",
+            "channel": "tx",
+            "from": "tween",
+            "to": "marquee",
+            "velocityPxPerSec": 6.561
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(326)",
+            "property": "transform",
+            "channel": "tx",
+            "from": "tween",
+            "to": "marquee",
+            "velocityPxPerSec": 6.561
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(327)",
+            "property": "transform",
+            "channel": "tx",
+            "from": "tween",
+            "to": "marquee",
+            "velocityPxPerSec": 6.561
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(329)",
+            "property": "transform",
+            "channel": "tx",
+            "from": "tween",
+            "to": "marquee",
+            "velocityPxPerSec": 6.561
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(330)",
+            "property": "transform",
+            "channel": "tx",
+            "from": "tween",
+            "to": "marquee",
+            "velocityPxPerSec": 6.561
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(331)",
+            "property": "transform",
+            "channel": "tx",
+            "from": "tween",
+            "to": "marquee",
+            "velocityPxPerSec": 6.561
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(332)",
+            "property": "transform",
+            "channel": "tx",
+            "from": "tween",
+            "to": "marquee",
+            "velocityPxPerSec": 6.561
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(333)",
+            "property": "transform",
+            "channel": "tx",
+            "from": "tween",
+            "to": "marquee",
+            "velocityPxPerSec": 6.561
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(336)",
+            "property": "transform",
+            "channel": "tx",
+            "from": "tween",
+            "to": "marquee",
+            "velocityPxPerSec": 6.561
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(340)",
+            "property": "transform",
+            "channel": "tx",
+            "from": "tween",
+            "to": "marquee",
+            "velocityPxPerSec": 6.561
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(325)",
+            "property": "transform",
+            "channel": "tx",
+            "from": "tween",
+            "to": "marquee",
+            "velocityPxPerSec": 6.561
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(328)",
+            "property": "transform",
+            "channel": "tx",
+            "from": "tween",
+            "to": "marquee",
+            "velocityPxPerSec": 6.5609
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(334)",
+            "property": "transform",
+            "channel": "tx",
+            "from": "tween",
+            "to": "marquee",
+            "velocityPxPerSec": 6.561
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(337)",
+            "property": "transform",
+            "channel": "tx",
+            "from": "tween",
+            "to": "marquee",
+            "velocityPxPerSec": 6.561
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(341)",
+            "property": "transform",
+            "channel": "tx",
+            "from": "tween",
+            "to": "marquee",
+            "velocityPxPerSec": 6.561
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(401)",
+            "property": "transform",
+            "channel": "tx",
+            "from": "tween",
+            "to": "marquee",
+            "velocityPxPerSec": 9.2043
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(408)",
+            "property": "transform",
+            "channel": "tx",
+            "from": "tween",
+            "to": "marquee",
+            "velocityPxPerSec": 9.1727
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(416)",
+            "property": "transform",
+            "channel": "tx",
+            "from": "tween",
+            "to": "marquee",
+            "velocityPxPerSec": 9.2043
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(403)",
+            "property": "transform",
+            "channel": "tx",
+            "from": "tween",
+            "to": "marquee",
+            "velocityPxPerSec": 9.2043
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(405)",
+            "property": "transform",
+            "channel": "tx",
+            "from": "tween",
+            "to": "marquee",
+            "velocityPxPerSec": 9.2043
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(407)",
+            "property": "transform",
+            "channel": "tx",
+            "from": "tween",
+            "to": "marquee",
+            "velocityPxPerSec": 9.2043
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(409)",
+            "property": "transform",
+            "channel": "tx",
+            "from": "tween",
+            "to": "marquee",
+            "velocityPxPerSec": 9.2287
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(413)",
+            "property": "transform",
+            "channel": "tx",
+            "from": "tween",
+            "to": "marquee",
+            "velocityPxPerSec": 9.2043
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(415)",
+            "property": "transform",
+            "channel": "tx",
+            "from": "tween",
+            "to": "marquee",
+            "velocityPxPerSec": 9.2043
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(402)",
+            "property": "transform",
+            "channel": "tx",
+            "from": "tween",
+            "to": "marquee",
+            "velocityPxPerSec": 9.2043
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(410)",
+            "property": "transform",
+            "channel": "tx",
+            "from": "tween",
+            "to": "marquee",
+            "velocityPxPerSec": 9.2035
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(412)",
+            "property": "transform",
+            "channel": "tx",
+            "from": "tween",
+            "to": "marquee",
+            "velocityPxPerSec": 9.2043
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(404)",
+            "property": "transform",
+            "channel": "tx",
+            "from": "tween",
+            "to": "marquee",
+            "velocityPxPerSec": 9.2043
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(406)",
+            "property": "transform",
+            "channel": "tx",
+            "from": "tween",
+            "to": "marquee",
+            "velocityPxPerSec": 9.2043
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(414)",
+            "property": "transform",
+            "channel": "tx",
+            "from": "tween",
+            "to": "marquee",
+            "velocityPxPerSec": 9.2043
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(411)",
+            "property": "transform",
+            "channel": "tx",
+            "from": "tween",
+            "to": "marquee",
+            "velocityPxPerSec": 9.2043
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(487)",
+            "property": "transform",
+            "channel": "tx",
+            "from": "tween",
+            "to": "marquee",
+            "velocityPxPerSec": 17.2698
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(486)",
+            "property": "transform",
+            "channel": "tx",
+            "from": "tween",
+            "to": "marquee",
+            "velocityPxPerSec": 6.1246
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(486)",
+            "property": "transform",
+            "channel": "ty",
+            "from": "tween",
+            "to": "marquee",
+            "velocityPxPerSec": 5.2152
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(479)",
+            "property": "transform",
+            "channel": "tx",
+            "from": "tween",
+            "to": "marquee",
+            "velocityPxPerSec": 8.7098
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(480)",
+            "property": "transform",
+            "channel": "tx",
+            "from": "tween",
+            "to": "marquee",
+            "velocityPxPerSec": 8.7097
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(489)",
+            "property": "transform",
+            "channel": "tx",
+            "from": "tween",
+            "to": "marquee",
+            "velocityPxPerSec": 7.9077
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(490)",
+            "property": "transform",
+            "channel": "tx",
+            "from": "tween",
+            "to": "marquee",
+            "velocityPxPerSec": 8.7097
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(478)",
+            "property": "transform",
+            "channel": "tx",
+            "from": "tween",
+            "to": "marquee",
+            "velocityPxPerSec": 8.7097
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(484)",
+            "property": "transform",
+            "channel": "tx",
+            "from": "tween",
+            "to": "marquee",
+            "velocityPxPerSec": 8.7097
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(491)",
+            "property": "transform",
+            "channel": "tx",
+            "from": "tween",
+            "to": "marquee",
+            "velocityPxPerSec": 8.7098
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(494)",
+            "property": "transform",
+            "channel": "tx",
+            "from": "tween",
+            "to": "marquee",
+            "velocityPxPerSec": 8.7097
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(495)",
+            "property": "transform",
+            "channel": "tx",
+            "from": "tween",
+            "to": "marquee",
+            "velocityPxPerSec": 8.7098
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(481)",
+            "property": "transform",
+            "channel": "tx",
+            "from": "tween",
+            "to": "marquee",
+            "velocityPxPerSec": 8.7098
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(482)",
+            "property": "transform",
+            "channel": "tx",
+            "from": "tween",
+            "to": "marquee",
+            "velocityPxPerSec": 8.7097
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(483)",
+            "property": "transform",
+            "channel": "tx",
+            "from": "tween",
+            "to": "marquee",
+            "velocityPxPerSec": 8.7098
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(485)",
+            "property": "transform",
+            "channel": "tx",
+            "from": "tween",
+            "to": "marquee",
+            "velocityPxPerSec": 7.3185
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(492)",
+            "property": "transform",
+            "channel": "tx",
+            "from": "tween",
+            "to": "marquee",
+            "velocityPxPerSec": 8.7097
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(493)",
+            "property": "transform",
+            "channel": "tx",
+            "from": "tween",
+            "to": "marquee",
+            "velocityPxPerSec": 8.7098
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(520)",
+            "property": "transform",
+            "channel": "tx",
+            "from": "tween",
+            "to": "marquee",
+            "velocityPxPerSec": 10.3574
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(522)",
+            "property": "transform",
+            "channel": "tx",
+            "from": "tween",
+            "to": "marquee",
+            "velocityPxPerSec": 9.8539
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(528)",
+            "property": "transform",
+            "channel": "tx",
+            "from": "tween",
+            "to": "marquee",
+            "velocityPxPerSec": 10.3574
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(532)",
+            "property": "transform",
+            "channel": "tx",
+            "from": "tween",
+            "to": "marquee",
+            "velocityPxPerSec": 10.3574
+          }
+        ]
+      },
+      "sampledTrackIds": [
+        "t-8f5d84813290",
+        "t-18c234bd3f08",
+        "t-37e3f66c7892",
+        "t-c53d16715e76",
+        "t-fdcd9ac174f8",
+        "t-556cdc2e2423",
+        "t-f04b8e8e80da",
+        "t-cae9b4b1871e",
+        "t-1bd9d6a646d0",
+        "t-816cd94174e4",
+        "t-dfd1a0cef8e4",
+        "t-559707049055",
+        "t-e4f655dc47bb",
+        "t-7dff07b788b7",
+        "t-cd739febcbe2",
+        "t-4ae0220746a6",
+        "t-1d104d934dfc",
+        "t-b45268339776",
+        "t-e56713476115",
+        "t-028e741c8dac",
+        "t-3e2f8f589c94",
+        "t-8d09665a9eda",
+        "t-e8aff4813137",
+        "t-1996a1b5e9b8",
+        "t-31b4e75b63f4",
+        "t-bb58475d2a10",
+        "t-d3367a837e5d",
+        "t-1000e3163ed7",
+        "t-b71da7fd1f89",
+        "t-42727fa7ef31",
+        "t-013d2aaa03ff",
+        "t-42c3efd07a13",
+        "t-05b82726ed43",
+        "t-de6f53bb506f",
+        "t-d4584f3643d5",
+        "t-8e84d30ed4b8",
+        "t-4fe6a3acc019",
+        "t-72945b0563e1",
+        "t-3eb9a93a56d0",
+        "t-7da887dc378e",
+        "t-57af72acbb78",
+        "t-704a3bc81785",
+        "t-80ea9ba82f0a",
+        "t-1c98635c1b74",
+        "t-ff6818729cc5",
+        "t-2a2a6cd243bb",
+        "t-5ee3e7aca0e0",
+        "t-485c9d092e6a",
+        "t-396db50f31b4",
+        "t-e8673bbc96df",
+        "t-ee77fae683e7",
+        "t-2eab69bf7923",
+        "t-85746f37de91",
+        "t-8484f14d3635",
+        "t-2a754866f6ba",
+        "t-e47e7df35068",
+        "t-0b8d144a2fe1",
+        "t-e9968e79ac0d",
+        "t-ccd89edba0d0",
+        "t-4b8b3d5b7703",
+        "t-df428de509ce",
+        "t-b14070e9644a",
+        "t-d9775d84f12a",
+        "t-b9aa55851475",
+        "t-618c26283dac",
+        "t-511f91efd4ce",
+        "t-3cfad0159c13",
+        "t-d2e2c63dd1bc",
+        "t-9988891fe77c",
+        "t-e5c4f6829c59",
+        "t-9419b465569a",
+        "t-b2578d2aabc1",
+        "t-a7fe2f7546a5",
+        "t-53d10b5c3dc5",
+        "t-e73a93e6c7b9",
+        "t-2608a70213b6",
+        "t-3eaa1daffc9b",
+        "t-7290a4b636c0",
+        "t-d2dfdb15b615",
+        "t-9740064ffab7",
+        "t-01c6d6fc7ec0",
+        "t-7794b572b0d1",
+        "t-982e09965ef8",
+        "t-fc4e1b1e856e",
+        "t-cfc313fb7340",
+        "t-ccba58fa818d",
+        "t-6272be27e15c",
+        "t-63bb8e07c8f6",
+        "t-2475069108f6",
+        "t-1d1442937370",
+        "t-d94ffdb7453f",
+        "t-234f076c95ab",
+        "t-8b2f28f1e02d",
+        "t-99b710f5f0de",
+        "t-1dffcea1a77d",
+        "t-9f1559c40b8f",
+        "t-c8081a42c2dd",
+        "t-5e7dae2d668d",
+        "t-da09227860af",
+        "t-472e69f5c3bb",
+        "t-170058c0d375",
+        "t-dac71db95224",
+        "t-e28ab0b922b3",
+        "t-1c410fc4377b",
+        "t-48b3d0286388",
+        "t-06936998c894",
+        "t-8fa5c4796621",
+        "t-625f3dd3076f",
+        "t-ce4249821766",
+        "t-b69b254680cd",
+        "t-be3c073d75a9",
+        "t-1f4e7b83a3fe",
+        "t-dcb95e76b305",
+        "t-ccb7951da709",
+        "t-fb3f0197e26b",
+        "t-78a027a10023",
+        "t-a93c69a689a0",
+        "t-5a204271254c",
+        "t-5709e3fb8d4b",
+        "t-c9b3f6de1bce",
+        "t-4701c18051b4",
+        "t-bf91745e8e22",
+        "t-b6a1b3aec247",
+        "t-64e7aaa98cd8",
+        "t-d0d35f56c645",
+        "t-f7b21daffd80",
+        "t-f76d4cebc68a",
+        "t-87db501cd81a",
+        "t-956d4a88cac1"
+      ]
+    },
+    {
+      "trigger": "scroll-to:div>main>section>div:nth-of-type(1)>div:nth-of-type(517)",
+      "scopes": [
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(517)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(518)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(519)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(521)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(524)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(525)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(527)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(529)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(531)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(530)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(560)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(570)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(572)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(556)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(557)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(559)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(568)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(569)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(555)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(567)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(571)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(558)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(561)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(566)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(562)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(565)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(563)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(604)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(609)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(593)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(595)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(598)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(605)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(606)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(608)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(596)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(597)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(599)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(607)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(594)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(600)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(603)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(564)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(601)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(602)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(645)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(631)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(644)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(634)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(636)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(639)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(641)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(646)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(632)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(633)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(635)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(637)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(638)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(642)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(643)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(640)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(669)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(671)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(672)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(668)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(673)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(667)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(670)",
+        "div>main>section>div:nth-of-type(1)>div:nth-of-type(674)"
+      ],
+      "fps": 60,
+      "frames": 240,
+      "stepMs": 16.666666666666668,
+      "virtualTime": {
+        "mode": "hooked-clock",
+        "fallbackReason": "virtual time does not drive frames on this Chrome (0 rAF frame(s) across a 200 virtual-ms advance; headless=new has no begin-frame control)",
+        "epochMs": 1700000000000,
+        "hookedSurface": "performance.now+Date.now+rAF+setTimeout/Interval+IntersectionObserver",
+        "settlePolicy": "drain+step+freeze",
+        "networkPinning": "fetch-batch+layout-batch",
+        "cacheDisabled": true,
+        "wallBarrierMs": 3000,
+        "freezeMs": 250
+      },
+      "settle": {
+        "loadFrames": 0,
+        "preTriggerFrames": 120,
+        "loadDriftMs": null,
+        "preTriggerMs": null,
+        "frames": 120,
+        "policy": "hooked-clock-step",
+        "resourcesAtRecord": 85,
+        "network": {
+          "batches": 11,
+          "released": 86,
+          "streamingExcluded": 0,
+          "layoutBatchReleased": 61,
+          "heldAtStop": 0
+        }
+      },
+      "recorder": {
+        "tracking": 69,
+        "truncated": true,
+        "writes": 5000
+      },
+      "sampling": {
+        "fps": 60,
+        "stepMs": 16.666666666666668,
+        "frames": 240,
+        "elements": 69,
+        "tracks": 70,
+        "staticDropped": 206,
+        "unaddressable": 0,
+        "writesTotal": 5000,
+        "writesMerged": 5000,
+        "truncated": true,
+        "ongoing": 30
+      },
+      "determinism": {
+        "runs": 1
+      },
+      "fit": {
+        "attempted": 100,
+        "attached": [
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(517)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "marquee",
+            "nrmse": 0.00007
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(518)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "marquee",
+            "nrmse": 0.00007
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(519)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "marquee",
+            "nrmse": 0.00007
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(521)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "marquee",
+            "nrmse": 0.00007
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(524)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.00022
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(525)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.00065
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(527)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "marquee",
+            "nrmse": 0.00185
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(529)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "marquee",
+            "nrmse": 0.00007
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(531)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "marquee",
+            "nrmse": 0.00007
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(530)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "marquee",
+            "nrmse": 0.00007
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(560)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "marquee",
+            "nrmse": 0.00013
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(570)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "marquee",
+            "nrmse": 0.00013
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(572)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "marquee",
+            "nrmse": 0.00013
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(556)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "marquee",
+            "nrmse": 0.00013
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(557)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "marquee",
+            "nrmse": 0.00013
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(559)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "marquee",
+            "nrmse": 0.00013
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(568)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "marquee",
+            "nrmse": 0.00013
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(569)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "marquee",
+            "nrmse": 0.00013
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(555)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "marquee",
+            "nrmse": 0.00013
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(567)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.00023
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(571)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "marquee",
+            "nrmse": 0.00013
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(558)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "marquee",
+            "nrmse": 0.00013
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(561)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.00022
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(561)",
+            "property": "transform",
+            "channel": "ty",
+            "kind": "tween",
+            "nrmse": 0.00111
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(566)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.00024
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(566)",
+            "property": "transform",
+            "channel": "ty",
+            "kind": "tween",
+            "nrmse": 0.00057
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(562)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.00026
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(562)",
+            "property": "transform",
+            "channel": "ty",
+            "kind": "tween",
+            "nrmse": 0.00036
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(565)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.00032
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(565)",
+            "property": "transform",
+            "channel": "ty",
+            "kind": "tween",
+            "nrmse": 0.00027
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(563)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "marquee",
+            "nrmse": 0.00971
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(563)",
+            "property": "transform",
+            "channel": "ty",
+            "kind": "tween",
+            "nrmse": 0.00019
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(604)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.0002
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(609)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.00017
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(593)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.00017
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(595)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.00017
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(598)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.00017
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(605)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.00017
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(606)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.00017
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(608)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.00017
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(596)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.00017
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(597)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.00017
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(599)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.00017
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(607)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.00017
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(594)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.00017
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(600)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.0002
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(600)",
+            "property": "transform",
+            "channel": "ty",
+            "kind": "tween",
+            "nrmse": 0.00098
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(603)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.0002
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(603)",
+            "property": "transform",
+            "channel": "ty",
+            "kind": "tween",
+            "nrmse": 0.00072
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(564)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "marquee",
+            "nrmse": 0.00647
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(564)",
+            "property": "transform",
+            "channel": "ty",
+            "kind": "tween",
+            "nrmse": 0.00025
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(601)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.00021
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(601)",
+            "property": "transform",
+            "channel": "ty",
+            "kind": "tween",
+            "nrmse": 0.00049
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(602)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "marquee",
+            "nrmse": 0.00073
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(645)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.00027
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(631)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.00026
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(644)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.00027
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(634)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.00027
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(636)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.00027
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(639)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.00025
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(641)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.00026
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(646)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.00027
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(632)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.00026
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(633)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.00028
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(635)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.00027
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(637)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.00027
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(638)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.00026
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(642)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.00028
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(643)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.00027
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(640)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.00027
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(669)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "marquee",
+            "nrmse": 0.00005
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(671)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "marquee",
+            "nrmse": 0.00005
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(672)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "marquee",
+            "nrmse": 0.00005
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(668)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "marquee",
+            "nrmse": 0.00005
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(673)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "marquee",
+            "nrmse": 0.00005
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(667)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "spring",
+            "nrmse": 0.0001
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(667)",
+            "property": "transform",
+            "channel": "ty",
+            "kind": "tween",
+            "nrmse": 0
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(667)",
+            "property": "opacity",
+            "channel": "opacity",
+            "kind": "tween",
+            "nrmse": 0
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(670)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "marquee",
+            "nrmse": 0.00005
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(674)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "marquee",
+            "nrmse": 0.00005
+          }
+        ],
+        "rejected": 0,
+        "reclassified": [
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(517)",
+            "property": "transform",
+            "channel": "tx",
+            "from": "tween",
+            "to": "marquee",
+            "velocityPxPerSec": 10.3574
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(518)",
+            "property": "transform",
+            "channel": "tx",
+            "from": "tween",
+            "to": "marquee",
+            "velocityPxPerSec": 10.3574
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(519)",
+            "property": "transform",
+            "channel": "tx",
+            "from": "tween",
+            "to": "marquee",
+            "velocityPxPerSec": 10.3574
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(521)",
+            "property": "transform",
+            "channel": "tx",
+            "from": "tween",
+            "to": "marquee",
+            "velocityPxPerSec": 10.3574
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(527)",
+            "property": "transform",
+            "channel": "tx",
+            "from": "tween",
+            "to": "marquee",
+            "velocityPxPerSec": 10.293
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(529)",
+            "property": "transform",
+            "channel": "tx",
+            "from": "tween",
+            "to": "marquee",
+            "velocityPxPerSec": 10.3574
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(531)",
+            "property": "transform",
+            "channel": "tx",
+            "from": "tween",
+            "to": "marquee",
+            "velocityPxPerSec": 10.3574
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(530)",
+            "property": "transform",
+            "channel": "tx",
+            "from": "tween",
+            "to": "marquee",
+            "velocityPxPerSec": 10.3574
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(560)",
+            "property": "transform",
+            "channel": "tx",
+            "from": "tween",
+            "to": "marquee",
+            "velocityPxPerSec": 5.7377
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(570)",
+            "property": "transform",
+            "channel": "tx",
+            "from": "tween",
+            "to": "marquee",
+            "velocityPxPerSec": 5.7377
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(572)",
+            "property": "transform",
+            "channel": "tx",
+            "from": "tween",
+            "to": "marquee",
+            "velocityPxPerSec": 5.7376
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(556)",
+            "property": "transform",
+            "channel": "tx",
+            "from": "tween",
+            "to": "marquee",
+            "velocityPxPerSec": 5.7377
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(557)",
+            "property": "transform",
+            "channel": "tx",
+            "from": "tween",
+            "to": "marquee",
+            "velocityPxPerSec": 5.7377
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(559)",
+            "property": "transform",
+            "channel": "tx",
+            "from": "tween",
+            "to": "marquee",
+            "velocityPxPerSec": 5.7376
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(568)",
+            "property": "transform",
+            "channel": "tx",
+            "from": "tween",
+            "to": "marquee",
+            "velocityPxPerSec": 5.7378
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(569)",
+            "property": "transform",
+            "channel": "tx",
+            "from": "tween",
+            "to": "marquee",
+            "velocityPxPerSec": 5.7378
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(555)",
+            "property": "transform",
+            "channel": "tx",
+            "from": "tween",
+            "to": "marquee",
+            "velocityPxPerSec": 5.7377
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(571)",
+            "property": "transform",
+            "channel": "tx",
+            "from": "tween",
+            "to": "marquee",
+            "velocityPxPerSec": 5.7376
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(558)",
+            "property": "transform",
+            "channel": "tx",
+            "from": "tween",
+            "to": "marquee",
+            "velocityPxPerSec": 5.7377
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(563)",
+            "property": "transform",
+            "channel": "tx",
+            "from": "tween",
+            "to": "marquee",
+            "velocityPxPerSec": 7.8353
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(564)",
+            "property": "transform",
+            "channel": "tx",
+            "from": "tween",
+            "to": "marquee",
+            "velocityPxPerSec": 10.9895
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(602)",
+            "property": "transform",
+            "channel": "tx",
+            "from": "tween",
+            "to": "marquee",
+            "velocityPxPerSec": 5.9929
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(669)",
+            "property": "transform",
+            "channel": "tx",
+            "from": "tween",
+            "to": "marquee",
+            "velocityPxPerSec": 13.7695
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(671)",
+            "property": "transform",
+            "channel": "tx",
+            "from": "tween",
+            "to": "marquee",
+            "velocityPxPerSec": 13.7695
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(672)",
+            "property": "transform",
+            "channel": "tx",
+            "from": "tween",
+            "to": "marquee",
+            "velocityPxPerSec": 13.7695
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(668)",
+            "property": "transform",
+            "channel": "tx",
+            "from": "tween",
+            "to": "marquee",
+            "velocityPxPerSec": 13.7695
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(673)",
+            "property": "transform",
+            "channel": "tx",
+            "from": "tween",
+            "to": "marquee",
+            "velocityPxPerSec": 13.7695
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(670)",
+            "property": "transform",
+            "channel": "tx",
+            "from": "tween",
+            "to": "marquee",
+            "velocityPxPerSec": 13.7695
+          },
+          {
+            "selector": "div>main>section>div:nth-of-type(1)>div:nth-of-type(674)",
+            "property": "transform",
+            "channel": "tx",
+            "from": "tween",
+            "to": "marquee",
+            "velocityPxPerSec": 13.7695
+          }
+        ]
+      },
+      "sampledTrackIds": [
+        "t-5318688c5c95",
+        "t-f998e2239055",
+        "t-dd90adc4f3b8",
+        "t-17f3cd8efbd9",
+        "t-a5aab406d5a5",
+        "t-dd28adf052b9",
+        "t-85f64e11d42c",
+        "t-b6001e2bafff",
+        "t-d4b3bad135aa",
+        "t-5589e74dea13",
+        "t-958542b0ba8f",
+        "t-27fcfb92ee56",
+        "t-81c2c8b35695",
+        "t-ffc271854ccb",
+        "t-1a12c2cb7704",
+        "t-c186cab638ee",
+        "t-fbe62d6078fc",
+        "t-af41d461b1ad",
+        "t-2c7dadbf54d0",
+        "t-cca7e80f21c7",
+        "t-0363babc7a67",
+        "t-57e707422faf",
+        "t-7401e329338b",
+        "t-b03a14b83bf7",
+        "t-caa757c0e05f",
+        "t-c3c2a7a940ca",
+        "t-68d066a53728",
+        "t-d50d3576035e",
+        "t-571af16e6c5b",
+        "t-439f3626c80c",
+        "t-4f707280b660",
+        "t-0a9dae9d87ed",
+        "t-1521d4d096d4",
+        "t-07a60769bb63",
+        "t-83e870dc5762",
+        "t-e543204a2edf",
+        "t-80651a264c85",
+        "t-c82f14b25150",
+        "t-56724f8967d4",
+        "t-4a2eb554964b",
+        "t-03e55b738180",
+        "t-dfaec4c4c426",
+        "t-a561f1dd777c",
+        "t-2e8ec0a3c173",
+        "t-7158754b848b",
+        "t-94e1ec220856",
+        "t-e5bbb42e97c5",
+        "t-f5f08355a8f7",
+        "t-f1ad7dcdf577",
+        "t-5897463cef03",
+        "t-1868465a75cb",
+        "t-d260210d8e2d",
+        "t-ff27d1473b46",
+        "t-601e76185163",
+        "t-1fcf79ab7e7a",
+        "t-da06cbb73008",
+        "t-124e0ff4ccc3",
+        "t-1a626020cc0f",
+        "t-e19e50989dab",
+        "t-15377be43ed2",
+        "t-6ded3db485d9",
+        "t-688a0395c6d4",
+        "t-4a2cd263b3db",
+        "t-2c7924f2fe1b",
+        "t-6c398211a492",
+        "t-e7be10ce0da3",
+        "t-e3fb97d3d2e9",
+        "t-c084b89597a0",
+        "t-b5f868c92897",
+        "t-5c72428e26df"
+      ]
+    }
+  ]
+}
