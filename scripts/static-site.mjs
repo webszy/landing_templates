@@ -10,6 +10,10 @@ const appRoot = process.cwd();
 const manifest = JSON.parse(await readFile(join(appRoot, 'package.json'), 'utf8'));
 if (!manifest.config?.siteRoot) throw new Error('Run this command from an app with config.siteRoot.');
 const root = resolve(appRoot, manifest.config.siteRoot);
+// A single-page clone keeps the original site's internal links (fidelity), but those
+// routes are not part of the deliverable. config.checkRoutes: false skips them while
+// still validating every asset reference (anything with a file extension).
+const checkRoutes = manifest.config.checkRoutes !== false;
 const action = process.argv[2];
 
 async function findFile(path) {
@@ -47,6 +51,8 @@ if (action === 'build') {
     const refs = [...text.matchAll(/(?:src|href|poster)\s*=\s*["']([^"']+)["']|url\(\s*["']?([^"')\s]+)["']?\s*\)/g)];
     for (const ref of new Set(refs.map(match => match[1] || match[2]))) {
       if (/^(?:[a-z][a-z0-9+.-]*:|\/\/|#|%23)/i.test(ref)) continue;
+      // Site-absolute route (no file extension) in a single-page clone.
+      if (!checkRoutes && ref.startsWith('/') && !/\.[a-z0-9]{1,6}(?:[?#].*)?$/i.test(ref)) continue;
       const url = new URL(ref, `http://local.test/${relative(root, file).split(sep).join('/')}`);
       const path = resolve(root, `.${decodeURIComponent(url.pathname)}`);
       references++;
@@ -90,7 +96,10 @@ if (action === 'build') {
       response.end();
     }
   });
-  listenPreview(server, { name: manifest.name });
+  // `config.port` is the app's declared preview port (every app that sets one expects it to
+  // be honoured); an explicit PORT env var still wins, which is how `scripts/dev.mjs` hands
+  // each app its own port when the whole workspace starts at once.
+  listenPreview(server, { name: manifest.name, port: process.env.PORT || manifest.config.port });
 } else {
   throw new Error('Expected serve, build, or check.');
 }

@@ -1,0 +1,193 @@
+{
+  "kitVersion": "0.18.0",
+  "at": "2026-10-30T10:17:49.676Z",
+  "mode": "cdp-attached",
+  "chromeVersion": "Chrome/156.0.8078.74",
+  "headless": false,
+  "profile": "attached",
+  "viewport": {
+    "width": 1728,
+    "height": 982,
+    "dpr": 2,
+    "sources": {
+      "width": "target.json",
+      "height": "live.json",
+      "dpr": "live.json"
+    }
+  },
+  "sides": [
+    {
+      "side": "clone",
+      "url": "http://127.0.0.1:60310/",
+      "leaves": 107,
+      "byKind": {
+        "media": 34,
+        "text": 59,
+        "painted-container": 14
+      },
+      "settle": {
+        "stable": true,
+        "scrolledTo": 1432,
+        "imagesPending": 0
+      },
+      "files": [
+        {
+          "file": "clone.json",
+          "bytes": 78865
+        }
+      ],
+      "tookMs": 6623,
+      "viewportRead": {
+        "iw": 1728,
+        "cw": 1728,
+        "ih": 982,
+        "dpr": 2
+      },
+      "probe": {
+        "rafHz": 62,
+        "anim": {
+          "expectedPxPerSec": 100,
+          "measuredPxPerSec": 99.78
+        },
+        "attempts": 1
+      },
+      "paint": {
+        "stat": {
+          "width": 3456,
+          "height": 1964,
+          "sampled": 212112,
+          "nonUniformRatio": 0.0422,
+          "lumaMean": 251.3,
+          "lumaStdev": 21.7,
+          "nearBlank": false
+        }
+      },
+      "freeze": {
+        "supported": true,
+        "frozen": 0,
+        "ids": [],
+        "players": [],
+        "alreadyPaused": 0,
+        "skipped": {
+          "finished": 0,
+          "scrollLinked": 0,
+          "agentDom": 0,
+          "kitPlayer": 0,
+          "failed": 0
+        },
+        "unfreezable": [],
+        "stillMoving": [],
+        "watch": {
+          "ran": true,
+          "intervals": 2,
+          "intervalMs": 180,
+          "tracked": 1,
+          "writes": 0,
+          "truncated": false
+        },
+        "excludedMarkCount": 0
+      }
+    },
+    {
+      "side": "live",
+      "url": "https://dir.shipany.site/submit",
+      "leaves": 107,
+      "byKind": {
+        "media": 34,
+        "text": 59,
+        "painted-container": 14
+      },
+      "settle": {
+        "stable": true,
+        "scrolledTo": 1432,
+        "imagesPending": 0
+      },
+      "files": [
+        {
+          "file": "live.json",
+          "bytes": 78873
+        },
+        {
+          "file": "coverage.json",
+          "bytes": 1857
+        },
+        {
+          "file": "dom.html",
+          "bytes": 67406
+        }
+      ],
+      "tookMs": 8226,
+      "viewportRead": {
+        "iw": 1728,
+        "cw": 1728,
+        "ih": 982,
+        "dpr": 2
+      },
+      "probe": {
+        "rafHz": 62,
+        "anim": {
+          "expectedPxPerSec": 100,
+          "measuredPxPerSec": 99.78
+        },
+        "attempts": 1
+      },
+      "paint": {
+        "stat": {
+          "width": 3456,
+          "height": 1964,
+          "sampled": 212112,
+          "nonUniformRatio": 0.0422,
+          "lumaMean": 251.3,
+          "lumaStdev": 21.7,
+          "nearBlank": false
+        }
+      },
+      "canvas": {
+        "schema": "pingfusi/canvas-dominant@1",
+        "viewport": {
+          "w": 1728,
+          "h": 982
+        },
+        "canvases": 0,
+        "bestCoverage": 0,
+        "marksInFront": 0,
+        "dominant": false
+      },
+      "freeze": {
+        "supported": true,
+        "frozen": 0,
+        "ids": [],
+        "players": [],
+        "alreadyPaused": 0,
+        "skipped": {
+          "finished": 0,
+          "scrollLinked": 0,
+          "agentDom": 0,
+          "kitPlayer": 0,
+          "failed": 0
+        },
+        "unfreezable": [],
+        "stillMoving": [],
+        "watch": {
+          "ran": true,
+          "intervals": 2,
+          "intervalMs": 180,
+          "tracked": 1,
+          "writes": 0,
+          "truncated": false
+        },
+        "excludedMarkCount": 0
+      },
+      "motion": {
+        "warnings": [],
+        "sampled": {
+          "detected": 0,
+          "depthsProbed": 1
+        },
+        "file": "motion-doc.json",
+        "tracks": 0,
+        "assets": 0
+      }
+    }
+  ]
+}

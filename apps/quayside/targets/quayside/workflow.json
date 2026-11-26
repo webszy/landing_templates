@@ -1,0 +1,126 @@
+{
+  "name": "quayside",
+  "url": "https://quayside-template.modulify.website/",
+  "width": 1728,
+  "createdAt": "2026-10-30T09:57:59.063Z",
+  "phaseOrder": [
+    "target",
+    "assets",
+    "measure",
+    "build",
+    "visual",
+    "coverage",
+    "strict",
+    "behavior",
+    "review",
+    "done"
+  ],
+  "phases": {
+    "target": {
+      "status": "pass",
+      "kind": "machine",
+      "runId": "633f601314",
+      "sha256": "da3063d28aaac861",
+      "evidence": "target.json: https://quayside-template.modulify.website/ at fixed width 1728px",
+      "ts": "2026-10-30T09:58:07.180Z",
+      "forced": false,
+      "blocked": false,
+      "overrode": []
+    },
+    "assets": {
+      "status": "pass",
+      "kind": "attested",
+      "runId": "2f53a44d6b",
+      "sha256": "f2a77e7e1655580b",
+      "evidence": "8 fonts self-hosted in clone/assets/fonts/, each verified wOF2 magic bytes; 2 stylesheets self-hosted from the live site; 0 media files needed (no img/video in the captured DOM); all icons/logo are the captured inline <svg> markup, nothing redrawn or retyped",
+      "ts": "2026-10-30T10:15:44.849Z",
+      "forced": false,
+      "blocked": false,
+      "overrode": []
+    },
+    "measure": {
+      "status": "pass",
+      "kind": "machine",
+      "runId": "f7bbb047bb",
+      "sha256": "2525b6f47927d1b6",
+      "evidence": "targets/quayside/live.json captured by capture-run at 1728x982 @2x: 1872 elements, settle stable, imagesPending 0",
+      "ts": "2026-10-30T10:15:45.070Z",
+      "forced": false,
+      "blocked": false,
+      "overrode": []
+    },
+    "build": {
+      "status": "pass",
+      "kind": "machine",
+      "runId": "fc6d60f969",
+      "sha256": "51ed9d3356b76448",
+      "evidence": "capture-build from dom.html: clone/index.html 241KB, 2 css + 8 fonts self-hosted, doctype standards preserved, clone-lint clean; clone.json 1872 leaves",
+      "ts": "2026-10-30T10:15:45.186Z",
+      "forced": false,
+      "blocked": false,
+      "overrode": []
+    },
+    "visual": {
+      "status": "pass",
+      "kind": "machine",
+      "runId": "fab6313695",
+      "sha256": "51ed9d3356b76448",
+      "evidence": "pixel-diff --visual PASS: 0 fails of 7014 comparisons over 0.5px at 1728px; 1383 marks excluded inside receipted unfreezable rAF movers",
+      "ts": "2026-10-30T10:15:50.177Z",
+      "forced": false,
+      "blocked": false,
+      "overrode": []
+    },
+    "coverage": {
+      "status": "pass",
+      "kind": "machine",
+      "runId": "06e0699484",
+      "sha256": "4abcd38438095fad",
+      "evidence": "coverage gate PASS: all 1872 enumerated painted leaves have a measured target on both pages (live.json + clone.json, same 1728px viewport)",
+      "ts": "2026-10-30T10:15:59.762Z",
+      "forced": false,
+      "blocked": false,
+      "overrode": []
+    },
+    "strict": {
+      "status": "pass",
+      "kind": "machine",
+      "runId": "69f39bc853",
+      "sha256": "51ed9d3356b76448",
+      "evidence": "strict PASS: 0 structural deltas across 23499 comparisons (capture-built clone inherits doctype/line-heights/drawing primitives by construction)",
+      "ts": "2026-10-30T10:16:05.108Z",
+      "forced": false,
+      "blocked": false,
+      "overrode": []
+    },
+    "behavior": {
+      "status": "pass",
+      "kind": "machine",
+      "runId": "bbf7f5ab75",
+      "sha256": "89b6793a680a6a46",
+      "evidence": "behavior gate PASS: 32 live behaviors verified — 6 documented phase/structural deviations, 4 satisfied by motion receipts, 28 declared rows disposed (4 reproduced, 24 excused); captured via kit-owned Chrome rAF 62Hz, documentHidden=false",
+      "ts": "2026-10-30T10:21:41.166Z",
+      "forced": false,
+      "blocked": false,
+      "overrode": []
+    },
+    "review": {
+      "status": "pending",
+      "kind": "machine",
+      "runId": null,
+      "sha256": null,
+      "evidence": null,
+      "ts": null,
+      "forced": false
+    },
+    "done": {
+      "status": "pending",
+      "kind": "machine",
+      "runId": null,
+      "sha256": null,
+      "evidence": null,
+      "ts": null,
+      "forced": false
+    }
+  }
+}

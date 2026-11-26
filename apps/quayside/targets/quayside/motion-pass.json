@@ -1,0 +1,77 @@
+{
+  "schema": "pingfusi/motion-pass@1",
+  "at": "2026-10-30T10:19:40.564Z",
+  "target": "quayside",
+  "ok": true,
+  "doc": {
+    "file": "targets/quayside/motion-doc.json",
+    "sha256_16": "23245430d082901a"
+  },
+  "tracks": {
+    "total": 69,
+    "cssInherited": 60,
+    "playersApplied": 9,
+    "skipped": 0
+  },
+  "ownerProbe": {
+    "mode": "ran",
+    "changed": [],
+    "elements": 5,
+    "missing": [],
+    "replayHeld": true
+  },
+  "replay": {
+    "file": "targets/quayside/clone/motion-replay.js",
+    "sha256_16": "8199d13c82393aa1",
+    "bytes": 159199,
+    "scriptTag": "inserted",
+    "tracks": 9
+  },
+  "items": {
+    "schema": "pingfusi/motion-items@2",
+    "ids": [
+      "pass-css-89881709",
+      "pass-css-8e5ce465",
+      "pass-css-6758707d",
+      "pass-css-dddcc8d6",
+      "pass-css-ab0cf326",
+      "pass-css-c313213d",
+      "pass-css-f652afab",
+      "pass-css-655f25dc",
+      "pass-css-af393744",
+      "pass-css-40af9bce",
+      "pass-css-68b29e4d",
+      "pass-css-c892586e",
+      "pass-css-52bded0c",
+      "pass-css-569ee406",
+      "pass-css-675e0c17",
+      "pass-css-9b6afc64",
+      "pass-css-087aa9e4",
+      "pass-css-df834973",
+      "pass-css-8c302aa4",
+      "pass-css-0c828c45",
+      "pass-css-36953a27",
+      "pass-css-eab5a77a",
+      "pass-css-d2ce4327",
+      "pass-css-3a79588b",
+      "pass-css-5c12e18e",
+      "pass-css-0664f69c",
+      "pass-css-6337c399",
+      "pass-css-f9eedef3",
+      "pass-css-4039ce38",
+      "pass-css-5f0c16df",
+      "pass-css-8070d362",
+      "pass-css-63c344d6",
+      "pass-css-ad54878e",
+      "pass-sampled-fe3fbe3a",
+      "pass-sampled-4cd18775",
+      "pass-sampled-f32a0e93",
+      "pass-sampled-0c03ba86",
+      "pass-sampled-8dd1720d"
+    ]
+  },
+  "assets": [],
+  "skipped": [],
+  "warnings": [],
+  "summary": "69 track(s), 60 css-inherited, 9 player-applied, 0 skipped — receipts and warnings only; motion never fails a build"
+}

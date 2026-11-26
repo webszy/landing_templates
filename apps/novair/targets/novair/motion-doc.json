@@ -1,0 +1,439 @@
+{
+  "schema": "pingfusi/motion-doc@1",
+  "url": "https://novair-template.modulify.website/",
+  "capturedAt": "2026-10-30T10:08:03.403Z",
+  "viewport": {
+    "width": 1728,
+    "height": 982,
+    "dpr": 2
+  },
+  "tracks": [
+    {
+      "target": {
+        "selector": "div:nth-of-type(1)>section>div:nth-of-type(1)>div>div"
+      },
+      "property": "transform",
+      "keyframes": [
+        {
+          "offset": 0,
+          "value": "scale(1)",
+          "easing": "ease-in-out",
+          "composite": "auto"
+        },
+        {
+          "offset": 0.5,
+          "value": "scale(1.12)",
+          "easing": "ease-in-out",
+          "composite": "auto"
+        },
+        {
+          "offset": 1,
+          "value": "scale(1)",
+          "easing": "ease-in-out",
+          "composite": "auto"
+        }
+      ],
+      "timing": {
+        "duration_ms": 9000,
+        "delay_ms": 0,
+        "iterations": "infinite",
+        "direction": "normal",
+        "fill": "none",
+        "playbackRate": 1
+      },
+      "timeline": {
+        "type": "document"
+      },
+      "provenance": {
+        "tier": "introspected-css",
+        "source": "css-animation:novair-breathe"
+      },
+      "id": "t-533c7632d80b"
+    },
+    {
+      "target": {
+        "selector": "main>div:nth-of-type(1)>section>div:nth-of-type(2)>div"
+      },
+      "property": "opacity",
+      "keyframes": [
+        {
+          "offset": 0,
+          "value": "1",
+          "easing": "ease",
+          "composite": "replace"
+        },
+        {
+          "offset": 1,
+          "value": "1",
+          "easing": "ease",
+          "composite": "auto"
+        }
+      ],
+      "timing": {
+        "duration_ms": 600,
+        "delay_ms": 3400,
+        "iterations": 1,
+        "direction": "normal",
+        "fill": "forwards",
+        "playbackRate": 1
+      },
+      "timeline": {
+        "type": "document"
+      },
+      "provenance": {
+        "tier": "introspected-css",
+        "source": "css-animation:novair-intro-failsafe"
+      },
+      "id": "t-67954ae68baa"
+    },
+    {
+      "target": {
+        "selector": "div:nth-of-type(2)>div>div>span>span"
+      },
+      "property": "opacity",
+      "keyframes": [
+        {
+          "offset": 0,
+          "value": "1",
+          "easing": "steps(1)",
+          "composite": "auto"
+        },
+        {
+          "offset": 0.55,
+          "value": "1",
+          "easing": "steps(1)",
+          "composite": "auto"
+        },
+        {
+          "offset": 0.56,
+          "value": "0.15",
+          "easing": "steps(1)",
+          "composite": "auto"
+        },
+        {
+          "offset": 1,
+          "value": "0.15",
+          "easing": "steps(1)",
+          "composite": "auto"
+        }
+      ],
+      "timing": {
+        "duration_ms": 1600,
+        "delay_ms": 0,
+        "iterations": "infinite",
+        "direction": "normal",
+        "fill": "none",
+        "playbackRate": 1
+      },
+      "timeline": {
+        "type": "document"
+      },
+      "provenance": {
+        "tier": "introspected-css",
+        "source": "css-animation:novair-blink"
+      },
+      "id": "t-da20db030e36"
+    },
+    {
+      "target": {
+        "selector": "section>div:nth-of-type(3)>div:nth-of-type(2)>div>div"
+      },
+      "property": "opacity",
+      "keyframes": [
+        {
+          "offset": 0,
+          "value": "1",
+          "easing": "ease",
+          "composite": "replace"
+        },
+        {
+          "offset": 1,
+          "value": "1",
+          "easing": "ease",
+          "composite": "auto"
+        }
+      ],
+      "timing": {
+        "duration_ms": 600,
+        "delay_ms": 3400,
+        "iterations": 1,
+        "direction": "normal",
+        "fill": "forwards",
+        "playbackRate": 1
+      },
+      "timeline": {
+        "type": "document"
+      },
+      "provenance": {
+        "tier": "introspected-css",
+        "source": "css-animation:novair-intro-failsafe"
+      },
+      "id": "t-a7ae2551d184"
+    },
+    {
+      "target": {
+        "selector": "div:nth-of-type(3)>div:nth-of-type(2)>div>div>span:nth-of-type(2)"
+      },
+      "property": "top",
+      "keyframes": [
+        {
+          "offset": 0,
+          "value": "0%",
+          "easing": "cubic-bezier(0.76, 0, 0.24, 1)",
+          "composite": "auto"
+        },
+        {
+          "offset": 1,
+          "value": "100%",
+          "easing": "cubic-bezier(0.76, 0, 0.24, 1)",
+          "composite": "auto"
+        }
+      ],
+      "timing": {
+        "duration_ms": 4500,
+        "delay_ms": 0,
+        "iterations": "infinite",
+        "direction": "normal",
+        "fill": "none",
+        "playbackRate": 1
+      },
+      "timeline": {
+        "type": "document"
+      },
+      "provenance": {
+        "tier": "introspected-css",
+        "source": "css-animation:novair-scan"
+      },
+      "id": "t-600b9db6dbfd"
+    },
+    {
+      "target": {
+        "selector": "div:nth-of-type(3)>div:nth-of-type(2)>div>div>span:nth-of-type(2)"
+      },
+      "property": "opacity",
+      "keyframes": [
+        {
+          "offset": 0,
+          "value": "0",
+          "easing": "cubic-bezier(0.76, 0, 0.24, 1)",
+          "composite": "auto"
+        },
+        {
+          "offset": 0.1,
+          "value": "1",
+          "easing": "cubic-bezier(0.76, 0, 0.24, 1)",
+          "composite": "auto"
+        },
+        {
+          "offset": 0.9,
+          "value": "1",
+          "easing": "cubic-bezier(0.76, 0, 0.24, 1)",
+          "composite": "auto"
+        },
+        {
+          "offset": 1,
+          "value": "0",
+          "easing": "cubic-bezier(0.76, 0, 0.24, 1)",
+          "composite": "auto"
+        }
+      ],
+      "timing": {
+        "duration_ms": 4500,
+        "delay_ms": 0,
+        "iterations": "infinite",
+        "direction": "normal",
+        "fill": "none",
+        "playbackRate": 1
+      },
+      "timeline": {
+        "type": "document"
+      },
+      "provenance": {
+        "tier": "introspected-css",
+        "source": "css-animation:novair-scan"
+      },
+      "id": "t-5a77cda79005"
+    },
+    {
+      "target": {
+        "selector": "main>div:nth-of-type(1)>section>div:nth-of-type(3)>h1"
+      },
+      "property": "opacity",
+      "keyframes": [
+        {
+          "offset": 0,
+          "value": "1",
+          "easing": "ease",
+          "composite": "replace"
+        },
+        {
+          "offset": 1,
+          "value": "1",
+          "easing": "ease",
+          "composite": "auto"
+        }
+      ],
+      "timing": {
+        "duration_ms": 600,
+        "delay_ms": 3400,
+        "iterations": 1,
+        "direction": "normal",
+        "fill": "forwards",
+        "playbackRate": 1
+      },
+      "timeline": {
+        "type": "document"
+      },
+      "provenance": {
+        "tier": "introspected-css",
+        "source": "css-animation:novair-intro-failsafe"
+      },
+      "id": "t-b219e7c6bcea"
+    },
+    {
+      "target": {
+        "selector": "main>div:nth-of-type(1)>section>div:nth-of-type(4)>div"
+      },
+      "property": "opacity",
+      "keyframes": [
+        {
+          "offset": 0,
+          "value": "1",
+          "easing": "ease",
+          "composite": "replace"
+        },
+        {
+          "offset": 1,
+          "value": "1",
+          "easing": "ease",
+          "composite": "auto"
+        }
+      ],
+      "timing": {
+        "duration_ms": 600,
+        "delay_ms": 3400,
+        "iterations": 1,
+        "direction": "normal",
+        "fill": "forwards",
+        "playbackRate": 1
+      },
+      "timeline": {
+        "type": "document"
+      },
+      "provenance": {
+        "tier": "introspected-css",
+        "source": "css-animation:novair-intro-failsafe"
+      },
+      "id": "t-bea3babcf7c8"
+    },
+    {
+      "target": {
+        "selector": "div:nth-of-type(4)>div>a>span:nth-of-type(2)>svg"
+      },
+      "property": "transform",
+      "keyframes": [
+        {
+          "offset": 0,
+          "value": "none",
+          "easing": "linear",
+          "composite": "replace"
+        },
+        {
+          "offset": 1,
+          "value": "rotate(360deg)",
+          "easing": "linear",
+          "composite": "auto"
+        }
+      ],
+      "timing": {
+        "duration_ms": 18000,
+        "delay_ms": 0,
+        "iterations": "infinite",
+        "direction": "normal",
+        "fill": "none",
+        "playbackRate": 1
+      },
+      "timeline": {
+        "type": "document"
+      },
+      "provenance": {
+        "tier": "introspected-css",
+        "source": "css-animation:novair-spin"
+      },
+      "id": "t-bf2fc6d98a3b"
+    },
+    {
+      "target": {
+        "selector": "div:nth-of-type(1)>main>section:nth-of-type(6)>div:nth-of-type(3)>div"
+      },
+      "property": "transform",
+      "keyframes": [
+        {
+          "offset": 0,
+          "value": "translate(0px)",
+          "easing": "linear",
+          "composite": "auto"
+        },
+        {
+          "offset": 1,
+          "value": "translate(-50%)",
+          "easing": "linear",
+          "composite": "auto"
+        }
+      ],
+      "timing": {
+        "duration_ms": 30000,
+        "delay_ms": 0,
+        "iterations": "infinite",
+        "direction": "normal",
+        "fill": "none",
+        "playbackRate": 1
+      },
+      "timeline": {
+        "type": "document"
+      },
+      "provenance": {
+        "tier": "introspected-css",
+        "source": "css-animation:novair-marquee"
+      },
+      "id": "t-d8089d0bd11a"
+    },
+    {
+      "target": {
+        "selector": "div:nth-of-type(1)>footer>section>div:nth-of-type(3)>div"
+      },
+      "property": "transform",
+      "keyframes": [
+        {
+          "offset": 0,
+          "value": "translate(0px)",
+          "easing": "linear",
+          "composite": "auto"
+        },
+        {
+          "offset": 1,
+          "value": "translate(-50%)",
+          "easing": "linear",
+          "composite": "auto"
+        }
+      ],
+      "timing": {
+        "duration_ms": 55000,
+        "delay_ms": 0,
+        "iterations": "infinite",
+        "direction": "normal",
+        "fill": "none",
+        "playbackRate": 1
+      },
+      "timeline": {
+        "type": "document"
+      },
+      "provenance": {
+        "tier": "introspected-css",
+        "source": "css-animation:novair-marquee"
+      },
+      "id": "t-c7135f9cef20"
+    }
+  ],
+  "assets": []
+}

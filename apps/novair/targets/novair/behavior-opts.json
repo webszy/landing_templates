@@ -1,0 +1,12 @@
+{
+  "scrollSteps": 8,
+  "dwellMs": 260,
+  "settleMs": 1800,
+  "marqueeSelectors": [
+    ["marquee_track", ".marquee-track"]
+  ],
+  "hoverTriggers": [
+    ["nav_projects", "nav[aria-label=\"Main\"] a[href=\"/projects\"]"],
+    ["service_row", "li a[href^=\"/projects?filter=\"]"]
+  ]
+}

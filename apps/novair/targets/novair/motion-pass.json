@@ -1,0 +1,41 @@
+{
+  "schema": "pingfusi/motion-pass@1",
+  "at": "2026-10-30T10:28:03.381Z",
+  "target": "novair",
+  "ok": true,
+  "doc": {
+    "file": "targets/novair/motion-doc.json",
+    "sha256_16": "87b4cc1e0a4ec672"
+  },
+  "tracks": {
+    "total": 11,
+    "cssInherited": 11,
+    "playersApplied": 0,
+    "skipped": 0
+  },
+  "ownerProbe": {
+    "mode": "ran",
+    "changed": [],
+    "elements": 0
+  },
+  "replay": null,
+  "items": {
+    "schema": "pingfusi/motion-items@2",
+    "ids": [
+      "pass-css-b31b4659",
+      "pass-css-28aeb670",
+      "pass-css-53c861b0",
+      "pass-css-10e07195",
+      "pass-css-c801117f",
+      "pass-css-5b1d79cb",
+      "pass-css-a7b87c93",
+      "pass-css-a219109e",
+      "pass-css-7fb8225a",
+      "pass-css-64f63f08"
+    ]
+  },
+  "assets": [],
+  "skipped": [],
+  "warnings": [],
+  "summary": "11 track(s), 11 css-inherited, 0 player-applied, 0 skipped — receipts and warnings only; motion never fails a build"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "@templates/shipany",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ShipAny directory — standalone landing page, cloned from dir.shipany.site with pingfusi.",
+  "config": {
+    "siteRoot": "targets/shipany/clone",
+    "port": 3011
+  },
+  "scripts": {
+    "dev": "node ../../scripts/static-site.mjs serve",
+    "start": "node ../../scripts/static-site.mjs serve",
+    "build": "node ../../scripts/static-site.mjs build",
+    "check": "node ../../scripts/static-site.mjs check"
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "url": "https://dir.shipany.site/?utm_source=shipany.ai&utm_medium=referral&utm_campaign=template",
+  "viewport": {
+    "width": 1728,
+    "height": 982,
+    "dpr": 2
+  },
+  "mode": "CSS1Compat",
+  "discovery": {
+    "startedAt": "2026-10-30T10:01:55.365Z",
+    "endedAt": "2026-10-30T10:01:57.582Z",
+    "durationMs": 2217.5,
+    "documentHidden": false,
+    "scrollSweep": {
+      "from": 0,
+      "to": 2399,
+      "steps": 6,
+      "positions": [
+        0,
+        400,
+        800,
+        1200,
+        1599,
+        1999,
+        2399
+      ]
+    },
+    "observeMs": 1500,
+    "elementsScanned": 884,
+    "staticCandidateCount": 0,
+    "keyframesFound": [
+      "spin",
+      "pulse",
+      "enter",
+      "exit",
+      "accordion-down",
+      "accordion-up",
+      "swipe-out-left",
+      "swipe-out-right",
+      "swipe-out-up",
+      "swipe-out-down",
+      "sonner-fade-in",
+      "sonner-fade-out",
+      "sonner-spin"
+    ],
+    "hoverTriggersProbed": [],
+    "marqueeSelectorsProbed": [],
+    "earlyMotionRecorder": {
+      "ran": true,
+      "durationMs": 3372.1,
+      "rowsObserved": 1,
+      "strongRows": 0
+    },
+    "runner": {
+      "kitVersion": "0.18.0",
+      "mode": "cdp-attached",
+      "chromeVersion": "Chrome/156.0.8078.74",
+      "headless": false,
+      "profile": "attached",
+      "viewport": {
+        "width": 1728,
+        "height": 982,
+        "dpr": 2,
+        "sources": {
+          "width": "target.json",
+          "height": "live.json",
+          "dpr": "live.json"
+        }
+      },
+      "rafProbe": {
+        "frames": 32,
+        "ms": 702,
+        "hz": 64,
+        "attempts": 1
+      },
+      "animProbe": {
+        "expectedPxPerSec": 100,
+        "measuredPxPerSec": 99.85
+      }
+    }
+  },
+  "behaviors": {},
+  "declared": {}
+}

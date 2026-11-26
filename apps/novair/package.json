@@ -1,0 +1,17 @@
+{
+  "name": "@templates/novair",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Novair Studio template cloned from its captured public DOM with CopyAnything.",
+  "config": {
+    "siteRoot": "targets/novair/clone",
+    "port": 3012,
+    "checkRoutes": false
+  },
+  "scripts": {
+    "dev": "node ../../scripts/static-site.mjs serve",
+    "start": "node ../../scripts/static-site.mjs serve",
+    "build": "node ../../scripts/static-site.mjs build",
+    "check": "node ../../scripts/static-site.mjs check"
+  }
+}

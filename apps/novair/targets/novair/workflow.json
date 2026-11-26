@@ -1,0 +1,126 @@
+{
+  "name": "novair",
+  "url": "https://novair-template.modulify.website/",
+  "width": 1728,
+  "createdAt": "2026-10-30T10:05:42.379Z",
+  "phaseOrder": [
+    "target",
+    "assets",
+    "measure",
+    "build",
+    "visual",
+    "coverage",
+    "strict",
+    "behavior",
+    "review",
+    "done"
+  ],
+  "phases": {
+    "target": {
+      "status": "pass",
+      "kind": "machine",
+      "runId": "ca0490b510",
+      "sha256": "1060b3df4dc31f40",
+      "evidence": null,
+      "ts": "2026-10-30T10:05:50.151Z",
+      "forced": false,
+      "blocked": false,
+      "overrode": []
+    },
+    "assets": {
+      "status": "pass",
+      "kind": "attested",
+      "runId": "00ba2fc4c7",
+      "sha256": "145fa9d1ed565708",
+      "evidence": "13 woff2 fonts self-hosted from the live stylesheet, all verified wOF2 magic bytes (head -c4); icons/logo/marks captured from the live DOM (capture-build), none redrawn",
+      "ts": "2026-10-30T10:28:43.561Z",
+      "forced": false,
+      "blocked": false,
+      "overrode": []
+    },
+    "measure": {
+      "status": "pass",
+      "kind": "machine",
+      "runId": "2fb39ab222",
+      "sha256": "29a0571595ae640a",
+      "evidence": "capture-run: live.json 647 leaves + coverage.json + dom.html at 1728x982 @2x, settle stable (scrolledTo 20840, imagesPending 0, 10 lazy images promoted)",
+      "ts": "2026-10-30T10:28:50.935Z",
+      "forced": false,
+      "blocked": false,
+      "overrode": []
+    },
+    "build": {
+      "status": "pass",
+      "kind": "machine",
+      "runId": "3eb383682e",
+      "sha256": "bb691f6e612437e5",
+      "evidence": "capture-build from dom.html: 166KB index.html, 1 stylesheet + 13 fonts + 500 media self-hosted, doctype preserved; clone.json 647 leaves at 1728x982 @2x",
+      "ts": "2026-10-30T10:33:12.857Z",
+      "forced": false,
+      "blocked": false,
+      "overrode": []
+    },
+    "visual": {
+      "status": "pass",
+      "kind": "machine",
+      "runId": "de83ba490b",
+      "sha256": "bb691f6e612437e5",
+      "evidence": "pixel-diff --visual: 7456 comparisons, 0 fails at 0.5px tolerance; 84 marks excluded inside rAF movers, receipted in the snapshots' freeze field",
+      "ts": "2026-10-30T10:33:18.012Z",
+      "forced": false,
+      "blocked": false,
+      "overrode": []
+    },
+    "coverage": {
+      "status": "pass",
+      "kind": "machine",
+      "runId": "1c4b898a91",
+      "sha256": "7131514a95ea7f4a",
+      "evidence": "coverage gate: all 647 enumerated painted leaves have a measured target on both pages",
+      "ts": "2026-10-30T10:33:18.195Z",
+      "forced": false,
+      "blocked": false,
+      "overrode": []
+    },
+    "strict": {
+      "status": "pass",
+      "kind": "machine",
+      "runId": "c42ef1f7e5",
+      "sha256": "bb691f6e612437e5",
+      "evidence": "strict gate: 0 structural deltas over 647 elements; 84 rAF-mover marks excluded with receipts",
+      "ts": "2026-10-30T10:33:22.823Z",
+      "forced": false,
+      "blocked": false,
+      "overrode": []
+    },
+    "behavior": {
+      "status": "pass",
+      "kind": "machine",
+      "runId": "132c16bd82",
+      "sha256": "20f6e44c53ead3af",
+      "evidence": "behaviors-clone.json re-captured after re-arming every [data-reveal] block to its measured start state (opacity 0 / translateY 56px / visibility hidden) so the clone plays the same reveal live plays; 71 live behaviors verified, 32 reproduced within tolerance, 7 documented deviations, 24 declared rows disposed (14 reproduced, 10 excused). visual re-run after the same change: 7456 comparisons, 0 fails.",
+      "ts": "2026-10-30T11:12:08.114Z",
+      "forced": false,
+      "blocked": false,
+      "overrode": []
+    },
+    "review": {
+      "status": "pending",
+      "kind": "machine",
+      "runId": null,
+      "sha256": null,
+      "evidence": null,
+      "ts": null,
+      "forced": false
+    },
+    "done": {
+      "status": "pending",
+      "kind": "machine",
+      "runId": null,
+      "sha256": null,
+      "evidence": null,
+      "ts": null,
+      "forced": false
+    }
+  }
+}

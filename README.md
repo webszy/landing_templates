@@ -33,6 +33,7 @@ npm run dev:liquid-type
 npm run dev:membrane
 npm run dev:onda
 npm run dev:peelmark
+npm run dev:quayside
 ```
 
 | 应用 | Workspace | 默认地址 | 构建产物 |
@@ -47,6 +48,7 @@ npm run dev:peelmark
 | Membrane | `@templates/membrane` | 随机端口 3100–3200（见启动日志） | `apps/membrane/dist/` |
 | Onda Studio | `@templates/onda` | 随机端口 3100–3200（见启动日志） | `apps/onda/dist/` |
 | Peelmark | `@templates/peelmark` | 随机端口 3100–3200（见启动日志） | `apps/peelmark/dist/` |
+| Quayside | `@templates/quayside` | 随机端口 3100–3200（见启动日志） | `apps/quayside/dist/` |
 
 所有 dev 命令每次启动都会随机选择 3100–3200 内的端口，占用时自动重试；实际地址见启动日志。
 
@@ -106,3 +108,7 @@ npm install -D <工具名>  # 所有应用共用的开发工具
 ## Aurora
 
 CopyAnything 复刻位于 `apps/aurora/`，包含原站 WebGL 背景、五种模式和 Tune 面板。运行 `npm run dev -- aurora` 或 `npm run dev:aurora`，实际端口见日志。构建使用 `npm run build --workspace=@templates/aurora`。校验与审核状态见 `apps/aurora/QA.md`。
+
+## Quayside
+
+CopyAnything 复刻位于 `apps/quayside/`（原站 `https://quayside-template.modulify.website/`，1728px 捕获）。运行 `npm run dev -- quayside` 或 `npm run dev:quayside`，实际端口见日志；构建使用 `npm run build --workspace=@templates/quayside`。副本包含自托管字体与样式表、rAF 航线动画的采样回放、客户名跑马灯，以及 `fixes.js` 复现的故事标签进度条与 Platform 大菜单开合。站点发现与迭代记录见 `apps/quayside/targets/quayside/NOTES.md`。

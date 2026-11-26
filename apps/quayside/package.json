@@ -1,0 +1,16 @@
+{
+  "name": "@templates/quayside",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Quayside logistics template cloned with CopyAnything (pingfusi).",
+  "config": {
+    "siteRoot": "targets/quayside/clone",
+    "checkRoutes": false
+  },
+  "scripts": {
+    "dev": "node ../../scripts/static-site.mjs serve",
+    "start": "node ../../scripts/static-site.mjs serve",
+    "build": "node ../../scripts/static-site.mjs build",
+    "check": "node ../../scripts/static-site.mjs check"
+  }
+}

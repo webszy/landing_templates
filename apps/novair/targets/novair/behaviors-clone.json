@@ -1,0 +1,2209 @@
+{
+  "url": "http://127.0.0.1:54534/",
+  "viewport": {
+    "width": 1728,
+    "height": 982,
+    "dpr": 2
+  },
+  "mode": "CSS1Compat",
+  "discovery": {
+    "startedAt": "2026-10-30T11:10:13.396Z",
+    "endedAt": "2026-10-30T11:10:18.627Z",
+    "durationMs": 5230.9,
+    "documentHidden": false,
+    "scrollSweep": {
+      "from": 0,
+      "to": 19858,
+      "steps": 8,
+      "positions": [
+        0,
+        2482,
+        4965,
+        7447,
+        9929,
+        12411,
+        14894,
+        17376,
+        19858
+      ]
+    },
+    "observeMs": 1800,
+    "elementsScanned": 1187,
+    "staticCandidateCount": 116,
+    "keyframesFound": [
+      "novair-intro-failsafe",
+      "novair-marquee",
+      "novair-blink",
+      "novair-spin",
+      "spin",
+      "pulse",
+      "enter",
+      "exit"
+    ],
+    "hoverTriggersProbed": [
+      "nav_projects",
+      "service_row"
+    ],
+    "marqueeSelectorsProbed": [
+      "marquee_track"
+    ],
+    "earlyMotionRecorder": {
+      "ran": true,
+      "durationMs": 3772.9,
+      "rowsObserved": 54,
+      "strongRows": 0
+    },
+    "runner": {
+      "kitVersion": "0.18.0",
+      "mode": "cdp-attached",
+      "chromeVersion": "Chrome/156.0.8078.74",
+      "headless": false,
+      "profile": "attached",
+      "viewport": {
+        "width": 1728,
+        "height": 982,
+        "dpr": 2,
+        "sources": {
+          "width": "target.json",
+          "height": "live.json",
+          "dpr": "live.json"
+        }
+      },
+      "rafProbe": {
+        "frames": 31,
+        "ms": 702,
+        "hz": 62,
+        "attempts": 1
+      },
+      "animProbe": {
+        "expectedPxPerSec": 100,
+        "measuredPxPerSec": 97.9
+      }
+    }
+  },
+  "behaviors": {
+    "reveal:div.nova-bloom.bloom-breathe": {
+      "trigger": "load",
+      "kind": "class-toggle-or-style-mutation",
+      "selector": "div:nth-of-type(1)>section>div:nth-of-type(1)>div>div",
+      "hints": [
+        "animation-name:novair-breathe"
+      ],
+      "temporal": {
+        "candidate": "strong",
+        "kind": "css-animation",
+        "trigger": "load",
+        "animationName": "novair-breathe",
+        "durationMs": 9000,
+        "delayMs": 0,
+        "easing": "ease-in-out",
+        "iterationCount": "infinite",
+        "signals": [
+          "animation-name:novair-breathe"
+        ],
+        "reason": "computed style changed during the measured scroll sweep"
+      },
+      "measured": {
+        "before": {
+          "opacity": 0.22,
+          "transform": "matrix(1.11231, 0, 0, 1.11231, 0, 0)",
+          "filter": "blur(2px)",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "after": {
+          "opacity": 0.22,
+          "transform": "matrix(1.02782, 0, 0, 1.02782, 0, 0)",
+          "filter": "blur(2px)",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "during": {
+          "atY": 0,
+          "snapshot": {
+            "opacity": 0.22,
+            "transform": "matrix(1.11665, 0, 0, 1.11665, 0, 0)",
+            "filter": "blur(2px)",
+            "visibility": "visible",
+            "display": "block"
+          }
+        },
+        "changedDuringSweep": true,
+        "returnedToStart": false,
+        "maxChangedProperties": 1,
+        "sampleCount": 9,
+        "mutatedDuringSweep": false
+      }
+    },
+    "reveal:span.rec-dot.size-1.5": {
+      "trigger": "load",
+      "kind": "class-toggle-or-style-mutation",
+      "selector": "div:nth-of-type(2)>div>div>span>span",
+      "hints": [
+        "animation-name:novair-blink"
+      ],
+      "temporal": {
+        "candidate": "strong",
+        "kind": "css-animation",
+        "trigger": "load",
+        "animationName": "novair-blink",
+        "durationMs": 1600,
+        "delayMs": 0,
+        "easing": "steps(1)",
+        "iterationCount": "infinite",
+        "signals": [
+          "animation-name:novair-blink"
+        ],
+        "reason": "computed style changed during the measured scroll sweep"
+      },
+      "measured": {
+        "before": {
+          "opacity": 1,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "after": {
+          "opacity": 0.15,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "during": {
+          "atY": 2482,
+          "snapshot": {
+            "opacity": 0.15,
+            "transform": "none",
+            "filter": "none",
+            "visibility": "visible",
+            "display": "block"
+          }
+        },
+        "changedDuringSweep": true,
+        "returnedToStart": false,
+        "maxChangedProperties": 1,
+        "sampleCount": 9,
+        "mutatedDuringSweep": false
+      }
+    },
+    "reveal:figure.pointer-events-auto.invisible": {
+      "trigger": "scroll-sweep",
+      "kind": "class-toggle-or-style-mutation",
+      "selector": "div:nth-of-type(1)>section>div:nth-of-type(3)>div:nth-of-type(1)>figure:nth-of-type(6)",
+      "hints": [
+        "class-marker"
+      ],
+      "temporal": {
+        "trigger": "scroll-sweep",
+        "reason": "computed style changed during the measured scroll sweep"
+      },
+      "measured": {
+        "before": {
+          "opacity": 0,
+          "transform": "matrix(0.3, 0, 0, 0.3, -77.5156, -113.328)",
+          "filter": "none",
+          "visibility": "hidden",
+          "display": "flex"
+        },
+        "after": {
+          "opacity": 0,
+          "transform": "matrix(0.3, 0, 0, 0.3, -77.7578, -113.164)",
+          "filter": "none",
+          "visibility": "hidden",
+          "display": "flex"
+        },
+        "during": {
+          "atY": 4965,
+          "snapshot": {
+            "opacity": 0.704,
+            "transform": "matrix(0.7925, 0, 0, 0.7925, 1.0344, 23.7907)",
+            "filter": "none",
+            "visibility": "visible",
+            "display": "flex"
+          }
+        },
+        "changedDuringSweep": true,
+        "returnedToStart": false,
+        "maxChangedProperties": 3,
+        "sampleCount": 9,
+        "mutatedDuringSweep": true
+      }
+    },
+    "reveal:p.invisible.absolute": {
+      "trigger": "scroll-sweep",
+      "kind": "class-toggle-or-style-mutation",
+      "selector": "div:nth-of-type(1)>section>div:nth-of-type(3)>div:nth-of-type(1)>p",
+      "hints": [
+        "class-marker"
+      ],
+      "temporal": {
+        "trigger": "scroll-sweep",
+        "reason": "computed style changed during the measured scroll sweep and returned to its start state"
+      },
+      "measured": {
+        "before": {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 30)",
+          "filter": "none",
+          "visibility": "hidden",
+          "display": "block"
+        },
+        "after": {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 30)",
+          "filter": "none",
+          "visibility": "hidden",
+          "display": "block"
+        },
+        "during": {
+          "atY": 4965,
+          "snapshot": {
+            "opacity": 0.772,
+            "transform": "matrix(1, 0, 0, 1, 0, 6.8486)",
+            "filter": "none",
+            "visibility": "visible",
+            "display": "block"
+          }
+        },
+        "changedDuringSweep": true,
+        "returnedToStart": true,
+        "maxChangedProperties": 3,
+        "sampleCount": 9,
+        "mutatedDuringSweep": true
+      }
+    },
+    "reveal:span.scan-line.pointer-events-none": {
+      "trigger": "load",
+      "kind": "class-toggle-or-style-mutation",
+      "selector": "div:nth-of-type(3)>div:nth-of-type(2)>div>div>span:nth-of-type(2)",
+      "hints": [
+        "animation-name:novair-scan"
+      ],
+      "temporal": {
+        "candidate": "strong",
+        "kind": "css-animation",
+        "trigger": "load",
+        "animationName": "novair-scan",
+        "durationMs": 4500,
+        "delayMs": 0,
+        "easing": "cubic-bezier(0.76, 0, 0.24, 1)",
+        "iterationCount": "infinite",
+        "signals": [
+          "animation-name:novair-scan"
+        ],
+        "reason": "computed style changed during the measured scroll sweep and returned to its start state"
+      },
+      "measured": {
+        "before": {
+          "opacity": 1,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "after": {
+          "opacity": 1,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "during": {
+          "atY": 2482,
+          "snapshot": {
+            "opacity": 0.785,
+            "transform": "none",
+            "filter": "none",
+            "visibility": "visible",
+            "display": "block"
+          }
+        },
+        "changedDuringSweep": true,
+        "returnedToStart": true,
+        "maxChangedProperties": 1,
+        "sampleCount": 9,
+        "mutatedDuringSweep": false
+      }
+    },
+    "reveal:div>a>span>svg[0][1][2]": {
+      "trigger": "load",
+      "kind": "class-toggle-or-style-mutation",
+      "selector": "div:nth-of-type(4)>div>a>span:nth-of-type(2)>svg",
+      "hints": [
+        "animation-name:novair-spin",
+        "transition-from-start-state"
+      ],
+      "temporal": {
+        "candidate": "strong",
+        "kind": "css-animation",
+        "trigger": "load",
+        "animationName": "novair-spin",
+        "durationMs": 18000,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterationCount": "infinite",
+        "signals": [
+          "animation-name:novair-spin"
+        ],
+        "reason": "computed style changed during the measured scroll sweep"
+      },
+      "measured": {
+        "before": {
+          "opacity": 1,
+          "transform": "matrix(0.275685, 0.961248, -0.961248, 0.275685, 0, 0)",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "after": {
+          "opacity": 1,
+          "transform": "matrix(-0.865983, 0.500073, -0.500073, -0.865983, 0, 0)",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "during": {
+          "atY": 0,
+          "snapshot": {
+            "opacity": 1,
+            "transform": "matrix(0.185133, 0.982714, -0.982714, 0.185133, 0, 0)",
+            "filter": "none",
+            "visibility": "visible",
+            "display": "block"
+          }
+        },
+        "changedDuringSweep": true,
+        "returnedToStart": false,
+        "maxChangedProperties": 1,
+        "sampleCount": 9,
+        "mutatedDuringSweep": false
+      }
+    },
+    "reveal:p.max-w-xs.text-sm": {
+      "trigger": "scroll-sweep",
+      "kind": "class-toggle-or-style-mutation",
+      "selector": "main>section:nth-of-type(1)>div>div>p",
+      "hints": [
+        "attr:data-reveal"
+      ],
+      "temporal": {
+        "trigger": "scroll-sweep",
+        "reason": "computed style changed during the measured scroll sweep"
+      },
+      "measured": {
+        "before": {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 56)",
+          "filter": "none",
+          "visibility": "hidden",
+          "display": "block"
+        },
+        "after": {
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, 0, 0)",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "during": {
+          "atY": 2482,
+          "snapshot": {
+            "opacity": 0.805,
+            "transform": "matrix(1, 0, 0, 1, 0, 10.9305)",
+            "filter": "none",
+            "visibility": "visible",
+            "display": "block"
+          }
+        },
+        "changedDuringSweep": true,
+        "returnedToStart": false,
+        "maxChangedProperties": 3,
+        "sampleCount": 9,
+        "mutatedDuringSweep": true
+      }
+    },
+    "reveal:ul.mt-24.grid": {
+      "trigger": "scroll-sweep",
+      "kind": "class-toggle-or-style-mutation",
+      "selector": "div:nth-of-type(1)>main>section:nth-of-type(1)>div>ul",
+      "hints": [
+        "attr:data-reveal"
+      ],
+      "temporal": {
+        "trigger": "scroll-sweep",
+        "reason": "computed style changed during the measured scroll sweep"
+      },
+      "measured": {
+        "before": {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 56)",
+          "filter": "none",
+          "visibility": "hidden",
+          "display": "grid"
+        },
+        "after": {
+          "opacity": 1,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "grid"
+        },
+        "during": {
+          "atY": 2482,
+          "snapshot": {
+            "opacity": 0.805,
+            "transform": "matrix(1, 0, 0, 1, 0, 10.9305)",
+            "filter": "none",
+            "visibility": "visible",
+            "display": "grid"
+          }
+        },
+        "changedDuringSweep": true,
+        "returnedToStart": false,
+        "maxChangedProperties": 3,
+        "sampleCount": 9,
+        "mutatedDuringSweep": true
+      }
+    },
+    "reveal:div.h-full.w-full": {
+      "trigger": "scroll-sweep",
+      "kind": "class-toggle-or-style-mutation",
+      "selector": "section>div>div:nth-of-type(1)>div>div",
+      "hints": [
+        "attr:data-progress"
+      ],
+      "temporal": {
+        "trigger": "scroll-sweep",
+        "reason": "computed style changed during the measured scroll sweep and returned to its start state"
+      },
+      "measured": {
+        "before": {
+          "opacity": 1,
+          "transform": "matrix(0, 0, 0, 1, 0, 0)",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "after": {
+          "opacity": 1,
+          "transform": "matrix(0, 0, 0, 1, 0, 0)",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "during": {
+          "atY": 4965,
+          "snapshot": {
+            "opacity": 1,
+            "transform": "matrix(0.8732, 0, 0, 1, 0, 0)",
+            "filter": "none",
+            "visibility": "visible",
+            "display": "block"
+          }
+        },
+        "changedDuringSweep": true,
+        "returnedToStart": true,
+        "maxChangedProperties": 1,
+        "sampleCount": 9,
+        "mutatedDuringSweep": true
+      }
+    },
+    "reveal:selected-work-title": {
+      "trigger": "scroll-sweep",
+      "kind": "class-toggle-or-style-mutation",
+      "selector": "#selected-work-title",
+      "hints": [
+        "attr:data-reveal"
+      ],
+      "temporal": {
+        "trigger": "scroll-sweep",
+        "reason": "computed style changed during the measured scroll sweep"
+      },
+      "measured": {
+        "before": {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 56)",
+          "filter": "none",
+          "visibility": "hidden",
+          "display": "block"
+        },
+        "after": {
+          "opacity": 1,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "during": {
+          "atY": 7447,
+          "snapshot": {
+            "opacity": 0.779,
+            "transform": "matrix(1, 0, 0, 1, 0, 12.3825)",
+            "filter": "none",
+            "visibility": "visible",
+            "display": "block"
+          }
+        },
+        "changedDuringSweep": true,
+        "returnedToStart": false,
+        "maxChangedProperties": 3,
+        "sampleCount": 9,
+        "mutatedDuringSweep": true
+      }
+    },
+    "reveal:span.word-inner": {
+      "trigger": "scroll-sweep",
+      "kind": "class-toggle-or-style-mutation",
+      "selector": "h2>span:nth-of-type(1)>span:nth-of-type(2)>span:nth-of-type(6)>span",
+      "hints": [
+        "will-change:transform"
+      ],
+      "temporal": {
+        "trigger": "scroll-sweep",
+        "reason": "computed style changed during the measured scroll sweep"
+      },
+      "measured": {
+        "before": {
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, 0, 96)",
+          "filter": "none",
+          "visibility": "hidden",
+          "display": "inline-block"
+        },
+        "after": {
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, 0, 0)",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "inline-block"
+        },
+        "during": {
+          "atY": 19858,
+          "snapshot": {
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 96)",
+            "filter": "none",
+            "visibility": "visible",
+            "display": "inline-block"
+          }
+        },
+        "changedDuringSweep": true,
+        "returnedToStart": false,
+        "maxChangedProperties": 1,
+        "sampleCount": 9,
+        "mutatedDuringSweep": true
+      }
+    },
+    "reveal:span.word-inner.font-serif": {
+      "trigger": "scroll-sweep",
+      "kind": "class-toggle-or-style-mutation",
+      "selector": "h2>span:nth-of-type(2)>span:nth-of-type(2)>span:nth-of-type(3)>span",
+      "hints": [
+        "will-change:transform"
+      ],
+      "temporal": {
+        "trigger": "scroll-sweep",
+        "reason": "computed style changed during the measured scroll sweep"
+      },
+      "measured": {
+        "before": {
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, 0, 96)",
+          "filter": "none",
+          "visibility": "hidden",
+          "display": "inline-block"
+        },
+        "after": {
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, 0, 0)",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "inline-block"
+        },
+        "during": {
+          "atY": 19858,
+          "snapshot": {
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 96)",
+            "filter": "none",
+            "visibility": "visible",
+            "display": "inline-block"
+          }
+        },
+        "changedDuringSweep": true,
+        "returnedToStart": false,
+        "maxChangedProperties": 1,
+        "sampleCount": 9,
+        "mutatedDuringSweep": true
+      }
+    },
+    "reveal:p.max-w-sm.text-base": {
+      "trigger": "scroll-sweep",
+      "kind": "class-toggle-or-style-mutation",
+      "selector": "div>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>p",
+      "hints": [
+        "attr:data-reveal"
+      ],
+      "temporal": {
+        "trigger": "scroll-sweep",
+        "reason": "computed style changed during the measured scroll sweep"
+      },
+      "measured": {
+        "before": {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 56)",
+          "filter": "none",
+          "visibility": "hidden",
+          "display": "block"
+        },
+        "after": {
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, 0, 0)",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "during": {
+          "atY": 7447,
+          "snapshot": {
+            "opacity": 0.779,
+            "transform": "matrix(1, 0, 0, 1, 0, 12.3825)",
+            "filter": "none",
+            "visibility": "visible",
+            "display": "block"
+          }
+        },
+        "changedDuringSweep": true,
+        "returnedToStart": false,
+        "maxChangedProperties": 3,
+        "sampleCount": 9,
+        "mutatedDuringSweep": true
+      }
+    },
+    "reveal:div.flex.flex-col": {
+      "trigger": "scroll-sweep",
+      "kind": "class-toggle-or-style-mutation",
+      "selector": "div:nth-of-type(1)>main>section:nth-of-type(6)>div:nth-of-type(2)>div:nth-of-type(2)",
+      "hints": [
+        "attr:data-reveal"
+      ],
+      "temporal": {
+        "trigger": "scroll-sweep",
+        "reason": "computed style changed during the measured scroll sweep"
+      },
+      "measured": {
+        "before": {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 56)",
+          "filter": "none",
+          "visibility": "hidden",
+          "display": "flex"
+        },
+        "after": {
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, 0, 0)",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "flex"
+        },
+        "during": {
+          "atY": 17376,
+          "snapshot": {
+            "opacity": 0.805,
+            "transform": "matrix(1, 0, 0, 1, 0, 10.9223)",
+            "filter": "none",
+            "visibility": "visible",
+            "display": "flex"
+          }
+        },
+        "changedDuringSweep": true,
+        "returnedToStart": false,
+        "maxChangedProperties": 3,
+        "sampleCount": 9,
+        "mutatedDuringSweep": true
+      }
+    },
+    "reveal:span.absolute.inset-0": {
+      "trigger": "scroll-sweep",
+      "kind": "class-toggle-or-style-mutation",
+      "selector": "div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(2)>a>span:nth-of-type(1)",
+      "hints": [
+        "class-marker"
+      ],
+      "temporal": {
+        "trigger": "scroll-sweep",
+        "reason": "computed style changed during the measured scroll sweep"
+      },
+      "measured": {
+        "before": {
+          "opacity": 1,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "hidden",
+          "display": "block"
+        },
+        "after": {
+          "opacity": 1,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "during": {
+          "atY": 4965,
+          "snapshot": {
+            "opacity": 1,
+            "transform": "none",
+            "filter": "none",
+            "visibility": "visible",
+            "display": "block"
+          }
+        },
+        "changedDuringSweep": true,
+        "returnedToStart": false,
+        "maxChangedProperties": 1,
+        "sampleCount": 9,
+        "mutatedDuringSweep": false
+      }
+    },
+    "reveal:services-title": {
+      "trigger": "scroll-sweep",
+      "kind": "class-toggle-or-style-mutation",
+      "selector": "#services-title",
+      "hints": [
+        "attr:data-reveal"
+      ],
+      "temporal": {
+        "trigger": "scroll-sweep",
+        "reason": "computed style changed during the measured scroll sweep"
+      },
+      "measured": {
+        "before": {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 56)",
+          "filter": "none",
+          "visibility": "hidden",
+          "display": "block"
+        },
+        "after": {
+          "opacity": 1,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "during": {
+          "atY": 7447,
+          "snapshot": {
+            "opacity": 0.779,
+            "transform": "matrix(1, 0, 0, 1, 0, 12.3825)",
+            "filter": "none",
+            "visibility": "visible",
+            "display": "block"
+          }
+        },
+        "changedDuringSweep": true,
+        "returnedToStart": false,
+        "maxChangedProperties": 3,
+        "sampleCount": 9,
+        "mutatedDuringSweep": true
+      }
+    },
+    "reveal:div.mt-12.grid": {
+      "trigger": "scroll-sweep",
+      "kind": "class-toggle-or-style-mutation",
+      "selector": "div:nth-of-type(1)>main>section:nth-of-type(2)>div>div:nth-of-type(2)",
+      "hints": [
+        "attr:data-reveal"
+      ],
+      "temporal": {
+        "trigger": "scroll-sweep",
+        "reason": "computed style changed during the measured scroll sweep"
+      },
+      "measured": {
+        "before": {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 56)",
+          "filter": "none",
+          "visibility": "hidden",
+          "display": "grid"
+        },
+        "after": {
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, 0, 0)",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "grid"
+        },
+        "during": {
+          "atY": 7447,
+          "snapshot": {
+            "opacity": 0.779,
+            "transform": "matrix(1, 0, 0, 1, 0, 12.3825)",
+            "filter": "none",
+            "visibility": "visible",
+            "display": "grid"
+          }
+        },
+        "changedDuringSweep": true,
+        "returnedToStart": false,
+        "maxChangedProperties": 3,
+        "sampleCount": 9,
+        "mutatedDuringSweep": true
+      }
+    },
+    "reveal:span.block.font-wide": {
+      "trigger": "scroll-sweep",
+      "kind": "class-toggle-or-style-mutation",
+      "selector": "section:nth-of-type(3)>div>div:nth-of-type(4)>h2>span:nth-of-type(2)",
+      "hints": [
+        "attr:data-reveal"
+      ],
+      "temporal": {
+        "trigger": "scroll-sweep",
+        "reason": "computed style changed during the measured scroll sweep"
+      },
+      "measured": {
+        "before": {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 56)",
+          "filter": "none",
+          "visibility": "hidden",
+          "display": "block"
+        },
+        "after": {
+          "opacity": 1,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "during": {
+          "atY": 9929,
+          "snapshot": {
+            "opacity": 0.805,
+            "transform": "matrix(1, 0, 0, 1, 0, 10.9305)",
+            "filter": "none",
+            "visibility": "visible",
+            "display": "block"
+          }
+        },
+        "changedDuringSweep": true,
+        "returnedToStart": false,
+        "maxChangedProperties": 3,
+        "sampleCount": 9,
+        "mutatedDuringSweep": true
+      }
+    },
+    "reveal:span.block.font-serif": {
+      "trigger": "scroll-sweep",
+      "kind": "class-toggle-or-style-mutation",
+      "selector": "section:nth-of-type(3)>div>div:nth-of-type(4)>h2>span:nth-of-type(3)",
+      "hints": [
+        "attr:data-reveal"
+      ],
+      "temporal": {
+        "trigger": "scroll-sweep",
+        "reason": "computed style changed during the measured scroll sweep"
+      },
+      "measured": {
+        "before": {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 56)",
+          "filter": "none",
+          "visibility": "hidden",
+          "display": "block"
+        },
+        "after": {
+          "opacity": 1,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "during": {
+          "atY": 9929,
+          "snapshot": {
+            "opacity": 0.805,
+            "transform": "matrix(1, 0, 0, 1, 0, 10.9305)",
+            "filter": "none",
+            "visibility": "visible",
+            "display": "block"
+          }
+        },
+        "changedDuringSweep": true,
+        "returnedToStart": false,
+        "maxChangedProperties": 3,
+        "sampleCount": 9,
+        "mutatedDuringSweep": true
+      }
+    },
+    "reveal:div.relative.overflow-hidden": {
+      "trigger": "scroll-sweep",
+      "kind": "class-toggle-or-style-mutation",
+      "selector": "main>section:nth-of-type(6)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)",
+      "hints": [
+        "attr:data-reveal",
+        "attr:data-parallax"
+      ],
+      "temporal": {
+        "trigger": "scroll-sweep",
+        "reason": "computed style changed during the measured scroll sweep"
+      },
+      "measured": {
+        "before": {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 56)",
+          "filter": "none",
+          "visibility": "hidden",
+          "display": "block"
+        },
+        "after": {
+          "opacity": 1,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "during": {
+          "atY": 14894,
+          "snapshot": {
+            "opacity": 0.779,
+            "transform": "matrix(1, 0, 0, 1, 0, 12.3822)",
+            "filter": "none",
+            "visibility": "visible",
+            "display": "block"
+          }
+        },
+        "changedDuringSweep": true,
+        "returnedToStart": false,
+        "maxChangedProperties": 3,
+        "sampleCount": 9,
+        "mutatedDuringSweep": true
+      }
+    },
+    "reveal:div.absolute.inset-x-0": {
+      "trigger": "scroll-sweep",
+      "kind": "class-toggle-or-style-mutation",
+      "selector": "section:nth-of-type(6)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div",
+      "hints": [
+        "attr:data-parallax-inner",
+        "attr:data-reveal-inner"
+      ],
+      "temporal": {
+        "trigger": "scroll-sweep",
+        "reason": "computed style changed during the measured scroll sweep"
+      },
+      "measured": {
+        "before": {
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, 0, -128)",
+          "filter": "none",
+          "visibility": "hidden",
+          "display": "block"
+        },
+        "after": {
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, 0, -128)",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "during": {
+          "atY": 14894,
+          "snapshot": {
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, -128)",
+            "filter": "none",
+            "visibility": "visible",
+            "display": "block"
+          }
+        },
+        "changedDuringSweep": true,
+        "returnedToStart": false,
+        "maxChangedProperties": 1,
+        "sampleCount": 9,
+        "mutatedDuringSweep": false
+      }
+    },
+    "reveal:process-title": {
+      "trigger": "scroll-sweep",
+      "kind": "class-toggle-or-style-mutation",
+      "selector": "#process-title",
+      "hints": [
+        "attr:data-reveal"
+      ],
+      "temporal": {
+        "trigger": "scroll-sweep",
+        "reason": "computed style changed during the measured scroll sweep"
+      },
+      "measured": {
+        "before": {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 56)",
+          "filter": "none",
+          "visibility": "hidden",
+          "display": "block"
+        },
+        "after": {
+          "opacity": 1,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "during": {
+          "atY": 12411,
+          "snapshot": {
+            "opacity": 0.779,
+            "transform": "matrix(1, 0, 0, 1, 0, 12.377)",
+            "filter": "none",
+            "visibility": "visible",
+            "display": "block"
+          }
+        },
+        "changedDuringSweep": true,
+        "returnedToStart": false,
+        "maxChangedProperties": 3,
+        "sampleCount": 9,
+        "mutatedDuringSweep": true
+      }
+    },
+    "reveal:p.max-w-sm.text-lead": {
+      "trigger": "scroll-sweep",
+      "kind": "class-toggle-or-style-mutation",
+      "selector": "section:nth-of-type(5)>div>div:nth-of-type(1)>div>p:nth-of-type(1)",
+      "hints": [
+        "attr:data-reveal"
+      ],
+      "temporal": {
+        "trigger": "scroll-sweep",
+        "reason": "computed style changed during the measured scroll sweep"
+      },
+      "measured": {
+        "before": {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 56)",
+          "filter": "none",
+          "visibility": "hidden",
+          "display": "block"
+        },
+        "after": {
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, 0, 0)",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "during": {
+          "atY": 14894,
+          "snapshot": {
+            "opacity": 0.779,
+            "transform": "matrix(1, 0, 0, 1, 0, 12.3822)",
+            "filter": "none",
+            "visibility": "visible",
+            "display": "block"
+          }
+        },
+        "changedDuringSweep": true,
+        "returnedToStart": false,
+        "maxChangedProperties": 3,
+        "sampleCount": 9,
+        "mutatedDuringSweep": true
+      }
+    },
+    "reveal:p.max-w-sm.text-sm": {
+      "trigger": "scroll-sweep",
+      "kind": "class-toggle-or-style-mutation",
+      "selector": "section:nth-of-type(5)>div>div:nth-of-type(1)>div>p:nth-of-type(2)",
+      "hints": [
+        "attr:data-reveal"
+      ],
+      "temporal": {
+        "trigger": "scroll-sweep",
+        "reason": "computed style changed during the measured scroll sweep"
+      },
+      "measured": {
+        "before": {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 56)",
+          "filter": "none",
+          "visibility": "hidden",
+          "display": "block"
+        },
+        "after": {
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, 0, 0)",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "during": {
+          "atY": 14894,
+          "snapshot": {
+            "opacity": 0.779,
+            "transform": "matrix(1, 0, 0, 1, 0, 12.3822)",
+            "filter": "none",
+            "visibility": "visible",
+            "display": "block"
+          }
+        },
+        "changedDuringSweep": true,
+        "returnedToStart": false,
+        "maxChangedProperties": 3,
+        "sampleCount": 9,
+        "mutatedDuringSweep": true
+      }
+    },
+    "reveal:studio-title": {
+      "trigger": "scroll-sweep",
+      "kind": "class-toggle-or-style-mutation",
+      "selector": "#studio-title",
+      "hints": [
+        "attr:data-reveal"
+      ],
+      "temporal": {
+        "trigger": "scroll-sweep",
+        "reason": "computed style changed during the measured scroll sweep"
+      },
+      "measured": {
+        "before": {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 56)",
+          "filter": "none",
+          "visibility": "hidden",
+          "display": "block"
+        },
+        "after": {
+          "opacity": 1,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "during": {
+          "atY": 14894,
+          "snapshot": {
+            "opacity": 0.779,
+            "transform": "matrix(1, 0, 0, 1, 0, 12.3822)",
+            "filter": "none",
+            "visibility": "visible",
+            "display": "block"
+          }
+        },
+        "changedDuringSweep": true,
+        "returnedToStart": false,
+        "maxChangedProperties": 3,
+        "sampleCount": 9,
+        "mutatedDuringSweep": true
+      }
+    },
+    "reveal:p.text-lead.font-medium": {
+      "trigger": "scroll-sweep",
+      "kind": "class-toggle-or-style-mutation",
+      "selector": "main>section:nth-of-type(6)>div:nth-of-type(1)>div:nth-of-type(2)>p:nth-of-type(1)",
+      "hints": [
+        "attr:data-reveal"
+      ],
+      "temporal": {
+        "trigger": "scroll-sweep",
+        "reason": "computed style changed during the measured scroll sweep"
+      },
+      "measured": {
+        "before": {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 56)",
+          "filter": "none",
+          "visibility": "hidden",
+          "display": "block"
+        },
+        "after": {
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, 0, 0)",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "during": {
+          "atY": 14894,
+          "snapshot": {
+            "opacity": 0.779,
+            "transform": "matrix(1, 0, 0, 1, 0, 12.3822)",
+            "filter": "none",
+            "visibility": "visible",
+            "display": "block"
+          }
+        },
+        "changedDuringSweep": true,
+        "returnedToStart": false,
+        "maxChangedProperties": 3,
+        "sampleCount": 9,
+        "mutatedDuringSweep": true
+      }
+    },
+    "reveal:p.max-w-md.text-base": {
+      "trigger": "scroll-sweep",
+      "kind": "class-toggle-or-style-mutation",
+      "selector": "main>section:nth-of-type(6)>div:nth-of-type(1)>div:nth-of-type(2)>p:nth-of-type(2)",
+      "hints": [
+        "attr:data-reveal"
+      ],
+      "temporal": {
+        "trigger": "scroll-sweep",
+        "reason": "computed style changed during the measured scroll sweep"
+      },
+      "measured": {
+        "before": {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 56)",
+          "filter": "none",
+          "visibility": "hidden",
+          "display": "block"
+        },
+        "after": {
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, 0, 0)",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "during": {
+          "atY": 14894,
+          "snapshot": {
+            "opacity": 0.779,
+            "transform": "matrix(1, 0, 0, 1, 0, 12.3822)",
+            "filter": "none",
+            "visibility": "visible",
+            "display": "block"
+          }
+        },
+        "changedDuringSweep": true,
+        "returnedToStart": false,
+        "maxChangedProperties": 3,
+        "sampleCount": 9,
+        "mutatedDuringSweep": true
+      }
+    },
+    "reveal:ul.flex.flex-col": {
+      "trigger": "scroll-sweep",
+      "kind": "class-toggle-or-style-mutation",
+      "selector": "main>section:nth-of-type(6)>div:nth-of-type(1)>div:nth-of-type(2)>ul",
+      "hints": [
+        "attr:data-reveal"
+      ],
+      "temporal": {
+        "trigger": "scroll-sweep",
+        "reason": "computed style changed during the measured scroll sweep"
+      },
+      "measured": {
+        "before": {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 56)",
+          "filter": "none",
+          "visibility": "hidden",
+          "display": "flex"
+        },
+        "after": {
+          "opacity": 1,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "flex"
+        },
+        "during": {
+          "atY": 14894,
+          "snapshot": {
+            "opacity": 0.779,
+            "transform": "matrix(1, 0, 0, 1, 0, 12.3822)",
+            "filter": "none",
+            "visibility": "visible",
+            "display": "flex"
+          }
+        },
+        "changedDuringSweep": true,
+        "returnedToStart": false,
+        "maxChangedProperties": 3,
+        "sampleCount": 9,
+        "mutatedDuringSweep": true
+      }
+    },
+    "reveal:h3.font-wide.text-title": {
+      "trigger": "scroll-sweep",
+      "kind": "class-toggle-or-style-mutation",
+      "selector": "main>section:nth-of-type(6)>div:nth-of-type(2)>div:nth-of-type(1)>h3",
+      "hints": [
+        "attr:data-reveal"
+      ],
+      "temporal": {
+        "trigger": "scroll-sweep",
+        "reason": "computed style changed during the measured scroll sweep"
+      },
+      "measured": {
+        "before": {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 56)",
+          "filter": "none",
+          "visibility": "hidden",
+          "display": "block"
+        },
+        "after": {
+          "opacity": 1,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "during": {
+          "atY": 17376,
+          "snapshot": {
+            "opacity": 0.805,
+            "transform": "matrix(1, 0, 0, 1, 0, 10.9223)",
+            "filter": "none",
+            "visibility": "visible",
+            "display": "block"
+          }
+        },
+        "changedDuringSweep": true,
+        "returnedToStart": false,
+        "maxChangedProperties": 3,
+        "sampleCount": 9,
+        "mutatedDuringSweep": true
+      }
+    },
+    "reveal:div.marquee-track.flex": {
+      "trigger": "load",
+      "kind": "class-toggle-or-style-mutation",
+      "selector": "div:nth-of-type(1)>footer>section>div:nth-of-type(3)>div",
+      "hints": [
+        "animation-name:novair-marquee"
+      ],
+      "temporal": {
+        "candidate": "strong",
+        "kind": "css-animation",
+        "trigger": "load",
+        "animationName": "novair-marquee",
+        "durationMs": 55000,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterationCount": "infinite",
+        "signals": [
+          "animation-name:novair-marquee"
+        ],
+        "reason": "computed style changed during the measured scroll sweep"
+      },
+      "measured": {
+        "before": {
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -113.014, 0)",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "flex"
+        },
+        "after": {
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -229.083, 0)",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "flex"
+        },
+        "during": {
+          "atY": 0,
+          "snapshot": {
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, -121.16, 0)",
+            "filter": "none",
+            "visibility": "visible",
+            "display": "flex"
+          }
+        },
+        "changedDuringSweep": true,
+        "returnedToStart": false,
+        "maxChangedProperties": 1,
+        "sampleCount": 9,
+        "mutatedDuringSweep": false
+      }
+    },
+    "reveal:insights-title": {
+      "trigger": "scroll-sweep",
+      "kind": "class-toggle-or-style-mutation",
+      "selector": "#insights-title",
+      "hints": [
+        "attr:data-reveal"
+      ],
+      "temporal": {
+        "trigger": "scroll-sweep",
+        "reason": "computed style changed during the measured scroll sweep"
+      },
+      "measured": {
+        "before": {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 56)",
+          "filter": "none",
+          "visibility": "hidden",
+          "display": "block"
+        },
+        "after": {
+          "opacity": 1,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "during": {
+          "atY": 17376,
+          "snapshot": {
+            "opacity": 0.805,
+            "transform": "matrix(1, 0, 0, 1, 0, 10.9223)",
+            "filter": "none",
+            "visibility": "visible",
+            "display": "block"
+          }
+        },
+        "changedDuringSweep": true,
+        "returnedToStart": false,
+        "maxChangedProperties": 3,
+        "sampleCount": 9,
+        "mutatedDuringSweep": true
+      }
+    },
+    "reveal:div.flex.max-w-sm": {
+      "trigger": "scroll-sweep",
+      "kind": "class-toggle-or-style-mutation",
+      "selector": "main>section:nth-of-type(7)>div>div:nth-of-type(1)>div:nth-of-type(2)",
+      "hints": [
+        "attr:data-reveal"
+      ],
+      "temporal": {
+        "trigger": "scroll-sweep",
+        "reason": "computed style changed during the measured scroll sweep"
+      },
+      "measured": {
+        "before": {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 56)",
+          "filter": "none",
+          "visibility": "hidden",
+          "display": "flex"
+        },
+        "after": {
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, 0, 0)",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "flex"
+        },
+        "during": {
+          "atY": 17376,
+          "snapshot": {
+            "opacity": 0.805,
+            "transform": "matrix(1, 0, 0, 1, 0, 10.9223)",
+            "filter": "none",
+            "visibility": "visible",
+            "display": "flex"
+          }
+        },
+        "changedDuringSweep": true,
+        "returnedToStart": false,
+        "maxChangedProperties": 3,
+        "sampleCount": 9,
+        "mutatedDuringSweep": true
+      }
+    },
+    "reveal:article.group.flex": {
+      "trigger": "scroll-sweep",
+      "kind": "class-toggle-or-style-mutation",
+      "selector": "main>section:nth-of-type(7)>div>div:nth-of-type(2)>article:nth-of-type(2)",
+      "hints": [
+        "attr:data-reveal"
+      ],
+      "temporal": {
+        "trigger": "scroll-sweep",
+        "reason": "computed style changed during the measured scroll sweep"
+      },
+      "measured": {
+        "before": {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 56)",
+          "filter": "none",
+          "visibility": "hidden",
+          "display": "flex"
+        },
+        "after": {
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, 0, 0)",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "flex"
+        },
+        "during": {
+          "atY": 17376,
+          "snapshot": {
+            "opacity": 0.805,
+            "transform": "matrix(1, 0, 0, 1, 0, 10.9223)",
+            "filter": "none",
+            "visibility": "visible",
+            "display": "flex"
+          }
+        },
+        "changedDuringSweep": true,
+        "returnedToStart": false,
+        "maxChangedProperties": 3,
+        "sampleCount": 9,
+        "mutatedDuringSweep": true
+      }
+    },
+    "reveal:footer-cta-title": {
+      "trigger": "scroll-sweep",
+      "kind": "class-toggle-or-style-mutation",
+      "selector": "#footer-cta-title",
+      "hints": [
+        "attr:data-reveal"
+      ],
+      "temporal": {
+        "trigger": "scroll-sweep",
+        "reason": "computed style changed during the measured scroll sweep"
+      },
+      "measured": {
+        "before": {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 56)",
+          "filter": "none",
+          "visibility": "hidden",
+          "display": "block"
+        },
+        "after": {
+          "opacity": 1,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "during": {
+          "atY": 19858,
+          "snapshot": {
+            "opacity": 0.805,
+            "transform": "matrix(1, 0, 0, 1, 0, 10.9223)",
+            "filter": "none",
+            "visibility": "visible",
+            "display": "block"
+          }
+        },
+        "changedDuringSweep": true,
+        "returnedToStart": false,
+        "maxChangedProperties": 3,
+        "sampleCount": 9,
+        "mutatedDuringSweep": true
+      }
+    },
+    "reveal:div.grid.gap-8": {
+      "trigger": "scroll-sweep",
+      "kind": "class-toggle-or-style-mutation",
+      "selector": "footer>section>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(2)",
+      "hints": [
+        "attr:data-reveal"
+      ],
+      "temporal": {
+        "trigger": "scroll-sweep",
+        "reason": "computed style changed during the measured scroll sweep"
+      },
+      "measured": {
+        "before": {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 56)",
+          "filter": "none",
+          "visibility": "hidden",
+          "display": "grid"
+        },
+        "after": {
+          "opacity": 1,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "grid"
+        },
+        "during": {
+          "atY": 19858,
+          "snapshot": {
+            "opacity": 0.805,
+            "transform": "matrix(1, 0, 0, 1, 0, 10.9223)",
+            "filter": "none",
+            "visibility": "visible",
+            "display": "grid"
+          }
+        },
+        "changedDuringSweep": true,
+        "returnedToStart": false,
+        "maxChangedProperties": 3,
+        "sampleCount": 9,
+        "mutatedDuringSweep": true
+      }
+    },
+    "mutation:hero": {
+      "trigger": "mutation",
+      "kind": "observed-mutation",
+      "selector": "#hero",
+      "measured": {
+        "after": {
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, 0, 0)",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "flex"
+        },
+        "sampleCount": 1
+      }
+    },
+    "mutation:section>div>h2>span[0][1][0]": {
+      "trigger": "mutation",
+      "kind": "observed-mutation",
+      "selector": "main>section:nth-of-type(1)>div>h2>span:nth-of-type(1)",
+      "measured": {
+        "after": {
+          "opacity": 0.16,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "inline"
+        },
+        "sampleCount": 2
+      }
+    },
+    "mutation:section>div>h2>span[1][1][0]": {
+      "trigger": "mutation",
+      "kind": "observed-mutation",
+      "selector": "main>section:nth-of-type(1)>div>h2>span:nth-of-type(2)",
+      "measured": {
+        "after": {
+          "opacity": 0.16,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "inline"
+        },
+        "sampleCount": 2
+      }
+    },
+    "mutation:span.font-serif.font-normal": {
+      "trigger": "mutation",
+      "kind": "observed-mutation",
+      "selector": "main>section:nth-of-type(1)>div>h2>span:nth-of-type(4)",
+      "measured": {
+        "after": {
+          "opacity": 0.16,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "inline"
+        },
+        "sampleCount": 2
+      }
+    },
+    "mutation:section>div>h2>span[4][1][0]": {
+      "trigger": "mutation",
+      "kind": "observed-mutation",
+      "selector": "main>section:nth-of-type(1)>div>h2>span:nth-of-type(5)",
+      "measured": {
+        "after": {
+          "opacity": 0.16,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "inline"
+        },
+        "sampleCount": 2
+      }
+    },
+    "mutation:section>div>h2>span[5][1][0]": {
+      "trigger": "mutation",
+      "kind": "observed-mutation",
+      "selector": "main>section:nth-of-type(1)>div>h2>span:nth-of-type(6)",
+      "measured": {
+        "after": {
+          "opacity": 0.16,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "inline"
+        },
+        "sampleCount": 2
+      }
+    },
+    "mutation:section>div>h2>span[6][1][0]": {
+      "trigger": "mutation",
+      "kind": "observed-mutation",
+      "selector": "main>section:nth-of-type(1)>div>h2>span:nth-of-type(7)",
+      "measured": {
+        "after": {
+          "opacity": 0.16,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "inline"
+        },
+        "sampleCount": 2
+      }
+    },
+    "mutation:section>div>h2>span[8][1][0]": {
+      "trigger": "mutation",
+      "kind": "observed-mutation",
+      "selector": "main>section:nth-of-type(1)>div>h2>span:nth-of-type(9)",
+      "measured": {
+        "after": {
+          "opacity": 0.16,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "inline"
+        },
+        "sampleCount": 2
+      }
+    },
+    "mutation:section>div>h2>span[9][1][0]": {
+      "trigger": "mutation",
+      "kind": "observed-mutation",
+      "selector": "main>section:nth-of-type(1)>div>h2>span:nth-of-type(10)",
+      "measured": {
+        "after": {
+          "opacity": 0.16,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "inline"
+        },
+        "sampleCount": 2
+      }
+    },
+    "mutation:section>div>h2>span[10][1][0]": {
+      "trigger": "mutation",
+      "kind": "observed-mutation",
+      "selector": "main>section:nth-of-type(1)>div>h2>span:nth-of-type(11)",
+      "measured": {
+        "after": {
+          "opacity": 0.16,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "inline"
+        },
+        "sampleCount": 2
+      }
+    },
+    "mutation:section>div>h2>span[12][1][0]": {
+      "trigger": "mutation",
+      "kind": "observed-mutation",
+      "selector": "main>section:nth-of-type(1)>div>h2>span:nth-of-type(13)",
+      "measured": {
+        "after": {
+          "opacity": 0.16,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "inline"
+        },
+        "sampleCount": 2
+      }
+    },
+    "mutation:header.gutter.pointer-events-none": {
+      "trigger": "mutation",
+      "kind": "observed-mutation",
+      "selector": "body>div>div>div:nth-of-type(1)>header",
+      "measured": {
+        "after": {
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, 0, 0)",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "sampleCount": 2
+      }
+    },
+    "mutation:selected-work": {
+      "trigger": "mutation",
+      "kind": "observed-mutation",
+      "selector": "#selected-work",
+      "measured": {
+        "after": {
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, 0, 0)",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "sampleCount": 1
+      }
+    },
+    "mutation:div.no-scrollbar.mt-12": {
+      "trigger": "mutation",
+      "kind": "observed-mutation",
+      "selector": "main>div:nth-of-type(2)>section>div>div:nth-of-type(2)",
+      "measured": {
+        "before": {
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -1535.88, 0)",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "flex"
+        },
+        "after": {
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, 0, 0)",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "flex"
+        },
+        "during": {
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -1759, 0)",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "flex"
+        },
+        "sampleCount": 3,
+        "returnedToStart": false
+      }
+    },
+    "marquee:marquee_track": {
+      "trigger": "load",
+      "kind": "marquee",
+      "selector": ".marquee-track",
+      "measured": {
+        "pxPerSec": 85.557,
+        "axis": "x",
+        "from": -643.71,
+        "to": -729.532,
+        "sampledMs": 1003.1
+      }
+    },
+    "hover:nav_projects": {
+      "trigger": "hover",
+      "kind": "hover-mount",
+      "measured": {
+        "before": {
+          "opacity": 1,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "flex",
+          "descendants": 1187
+        },
+        "after": {
+          "opacity": 1,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "flex",
+          "descendants": 1187
+        },
+        "changed": false,
+        "inconclusive": true,
+        "inconclusiveReason": "the probe observed nothing — which is NOT proof nothing happens. Either the mechanism did not fire (a synthetic MouseEvent sets no CSS :hover and satisfies no trusted-event-gated JS), or the reveal paints OUTSIDE the snapshotted scope (aloyoga: a PRE-MOUNTED panel that only flips `visibility`, so the default scope — document.body — sees neither a style change nor a descendant-count change). Pass a findScope pointing at the element that actually paints, then re-probe"
+      }
+    },
+    "hover:service_row": {
+      "trigger": "hover",
+      "kind": "hover-mount",
+      "measured": {
+        "before": {
+          "opacity": 1,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "flex",
+          "descendants": 1187
+        },
+        "after": {
+          "opacity": 1,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "flex",
+          "descendants": 1187
+        },
+        "changed": false,
+        "inconclusive": true,
+        "inconclusiveReason": "the probe observed nothing — which is NOT proof nothing happens. Either the mechanism did not fire (a synthetic MouseEvent sets no CSS :hover and satisfies no trusted-event-gated JS), or the reveal paints OUTSIDE the snapshotted scope (aloyoga: a PRE-MOUNTED panel that only flips `visibility`, so the default scope — document.body — sees neither a style change nor a descendant-count change). Pass a findScope pointing at the element that actually paints, then re-probe"
+      }
+    }
+  },
+  "declared": {
+    "declared:div.gutter.grid": {
+      "hints": [
+        "animation-name:novair-intro-failsafe"
+      ],
+      "temporal": {
+        "candidate": "strong",
+        "kind": "css-animation",
+        "trigger": "load",
+        "animationName": "novair-intro-failsafe",
+        "durationMs": 600,
+        "delayMs": 3400,
+        "easing": "ease",
+        "iterationCount": "1",
+        "signals": [
+          "animation-name:novair-intro-failsafe"
+        ],
+        "reason": "named CSS animation novair-intro-failsafe with 600ms duration"
+      },
+      "startState": {
+        "opacity": 1,
+        "transform": "none",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "grid"
+      },
+      "text": "Human × AIVisual StoriesEst. 2025 / Amsterdam"
+    },
+    "declared:div.relative.aspect-[9/16]": {
+      "hints": [
+        "animation-name:novair-intro-failsafe"
+      ],
+      "temporal": {
+        "candidate": "strong",
+        "kind": "css-animation",
+        "trigger": "load",
+        "animationName": "novair-intro-failsafe",
+        "durationMs": 600,
+        "delayMs": 3400,
+        "easing": "ease",
+        "iterationCount": "1",
+        "signals": [
+          "animation-name:novair-intro-failsafe"
+        ],
+        "reason": "named CSS animation novair-intro-failsafe with 600ms duration"
+      },
+      "startState": {
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "block"
+      },
+      "text": "00:00:22:114K / 24Cam A9:16"
+    },
+    "declared:h1.gutter.relative": {
+      "hints": [
+        "animation-name:novair-intro-failsafe"
+      ],
+      "temporal": {
+        "candidate": "strong",
+        "kind": "css-animation",
+        "trigger": "load",
+        "animationName": "novair-intro-failsafe",
+        "durationMs": 600,
+        "delayMs": 3400,
+        "easing": "ease",
+        "iterationCount": "1",
+        "signals": [
+          "animation-name:novair-intro-failsafe"
+        ],
+        "reason": "named CSS animation novair-intro-failsafe with 600ms duration"
+      },
+      "startState": {
+        "opacity": 1,
+        "transform": "none",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "block"
+      },
+      "text": "GenerativeGenerativeCreativeCreativeStudioStudio"
+    },
+    "declared:span.word-inner": {
+      "hints": [
+        "will-change:transform"
+      ],
+      "startState": {
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "inline-block"
+      },
+      "text": "Generative"
+    },
+    "declared:span.relative.mx-[0.12em]": {
+      "hints": [
+        "class-marker"
+      ],
+      "startState": {
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, 5.39136)",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "inline-block"
+      },
+      "text": null
+    },
+    "declared:video.invisible.absolute": {
+      "hints": [
+        "class-marker",
+        "video:scripted:none"
+      ],
+      "startState": {
+        "opacity": 0,
+        "transform": "none",
+        "filter": "none",
+        "visibility": "hidden",
+        "display": "block"
+      },
+      "text": null
+    },
+    "declared:span.pointer-events-none.absolute": {
+      "hints": [
+        "class-marker",
+        "transition-from-start-state"
+      ],
+      "temporal": {
+        "candidate": "weak",
+        "mechanism": "css-transition",
+        "durationMs": 500,
+        "delayMs": 0,
+        "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+        "signals": [
+          "transition-from-start-state"
+        ]
+      },
+      "startState": {
+        "opacity": 0,
+        "transform": "none",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "block"
+      },
+      "text": null
+    },
+    "declared:reviews-title": {
+      "hints": [
+        "attr:data-reveal"
+      ],
+      "startState": {
+        "opacity": 0,
+        "transform": "matrix(1, 0, 0, 1, 0, 56)",
+        "filter": "none",
+        "visibility": "hidden",
+        "display": "block"
+      },
+      "text": "Real WorldReal WorldFrom ClientsFrom Clients"
+    },
+    "declared:span.word-inner.font-serif": {
+      "hints": [
+        "will-change:transform"
+      ],
+      "startState": {
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, 148)",
+        "filter": "none",
+        "visibility": "hidden",
+        "display": "inline-block"
+      },
+      "text": "From"
+    },
+    "declared:p.max-w-sm.text-lead": {
+      "hints": [
+        "attr:data-reveal"
+      ],
+      "startState": {
+        "opacity": 0,
+        "transform": "matrix(1, 0, 0, 1, 0, 56)",
+        "filter": "none",
+        "visibility": "hidden",
+        "display": "block"
+      },
+      "text": "Trusted by brands for premium AI visuals and creative qualit"
+    },
+    "declared:div.relative.overflow-hidden": {
+      "hints": [
+        "attr:data-reveal"
+      ],
+      "startState": {
+        "opacity": 0,
+        "transform": "matrix(1, 0, 0, 1, 0, 56)",
+        "filter": "none",
+        "visibility": "hidden",
+        "display": "block"
+      },
+      "text": null
+    },
+    "declared:div.absolute.inset-x-0": {
+      "hints": [
+        "attr:data-reveal-inner"
+      ],
+      "startState": {
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)",
+        "filter": "none",
+        "visibility": "hidden",
+        "display": "block"
+      },
+      "text": null
+    },
+    "declared:div.inline-block.will-change-transform": {
+      "hints": [
+        "class-marker",
+        "will-change:transform"
+      ],
+      "startState": {
+        "opacity": 1,
+        "transform": "none",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "inline-block"
+      },
+      "text": "Get in touch"
+    },
+    "declared:div.pointer-events-none.fixed": {
+      "hints": [
+        "class-marker"
+      ],
+      "startState": {
+        "opacity": 0,
+        "transform": "none",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "block"
+      },
+      "text": "View"
+    },
+    "declared:span.eyebrow.font-medium": {
+      "hints": [
+        "class-marker"
+      ],
+      "startState": {
+        "opacity": 0,
+        "transform": "none",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "block"
+      },
+      "text": "View"
+    },
+    "declared:div.absolute.inset-0": {
+      "hints": [
+        "class-marker"
+      ],
+      "startState": {
+        "opacity": 0,
+        "transform": "none",
+        "filter": "none",
+        "visibility": "hidden",
+        "display": "flex"
+      },
+      "text": "Novair Studio"
+    },
+    "declared:html>body>a[4][1]": {
+      "hints": [
+        "will-change:transform"
+      ],
+      "startState": {
+        "opacity": 1,
+        "transform": "none",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "block"
+      },
+      "text": null
+    }
+  }
+}

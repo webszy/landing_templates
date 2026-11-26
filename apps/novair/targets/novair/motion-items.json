@@ -1,0 +1,189 @@
+{
+  "schema": "pingfusi/motion-items@2",
+  "items": [
+    {
+      "id": "pass-css-b31b4659",
+      "createdAt": "2026-10-30T10:16:20.159Z",
+      "selector": "div:nth-of-type(1)>section>div:nth-of-type(1)>div>div",
+      "scope": "div:nth-of-type(1)>section>div:nth-of-type(1)>div>div",
+      "tier": "introspected-css",
+      "action": "css-inherited",
+      "verify": "pass",
+      "receipt": "1 track(s) carried by the captured CSS; @keyframes novair-breathe present in the clone's CSS — deep diff: pingfusi motion verify-introspected novair pass-css-b31b4659",
+      "source": "motion-pass",
+      "status": "pass",
+      "updatedAt": "2026-10-30T10:34:25.960Z",
+      "introspectedBinding": {
+        "provenance": "introspected",
+        "docTrackId": "t-533c7632d80b",
+        "trackFingerprint": "533c7632d80bea4b07a85022c6a614c7a9f0fba7694e7bdfe617964f56eb3e99"
+      }
+    },
+    {
+      "id": "pass-css-28aeb670",
+      "createdAt": "2026-10-30T10:16:20.189Z",
+      "selector": "main>div:nth-of-type(1)>section>div:nth-of-type(2)>div",
+      "scope": "main>div:nth-of-type(1)>section>div:nth-of-type(2)>div",
+      "tier": "introspected-css",
+      "action": "css-inherited",
+      "verify": "pass",
+      "receipt": "1 track(s) carried by the captured CSS; @keyframes novair-intro-failsafe present in the clone's CSS — deep diff: pingfusi motion verify-introspected novair pass-css-28aeb670",
+      "source": "motion-pass",
+      "status": "pass",
+      "updatedAt": "2026-10-30T10:34:25.985Z",
+      "introspectedBinding": {
+        "provenance": "introspected",
+        "docTrackId": "t-67954ae68baa",
+        "trackFingerprint": "67954ae68baafe6c3f366f9d0825d4282114baf0d19a700d60822e23229da75b"
+      }
+    },
+    {
+      "id": "pass-css-53c861b0",
+      "createdAt": "2026-10-30T10:16:20.202Z",
+      "selector": "div:nth-of-type(2)>div>div>span>span",
+      "scope": "div:nth-of-type(2)>div>div>span>span",
+      "tier": "introspected-css",
+      "action": "css-inherited",
+      "verify": "pass",
+      "receipt": "1 track(s) carried by the captured CSS; @keyframes novair-blink present in the clone's CSS — deep diff: pingfusi motion verify-introspected novair pass-css-53c861b0",
+      "source": "motion-pass",
+      "status": "pass",
+      "updatedAt": "2026-10-30T10:34:26.008Z",
+      "introspectedBinding": {
+        "provenance": "introspected",
+        "docTrackId": "t-da20db030e36",
+        "trackFingerprint": "da20db030e364245b8d39ff958ad29fcdf5252851bb1fe88f89474d665f9e814"
+      }
+    },
+    {
+      "id": "pass-css-10e07195",
+      "createdAt": "2026-10-30T10:16:20.214Z",
+      "selector": "section>div:nth-of-type(3)>div:nth-of-type(2)>div>div",
+      "scope": "section>div:nth-of-type(3)>div:nth-of-type(2)>div>div",
+      "tier": "introspected-css",
+      "action": "css-inherited",
+      "verify": "pass",
+      "receipt": "1 track(s) carried by the captured CSS; @keyframes novair-intro-failsafe present in the clone's CSS — deep diff: pingfusi motion verify-introspected novair pass-css-10e07195",
+      "source": "motion-pass",
+      "status": "pass",
+      "updatedAt": "2026-10-30T10:34:26.020Z",
+      "introspectedBinding": {
+        "provenance": "introspected",
+        "docTrackId": "t-a7ae2551d184",
+        "trackFingerprint": "a7ae2551d1844122ac509dc310e3bb6dff767274035f19f7c52b15fdd19683fb"
+      }
+    },
+    {
+      "id": "pass-css-c801117f",
+      "createdAt": "2026-10-30T10:16:20.235Z",
+      "selector": "div:nth-of-type(3)>div:nth-of-type(2)>div>div>span:nth-of-type(2)",
+      "scope": "div:nth-of-type(3)>div:nth-of-type(2)>div>div>span:nth-of-type(2)",
+      "tier": "introspected-css",
+      "action": "css-inherited",
+      "verify": "pass",
+      "receipt": "2 track(s) carried by the captured CSS; @keyframes novair-scan present in the clone's CSS — deep diff: pingfusi motion verify-introspected novair pass-css-c801117f",
+      "source": "motion-pass",
+      "status": "pass",
+      "updatedAt": "2026-10-30T10:34:26.033Z",
+      "introspectedBinding": {
+        "provenance": "introspected",
+        "docTrackId": "t-600b9db6dbfd",
+        "trackFingerprint": "600b9db6dbfdeca1825b48cab5163a9d7ca2441dc578023ebcadf0b9e05c75fa",
+        "docTrackIds": [
+          "t-600b9db6dbfd",
+          "t-5a77cda79005"
+        ]
+      }
+    },
+    {
+      "id": "pass-css-5b1d79cb",
+      "createdAt": "2026-10-30T10:16:20.254Z",
+      "selector": "main>div:nth-of-type(1)>section>div:nth-of-type(3)>h1",
+      "scope": "main>div:nth-of-type(1)>section>div:nth-of-type(3)>h1",
+      "tier": "introspected-css",
+      "action": "css-inherited",
+      "verify": "pass",
+      "receipt": "1 track(s) carried by the captured CSS; @keyframes novair-intro-failsafe present in the clone's CSS — deep diff: pingfusi motion verify-introspected novair pass-css-5b1d79cb",
+      "source": "motion-pass",
+      "status": "pass",
+      "updatedAt": "2026-10-30T10:34:26.057Z",
+      "introspectedBinding": {
+        "provenance": "introspected",
+        "docTrackId": "t-b219e7c6bcea",
+        "trackFingerprint": "b219e7c6bceab7608bf486a88cf78e75fb5e55d0a1d380323db1413825fcb054"
+      }
+    },
+    {
+      "id": "pass-css-a7b87c93",
+      "createdAt": "2026-10-30T10:16:20.267Z",
+      "selector": "main>div:nth-of-type(1)>section>div:nth-of-type(4)>div",
+      "scope": "main>div:nth-of-type(1)>section>div:nth-of-type(4)>div",
+      "tier": "introspected-css",
+      "action": "css-inherited",
+      "verify": "pass",
+      "receipt": "1 track(s) carried by the captured CSS; @keyframes novair-intro-failsafe present in the clone's CSS — deep diff: pingfusi motion verify-introspected novair pass-css-a7b87c93",
+      "source": "motion-pass",
+      "status": "pass",
+      "updatedAt": "2026-10-30T10:34:26.070Z",
+      "introspectedBinding": {
+        "provenance": "introspected",
+        "docTrackId": "t-bea3babcf7c8",
+        "trackFingerprint": "bea3babcf7c8f50b0c3ed4049073ea69682d31978af15556104a8c9f1150cca6"
+      }
+    },
+    {
+      "id": "pass-css-a219109e",
+      "createdAt": "2026-10-30T10:16:20.286Z",
+      "selector": "div:nth-of-type(4)>div>a>span:nth-of-type(2)>svg",
+      "scope": "div:nth-of-type(4)>div>a>span:nth-of-type(2)>svg",
+      "tier": "introspected-css",
+      "action": "css-inherited",
+      "verify": "pass",
+      "receipt": "1 track(s) carried by the captured CSS; @keyframes novair-spin present in the clone's CSS — deep diff: pingfusi motion verify-introspected novair pass-css-a219109e",
+      "source": "motion-pass",
+      "status": "pass",
+      "updatedAt": "2026-10-30T10:34:26.083Z",
+      "introspectedBinding": {
+        "provenance": "introspected",
+        "docTrackId": "t-bf2fc6d98a3b",
+        "trackFingerprint": "bf2fc6d98a3be9f11e532fca4ad039341ba64e24910dba98e80571bc0a16fc8d"
+      }
+    },
+    {
+      "id": "pass-css-7fb8225a",
+      "createdAt": "2026-10-30T10:16:20.307Z",
+      "selector": "div:nth-of-type(1)>main>section:nth-of-type(6)>div:nth-of-type(3)>div",
+      "scope": "div:nth-of-type(1)>main>section:nth-of-type(6)>div:nth-of-type(3)>div",
+      "tier": "introspected-css",
+      "action": "css-inherited",
+      "verify": "pass",
+      "receipt": "1 track(s) carried by the captured CSS; @keyframes novair-marquee present in the clone's CSS — deep diff: pingfusi motion verify-introspected novair pass-css-7fb8225a",
+      "source": "motion-pass",
+      "status": "pass",
+      "updatedAt": "2026-10-30T10:34:26.097Z",
+      "introspectedBinding": {
+        "provenance": "introspected",
+        "docTrackId": "t-d8089d0bd11a",
+        "trackFingerprint": "d8089d0bd11a746e3c7c5b4b2bf01232262e583eeb4ef220a6dff0dde9d7bb40"
+      }
+    },
+    {
+      "id": "pass-css-64f63f08",
+      "createdAt": "2026-10-30T10:16:20.321Z",
+      "selector": "div:nth-of-type(1)>footer>section>div:nth-of-type(3)>div",
+      "scope": "div:nth-of-type(1)>footer>section>div:nth-of-type(3)>div",
+      "tier": "introspected-css",
+      "action": "css-inherited",
+      "verify": "pass",
+      "receipt": "1 track(s) carried by the captured CSS; @keyframes novair-marquee present in the clone's CSS — deep diff: pingfusi motion verify-introspected novair pass-css-64f63f08",
+      "source": "motion-pass",
+      "status": "pass",
+      "updatedAt": "2026-10-30T10:34:26.121Z",
+      "introspectedBinding": {
+        "provenance": "introspected",
+        "docTrackId": "t-c7135f9cef20",
+        "trackFingerprint": "c7135f9cef200781151e3621653cc52247caad4d17c6f87e5dc549b4d45bdc4c"
+      }
+    }
+  ]
+}

@@ -9,7 +9,15 @@ const apps = [];
 
 for (const entry of await readdir(appsDirectory, { withFileTypes: true })) {
   if (!entry.isDirectory()) continue;
-  const manifest = JSON.parse(await readFile(new URL(`${entry.name}/package.json`, appsDirectory), 'utf8'));
+  const manifestUrl = new URL(`${entry.name}/package.json`, appsDirectory);
+  try {
+    await readFile(manifestUrl);
+  } catch (error) {
+    // A directory without a manifest is not an app yet (e.g. a target being scaffolded).
+    if (error.code === 'ENOENT') continue;
+    throw error;
+  }
+  const manifest = JSON.parse(await readFile(manifestUrl, 'utf8'));
   if (manifest.scripts?.dev) apps.push({ slug: entry.name, name: manifest.name });
 }
 

@@ -10,7 +10,9 @@ module.exports = function listenPreview(server, { name, host = '127.0.0.1', port
     throw new Error(`Invalid preview port: ${port}`);
   }
   server.on('error', error => {
-    if (error.code === 'EADDRINUSE' && !explicit && ++attempt < 101) {
+    // A declared port (config.port) is a preference, not a guarantee: if something else
+    // already holds it, fall back into the same random range instead of failing the preview.
+    if (error.code === 'EADDRINUSE' && ++attempt < 101) {
       candidate = 3100 + (first - 3100 + attempt) % 101;
       server.listen(candidate, host);
       return;

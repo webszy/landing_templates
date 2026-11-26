@@ -1,0 +1,174 @@
+{
+  "schema": "pingfusi/motion-sample@1",
+  "at": "2026-10-30T10:10:52.390Z",
+  "target": "novair",
+  "item": "auto (capture-run)",
+  "url": "https://novair-template.modulify.website/",
+  "viewport": {
+    "width": 1728,
+    "height": 982,
+    "dpr": 2,
+    "sources": {
+      "width": "target.json",
+      "height": "default",
+      "dpr": "default"
+    }
+  },
+  "detected": [
+    {
+      "selector": "div:nth-of-type(1)>section>div:nth-of-type(3)>h1>span:nth-of-type(1)",
+      "property": "transform",
+      "depth": 785
+    },
+    {
+      "selector": "div:nth-of-type(1)>section>div:nth-of-type(3)>h1>span:nth-of-type(2)",
+      "property": "transform",
+      "depth": 785
+    },
+    {
+      "selector": "div:nth-of-type(1)>section>div:nth-of-type(3)>h1>span:nth-of-type(3)",
+      "property": "transform",
+      "depth": 785
+    },
+    {
+      "selector": "main>div:nth-of-type(2)>section>div>div:nth-of-type(2)",
+      "property": "transform",
+      "depth": 3925
+    }
+  ],
+  "depthsProbed": 24,
+  "runs": [
+    {
+      "trigger": "scroll-to:div:nth-of-type(1)>section>div:nth-of-type(3)>h1>span:nth-of-type(1)",
+      "scopes": [
+        "div:nth-of-type(1)>section>div:nth-of-type(3)>h1>span:nth-of-type(1)",
+        "div:nth-of-type(1)>section>div:nth-of-type(3)>h1>span:nth-of-type(2)",
+        "div:nth-of-type(1)>section>div:nth-of-type(3)>h1>span:nth-of-type(3)"
+      ],
+      "fps": 60,
+      "frames": 240,
+      "stepMs": 16.666666666666668,
+      "virtualTime": {
+        "mode": "hooked-clock",
+        "fallbackReason": "virtual time does not drive frames on this Chrome (1 rAF frame(s) across a 200 virtual-ms advance; headless=new has no begin-frame control)",
+        "epochMs": 1700000000000,
+        "hookedSurface": "performance.now+Date.now+rAF+setTimeout/Interval+IntersectionObserver",
+        "settlePolicy": "drain+step+freeze",
+        "networkPinning": "fetch-batch+layout-batch",
+        "cacheDisabled": true,
+        "wallBarrierMs": 3000,
+        "freezeMs": 250
+      },
+      "settle": {
+        "loadFrames": 0,
+        "preTriggerFrames": 120,
+        "loadDriftMs": null,
+        "preTriggerMs": null,
+        "frames": 120,
+        "policy": "hooked-clock-step",
+        "resourcesAtRecord": 70,
+        "network": {
+          "batches": 10,
+          "released": 75,
+          "streamingExcluded": 0,
+          "layoutBatchReleased": 27,
+          "heldAtStop": 0
+        }
+      },
+      "recorder": {
+        "tracking": 9,
+        "truncated": false,
+        "writes": 0
+      },
+      "sampling": {
+        "fps": 60,
+        "stepMs": 16.666666666666668,
+        "frames": 240,
+        "elements": 9,
+        "tracks": 0,
+        "staticDropped": 36,
+        "unaddressable": 0,
+        "writesTotal": 0,
+        "writesMerged": 0,
+        "truncated": false,
+        "ongoing": 0
+      },
+      "determinism": {
+        "runs": 1
+      },
+      "fit": {
+        "attempted": 0,
+        "attached": [],
+        "rejected": 0,
+        "reclassified": [],
+        "skipped": "no numeric series to fit"
+      },
+      "sampledTrackIds": []
+    },
+    {
+      "trigger": "scroll-to:main>div:nth-of-type(2)>section>div>div:nth-of-type(2)",
+      "scopes": [
+        "main>div:nth-of-type(2)>section>div>div:nth-of-type(2)"
+      ],
+      "fps": 60,
+      "frames": 240,
+      "stepMs": 16.666666666666668,
+      "virtualTime": {
+        "mode": "hooked-clock",
+        "fallbackReason": "virtual time does not drive frames on this Chrome (1 rAF frame(s) across a 200 virtual-ms advance; headless=new has no begin-frame control)",
+        "epochMs": 1700000000000,
+        "hookedSurface": "performance.now+Date.now+rAF+setTimeout/Interval+IntersectionObserver",
+        "settlePolicy": "drain+step+freeze",
+        "networkPinning": "fetch-batch+layout-batch",
+        "cacheDisabled": true,
+        "wallBarrierMs": 3000,
+        "freezeMs": 250
+      },
+      "settle": {
+        "loadFrames": 0,
+        "preTriggerFrames": 120,
+        "loadDriftMs": null,
+        "preTriggerMs": null,
+        "frames": 120,
+        "policy": "hooked-clock-step",
+        "resourcesAtRecord": 79,
+        "network": {
+          "batches": 13,
+          "released": 84,
+          "streamingExcluded": 0,
+          "layoutBatchReleased": 27,
+          "heldAtStop": 0
+        }
+      },
+      "recorder": {
+        "tracking": 6,
+        "truncated": false,
+        "writes": 0
+      },
+      "sampling": {
+        "fps": 60,
+        "stepMs": 16.666666666666668,
+        "frames": 240,
+        "elements": 6,
+        "tracks": 0,
+        "staticDropped": 24,
+        "unaddressable": 0,
+        "writesTotal": 0,
+        "writesMerged": 0,
+        "truncated": false,
+        "ongoing": 0
+      },
+      "determinism": {
+        "runs": 1
+      },
+      "fit": {
+        "attempted": 0,
+        "attached": [],
+        "rejected": 0,
+        "reclassified": [],
+        "skipped": "no numeric series to fit"
+      },
+      "sampledTrackIds": []
+    }
+  ]
+}

@@ -1,0 +1,1396 @@
+{
+  "url": "http://127.0.0.1:61311/",
+  "viewport": {
+    "width": 1728,
+    "height": 982,
+    "dpr": 2
+  },
+  "mode": "CSS1Compat",
+  "discovery": {
+    "startedAt": "2026-10-30T10:20:38.792Z",
+    "endedAt": "2026-10-30T10:20:41.023Z",
+    "durationMs": 2230.5,
+    "documentHidden": false,
+    "scrollSweep": {
+      "from": 0,
+      "to": 6757,
+      "steps": 6,
+      "positions": [
+        0,
+        1126,
+        2252,
+        3379,
+        4505,
+        5631,
+        6757
+      ]
+    },
+    "observeMs": 1500,
+    "elementsScanned": 2760,
+    "staticCandidateCount": 83,
+    "keyframesFound": [
+      "quayside-draw",
+      "quayside-progress",
+      "spin",
+      "pulse",
+      "enter",
+      "exit",
+      "seal-spin",
+      "float-soft",
+      "pulse-ring",
+      "typing-dot",
+      "bubble-in",
+      "chip-pop",
+      "hero-line",
+      "fade-soft",
+      "sheen",
+      "caret",
+      "wash-a",
+      "wash-b",
+      "wash-c"
+    ],
+    "hoverTriggersProbed": [],
+    "marqueeSelectorsProbed": [],
+    "earlyMotionRecorder": {
+      "ran": true,
+      "durationMs": 3326.6,
+      "rowsObserved": 1,
+      "strongRows": 0
+    },
+    "runner": {
+      "kitVersion": "0.18.0",
+      "mode": "cdp-launched",
+      "chromeVersion": "Chrome/156.0.8078.74",
+      "headless": true,
+      "profile": "temp",
+      "viewport": {
+        "width": 1728,
+        "height": 982,
+        "dpr": 2,
+        "sources": {
+          "width": "target.json",
+          "height": "live.json",
+          "dpr": "live.json"
+        }
+      },
+      "rafProbe": {
+        "frames": 31,
+        "ms": 702,
+        "hz": 62,
+        "attempts": 1
+      },
+      "animProbe": {
+        "expectedPxPerSec": 100,
+        "measuredPxPerSec": 98.09
+      }
+    }
+  },
+  "behaviors": {
+    "reveal:span.absolute.inset-0": {
+      "trigger": "load",
+      "kind": "class-toggle-or-style-mutation",
+      "selector": "div:nth-of-type(3)>div:nth-of-type(2)>a>span>span:nth-of-type(1)",
+      "hints": [
+        "animation-name:pulse-ring",
+        "class-marker"
+      ],
+      "temporal": {
+        "candidate": "strong",
+        "kind": "css-animation",
+        "trigger": "load",
+        "animationName": "pulse-ring",
+        "durationMs": 2200,
+        "delayMs": 0,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)",
+        "iterationCount": "infinite",
+        "signals": [
+          "animation-name:pulse-ring"
+        ],
+        "reason": "computed style changed during the measured scroll sweep"
+      },
+      "measured": {
+        "before": {
+          "opacity": 0.01,
+          "transform": "matrix(2.7669, 0, 0, 2.7669, 0, 0)",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "after": {
+          "opacity": 0.008,
+          "transform": "matrix(2.7722, 0, 0, 2.7722, 0, 0)",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "during": {
+          "atY": 0,
+          "snapshot": {
+            "opacity": 0.002,
+            "transform": "matrix(2.7935, 0, 0, 2.7935, 0, 0)",
+            "filter": "none",
+            "visibility": "visible",
+            "display": "block"
+          }
+        },
+        "changedDuringSweep": true,
+        "returnedToStart": false,
+        "maxChangedProperties": 2,
+        "sampleCount": 7,
+        "mutatedDuringSweep": false
+      }
+    },
+    "reveal:div.absolute.-right-[12%]": {
+      "trigger": "load",
+      "kind": "class-toggle-or-style-mutation",
+      "selector": "div>main>section:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)",
+      "hints": [
+        "animation-name:wash-a",
+        "class-marker"
+      ],
+      "temporal": {
+        "candidate": "strong",
+        "kind": "css-animation",
+        "trigger": "load",
+        "animationName": "wash-a",
+        "durationMs": 26000,
+        "delayMs": 0,
+        "easing": "ease-in-out",
+        "iterationCount": "infinite",
+        "signals": [
+          "animation-name:wash-a"
+        ],
+        "reason": "computed style changed during the measured scroll sweep"
+      },
+      "measured": {
+        "before": {
+          "opacity": 1,
+          "transform": "matrix(1.01278, 0, 0, 1.01278, 9.58443, 4.35501)",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "after": {
+          "opacity": 1,
+          "transform": "matrix(1.03651, 0, 0, 1.03651, 27.3809, 12.4414)",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "during": {
+          "atY": 0,
+          "snapshot": {
+            "opacity": 1,
+            "transform": "matrix(1.01503, 0, 0, 1.01503, 11.2732, 5.12236)",
+            "filter": "none",
+            "visibility": "visible",
+            "display": "block"
+          }
+        },
+        "changedDuringSweep": true,
+        "returnedToStart": false,
+        "maxChangedProperties": 1,
+        "sampleCount": 7,
+        "mutatedDuringSweep": false
+      }
+    },
+    "reveal:div.absolute.-left-[18%]": {
+      "trigger": "load",
+      "kind": "class-toggle-or-style-mutation",
+      "selector": "div>main>section:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)",
+      "hints": [
+        "animation-name:wash-b",
+        "class-marker"
+      ],
+      "temporal": {
+        "candidate": "strong",
+        "kind": "css-animation",
+        "trigger": "load",
+        "animationName": "wash-b",
+        "durationMs": 32000,
+        "delayMs": 0,
+        "easing": "ease-in-out",
+        "iterationCount": "infinite",
+        "signals": [
+          "animation-name:wash-b"
+        ],
+        "reason": "computed style changed during the measured scroll sweep"
+      },
+      "measured": {
+        "before": {
+          "opacity": 1,
+          "transform": "matrix(1.04082, 0, 0, 1.04082, -5.01606, 3.57129)",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "after": {
+          "opacity": 1,
+          "transform": "matrix(1.02322, 0, 0, 1.02322, -14.6421, 10.4247)",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "during": {
+          "atY": 0,
+          "snapshot": {
+            "opacity": 1,
+            "transform": "matrix(1.0392, 0, 0, 1.0392, -5.90406, 4.20353)",
+            "filter": "none",
+            "visibility": "visible",
+            "display": "block"
+          }
+        },
+        "changedDuringSweep": true,
+        "returnedToStart": false,
+        "maxChangedProperties": 1,
+        "sampleCount": 7,
+        "mutatedDuringSweep": false
+      }
+    },
+    "reveal:div.absolute.left-[22%]": {
+      "trigger": "load",
+      "kind": "class-toggle-or-style-mutation",
+      "selector": "div>main>section:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(3)",
+      "hints": [
+        "animation-name:wash-c",
+        "class-marker"
+      ],
+      "temporal": {
+        "candidate": "strong",
+        "kind": "css-animation",
+        "trigger": "load",
+        "animationName": "wash-c",
+        "durationMs": 38000,
+        "delayMs": 0,
+        "easing": "ease-in-out",
+        "iterationCount": "infinite",
+        "signals": [
+          "animation-name:wash-c"
+        ],
+        "reason": "computed style changed during the measured scroll sweep"
+      },
+      "measured": {
+        "before": {
+          "opacity": 1,
+          "transform": "matrix(1.00469, 0, 0, 1.00469, 2.83446, -1.84273)",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "after": {
+          "opacity": 1,
+          "transform": "matrix(1.01377, 0, 0, 1.01377, 8.32786, -5.41408)",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "during": {
+          "atY": 0,
+          "snapshot": {
+            "opacity": 1,
+            "transform": "matrix(1.00552, 0, 0, 1.00552, 3.33609, -2.16885)",
+            "filter": "none",
+            "visibility": "visible",
+            "display": "block"
+          }
+        },
+        "changedDuringSweep": true,
+        "returnedToStart": false,
+        "maxChangedProperties": 1,
+        "sampleCount": 7,
+        "mutatedDuringSweep": false
+      }
+    },
+    "reveal:div.animate-float-soft": {
+      "trigger": "load",
+      "kind": "class-toggle-or-style-mutation",
+      "selector": "div>div:nth-of-type(3)>div:nth-of-type(2)>div>div",
+      "hints": [
+        "animation-name:float-soft",
+        "class-marker"
+      ],
+      "temporal": {
+        "candidate": "strong",
+        "kind": "css-animation",
+        "trigger": "load",
+        "animationName": "float-soft",
+        "durationMs": 8000,
+        "delayMs": 0,
+        "easing": "ease-in-out",
+        "iterationCount": "infinite",
+        "signals": [
+          "animation-name:float-soft"
+        ],
+        "reason": "computed style changed during the measured scroll sweep"
+      },
+      "measured": {
+        "before": {
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, 0, -9.25168)",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "after": {
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, 0, -7.19956)",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "during": {
+          "atY": 0,
+          "snapshot": {
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, -9.6888)",
+            "filter": "none",
+            "visibility": "visible",
+            "display": "block"
+          }
+        },
+        "changedDuringSweep": true,
+        "returnedToStart": false,
+        "maxChangedProperties": 1,
+        "sampleCount": 7,
+        "mutatedDuringSweep": false
+      }
+    },
+    "reveal:span.size-5.animate-spin": {
+      "trigger": "load",
+      "kind": "class-toggle-or-style-mutation",
+      "selector": "div:nth-of-type(3)>ol>li:nth-of-type(1)>span:nth-of-type(1)>span",
+      "hints": [
+        "animation-name:spin",
+        "class-marker"
+      ],
+      "temporal": {
+        "candidate": "strong",
+        "kind": "css-animation",
+        "trigger": "load",
+        "animationName": "spin",
+        "durationMs": 1000,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterationCount": "infinite",
+        "signals": [
+          "animation-name:spin"
+        ],
+        "reason": "computed style changed during the measured scroll sweep"
+      },
+      "measured": {
+        "before": {
+          "opacity": 1,
+          "transform": "matrix(0.105055, 0.994466, -0.994466, 0.105055, 0, 0)",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "after": {
+          "opacity": 1,
+          "transform": "matrix(-0.977862, 0.209249, -0.209249, -0.977862, 0, 0)",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "during": {
+          "atY": 0,
+          "snapshot": {
+            "opacity": 1,
+            "transform": "matrix(-1, 0.000320442, -0.000320442, -1, 0, 0)",
+            "filter": "none",
+            "visibility": "visible",
+            "display": "block"
+          }
+        },
+        "changedDuringSweep": true,
+        "returnedToStart": false,
+        "maxChangedProperties": 1,
+        "sampleCount": 7,
+        "mutatedDuringSweep": false
+      }
+    },
+    "reveal:span.size-1.5.rounded-full": {
+      "trigger": "load",
+      "kind": "class-toggle-or-style-mutation",
+      "selector": "div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(3)>div>span:nth-of-type(3)",
+      "hints": [
+        "animation-name:typing-dot",
+        "class-marker"
+      ],
+      "temporal": {
+        "candidate": "strong",
+        "kind": "css-animation",
+        "trigger": "load",
+        "animationName": "typing-dot",
+        "durationMs": 1200,
+        "delayMs": 320,
+        "easing": "ease-in-out",
+        "iterationCount": "infinite",
+        "signals": [
+          "animation-name:typing-dot"
+        ],
+        "reason": "computed style changed during the measured scroll sweep"
+      },
+      "measured": {
+        "before": {
+          "opacity": 0.757,
+          "transform": "matrix(1, 0, 0, 1, 0, -1.87901)",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "after": {
+          "opacity": 0.998,
+          "transform": "matrix(1, 0, 0, 1, 0, -2.99183)",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "during": {
+          "atY": 0,
+          "snapshot": {
+            "opacity": 0.35,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "filter": "none",
+            "visibility": "visible",
+            "display": "block"
+          }
+        },
+        "changedDuringSweep": true,
+        "returnedToStart": false,
+        "maxChangedProperties": 2,
+        "sampleCount": 7,
+        "mutatedDuringSweep": false
+      }
+    },
+    "mutation:span.size-5.rounded-full": {
+      "trigger": "mutation",
+      "kind": "observed-mutation",
+      "selector": "div:nth-of-type(3)>ol>li:nth-of-type(2)>span:nth-of-type(1)>span",
+      "measured": {
+        "after": {
+          "opacity": 0.998,
+          "transform": "matrix(0.999803, 0, 0, 0.999803, 0, 0.0196837)",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "sampleCount": 2
+      }
+    }
+  },
+  "declared": {
+    "declared:platform-menu": {
+      "hints": [
+        "class-marker",
+        "transition-from-start-state"
+      ],
+      "temporal": {
+        "candidate": "weak",
+        "mechanism": "css-transition",
+        "durationMs": 300,
+        "delayMs": 0,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)",
+        "signals": [
+          "transition-from-start-state"
+        ]
+      },
+      "startState": {
+        "opacity": 0,
+        "transform": "none",
+        "filter": "none",
+        "visibility": "hidden",
+        "display": "block"
+      },
+      "text": "Managed FlowsCustom integrations, built and run for youFlow "
+    },
+    "declared:mobile-menu": {
+      "hints": [
+        "class-marker",
+        "transition-from-start-state"
+      ],
+      "temporal": {
+        "candidate": "weak",
+        "mechanism": "css-transition",
+        "durationMs": 300,
+        "delayMs": 0,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)",
+        "signals": [
+          "transition-from-start-state"
+        ]
+      },
+      "startState": {
+        "opacity": 0,
+        "transform": "none",
+        "filter": "none",
+        "visibility": "hidden",
+        "display": "none"
+      },
+      "text": "QuaysidePlatformManaged FlowsCustom integrations, built and "
+    },
+    "declared:div.absolute.-right-[12%]": {
+      "hints": [
+        "animation-name:wash-a",
+        "class-marker"
+      ],
+      "temporal": {
+        "candidate": "strong",
+        "kind": "css-animation",
+        "trigger": "load",
+        "animationName": "wash-a",
+        "durationMs": 26000,
+        "delayMs": 0,
+        "easing": "ease-in-out",
+        "iterationCount": "infinite",
+        "signals": [
+          "animation-name:wash-a"
+        ],
+        "reason": "named CSS animation wash-a with 26000ms duration"
+      },
+      "startState": {
+        "opacity": 1,
+        "transform": "none",
+        "filter": "none",
+        "visibility": "hidden",
+        "display": "block"
+      },
+      "text": null
+    },
+    "declared:div.absolute.-left-[18%]": {
+      "hints": [
+        "animation-name:wash-b",
+        "class-marker"
+      ],
+      "temporal": {
+        "candidate": "strong",
+        "kind": "css-animation",
+        "trigger": "load",
+        "animationName": "wash-b",
+        "durationMs": 32000,
+        "delayMs": 0,
+        "easing": "ease-in-out",
+        "iterationCount": "infinite",
+        "signals": [
+          "animation-name:wash-b"
+        ],
+        "reason": "named CSS animation wash-b with 32000ms duration"
+      },
+      "startState": {
+        "opacity": 1,
+        "transform": "none",
+        "filter": "none",
+        "visibility": "hidden",
+        "display": "block"
+      },
+      "text": null
+    },
+    "declared:div.absolute.left-[22%]": {
+      "hints": [
+        "animation-name:wash-c",
+        "class-marker"
+      ],
+      "temporal": {
+        "candidate": "strong",
+        "kind": "css-animation",
+        "trigger": "load",
+        "animationName": "wash-c",
+        "durationMs": 38000,
+        "delayMs": 0,
+        "easing": "ease-in-out",
+        "iterationCount": "infinite",
+        "signals": [
+          "animation-name:wash-c"
+        ],
+        "reason": "named CSS animation wash-c with 38000ms duration"
+      },
+      "startState": {
+        "opacity": 1,
+        "transform": "none",
+        "filter": "none",
+        "visibility": "hidden",
+        "display": "block"
+      },
+      "text": null
+    },
+    "declared:a.group/badge.inline-flex": {
+      "hints": [
+        "animation-name:fade-soft",
+        "class-marker"
+      ],
+      "temporal": {
+        "candidate": "strong",
+        "kind": "css-animation",
+        "trigger": "load",
+        "animationName": "fade-soft",
+        "durationMs": 600,
+        "delayMs": 0,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)",
+        "iterationCount": "1",
+        "signals": [
+          "animation-name:fade-soft"
+        ],
+        "reason": "named CSS animation fade-soft with 600ms duration"
+      },
+      "startState": {
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "inline-flex"
+      },
+      "text": "Named to the 2026 Freight Tech 100Read more"
+    },
+    "declared:span.block.animate-hero-first": {
+      "hints": [
+        "animation-name:hero-line",
+        "class-marker"
+      ],
+      "temporal": {
+        "candidate": "strong",
+        "kind": "css-animation",
+        "trigger": "load",
+        "animationName": "hero-line",
+        "durationMs": 900,
+        "delayMs": 50,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)",
+        "iterationCount": "1",
+        "signals": [
+          "animation-name:hero-line"
+        ],
+        "reason": "named CSS animation hero-line with 900ms duration"
+      },
+      "startState": {
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)",
+        "filter": "blur(0px)",
+        "visibility": "visible",
+        "display": "block"
+      },
+      "text": "Every port connected."
+    },
+    "declared:span.block.animate-hero-line": {
+      "hints": [
+        "animation-name:hero-line",
+        "class-marker"
+      ],
+      "temporal": {
+        "candidate": "strong",
+        "kind": "css-animation",
+        "trigger": "load",
+        "animationName": "hero-line",
+        "durationMs": 1000,
+        "delayMs": 500,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)",
+        "iterationCount": "1",
+        "signals": [
+          "animation-name:hero-line"
+        ],
+        "reason": "named CSS animation hero-line with 1000ms duration"
+      },
+      "startState": {
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)",
+        "filter": "blur(0px)",
+        "visibility": "visible",
+        "display": "block"
+      },
+      "text": "Every box accounted for."
+    },
+    "declared:span>span>svg>path[0][0][0]": {
+      "hints": [
+        "animation-name:quayside-draw"
+      ],
+      "temporal": {
+        "candidate": "strong",
+        "kind": "css-animation",
+        "trigger": "load",
+        "animationName": "quayside-draw",
+        "durationMs": 1400,
+        "delayMs": 1200,
+        "easing": "cubic-bezier(0.65, 0, 0.35, 1)",
+        "iterationCount": "1",
+        "signals": [
+          "animation-name:quayside-draw"
+        ],
+        "reason": "named CSS animation quayside-draw with 1400ms duration"
+      },
+      "startState": {
+        "opacity": 1,
+        "transform": "none",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "inline"
+      },
+      "text": null
+    },
+    "declared:p.mt-6.max-w-[36rem]": {
+      "hints": [
+        "animation-name:fade-soft",
+        "class-marker"
+      ],
+      "temporal": {
+        "candidate": "strong",
+        "kind": "css-animation",
+        "trigger": "load",
+        "animationName": "fade-soft",
+        "durationMs": 600,
+        "delayMs": 900,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)",
+        "iterationCount": "1",
+        "signals": [
+          "animation-name:fade-soft"
+        ],
+        "reason": "named CSS animation fade-soft with 600ms duration"
+      },
+      "startState": {
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "block"
+      },
+      "text": "Quayside links your carriers, customs brokers, warehouses an"
+    },
+    "declared:div.mt-9.flex": {
+      "hints": [
+        "animation-name:fade-soft",
+        "class-marker"
+      ],
+      "temporal": {
+        "candidate": "strong",
+        "kind": "css-animation",
+        "trigger": "load",
+        "animationName": "fade-soft",
+        "durationMs": 600,
+        "delayMs": 1050,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)",
+        "iterationCount": "1",
+        "signals": [
+          "animation-name:fade-soft"
+        ],
+        "reason": "named CSS animation fade-soft with 600ms duration"
+      },
+      "startState": {
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "flex"
+      },
+      "text": "Book a walkthroughWatch the flow"
+    },
+    "declared:div.animate-fade-soft": {
+      "hints": [
+        "animation-name:fade-soft",
+        "class-marker"
+      ],
+      "temporal": {
+        "candidate": "strong",
+        "kind": "css-animation",
+        "trigger": "load",
+        "animationName": "fade-soft",
+        "durationMs": 600,
+        "delayMs": 400,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)",
+        "iterationCount": "1",
+        "signals": [
+          "animation-name:fade-soft"
+        ],
+        "reason": "named CSS animation fade-soft with 600ms duration"
+      },
+      "startState": {
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "block"
+      },
+      "text": "Live lanesWk 42 · 24 boxesRTMHAMCHISAVSHASINLAXGate slot reb"
+    },
+    "declared:span.flex.animate-chip-pop": {
+      "hints": [
+        "animation-name:chip-pop",
+        "class-marker"
+      ],
+      "temporal": {
+        "candidate": "strong",
+        "kind": "css-animation",
+        "trigger": "load",
+        "animationName": "chip-pop",
+        "durationMs": 500,
+        "delayMs": 0,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)",
+        "iterationCount": "1",
+        "signals": [
+          "animation-name:chip-pop"
+        ],
+        "reason": "named CSS animation chip-pop with 500ms duration"
+      },
+      "startState": {
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "flex"
+      },
+      "text": "Gate slot rebooked"
+    },
+    "declared:span.absolute.inset-0": {
+      "hints": [
+        "animation-name:pulse-ring",
+        "class-marker"
+      ],
+      "temporal": {
+        "candidate": "strong",
+        "kind": "css-animation",
+        "trigger": "load",
+        "animationName": "pulse-ring",
+        "durationMs": 2200,
+        "delayMs": 0,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)",
+        "iterationCount": "infinite",
+        "signals": [
+          "animation-name:pulse-ring"
+        ],
+        "reason": "named CSS animation pulse-ring with 2200ms duration"
+      },
+      "startState": {
+        "opacity": 0.55,
+        "transform": "none",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "block"
+      },
+      "text": null
+    },
+    "declared:customers-title": {
+      "hints": [
+        "attr:data-reveal"
+      ],
+      "startState": {
+        "opacity": 1,
+        "transform": "none",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "block"
+      },
+      "text": "Trusted by fast-growingshippers around the world"
+    },
+    "declared:div.mt-12.space-y-6": {
+      "hints": [
+        "attr:data-reveal"
+      ],
+      "startState": {
+        "opacity": 1,
+        "transform": "none",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "block"
+      },
+      "text": "Northgate ProvisionsHalden & RoweKestrel HomeVolta CyclesBri"
+    },
+    "declared:div.lg:col-span-7": {
+      "hints": [
+        "attr:data-reveal"
+      ],
+      "startState": {
+        "opacity": 1,
+        "transform": "none",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "block"
+      },
+      "text": "The platformWhat Quayside does"
+    },
+    "declared:div.max-w-xl.lg:col-span-5": {
+      "hints": [
+        "attr:data-reveal"
+      ],
+      "startState": {
+        "opacity": 1,
+        "transform": "none",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "block"
+      },
+      "text": "Quayside connects carriers, ports, customs systems and your "
+    },
+    "declared:div.lg:col-span-3.lg:row-span-2": {
+      "hints": [
+        "attr:data-reveal"
+      ],
+      "startState": {
+        "opacity": 1,
+        "transform": "none",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "block"
+      },
+      "text": "Managed FlowsQuayside specialists scope, build, launch, moni"
+    },
+    "declared:span.eyebrow.w-9": {
+      "hints": [
+        "class-marker",
+        "transition-from-start-state"
+      ],
+      "temporal": {
+        "candidate": "weak",
+        "mechanism": "css-transition",
+        "durationMs": 500,
+        "delayMs": 0,
+        "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+        "signals": [
+          "transition-from-start-state"
+        ]
+      },
+      "startState": {
+        "opacity": 0,
+        "transform": "none",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "block"
+      },
+      "text": "0.4s"
+    },
+    "declared:div.lg:col-span-2": {
+      "hints": [
+        "attr:data-reveal"
+      ],
+      "startState": {
+        "opacity": 1,
+        "transform": "none",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "block"
+      },
+      "text": "PilotConnects to your ops tools, learns how your team works,"
+    },
+    "declared:div.flex.justify-end": {
+      "hints": [
+        "class-marker",
+        "transition-from-start-state"
+      ],
+      "temporal": {
+        "candidate": "weak",
+        "mechanism": "css-transition",
+        "durationMs": 500,
+        "delayMs": 0,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)",
+        "signals": [
+          "transition-from-start-state"
+        ]
+      },
+      "startState": {
+        "opacity": 0,
+        "transform": "none",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "flex"
+      },
+      "text": "Any containers stuck at Felixstowe?"
+    },
+    "declared:div.flex.items-end": {
+      "hints": [
+        "class-marker",
+        "transition-from-start-state"
+      ],
+      "temporal": {
+        "candidate": "weak",
+        "mechanism": "css-transition",
+        "durationMs": 500,
+        "delayMs": 0,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)",
+        "signals": [
+          "transition-from-start-state"
+        ]
+      },
+      "startState": {
+        "opacity": 0,
+        "transform": "none",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "flex"
+      },
+      "text": null
+    },
+    "declared:span.flex.items-center": {
+      "hints": [
+        "animation-name:fade-soft",
+        "class-marker"
+      ],
+      "temporal": {
+        "candidate": "strong",
+        "kind": "css-animation",
+        "trigger": "load",
+        "animationName": "fade-soft",
+        "durationMs": 600,
+        "delayMs": 0,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)",
+        "iterationCount": "1",
+        "signals": [
+          "animation-name:fade-soft"
+        ],
+        "reason": "named CSS animation fade-soft with 600ms duration"
+      },
+      "startState": {
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "flex"
+      },
+      "text": "200 OK"
+    },
+    "declared:div>div>div>div[0][0][0]": {
+      "hints": [
+        "attr:data-reveal"
+      ],
+      "startState": {
+        "opacity": 1,
+        "transform": "none",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "block"
+      },
+      "text": "Full serviceFreight is hard,let us help.For teams that want "
+    },
+    "declared:div.mt-12.sm:mt-16": {
+      "hints": [
+        "attr:data-reveal"
+      ],
+      "startState": {
+        "opacity": 1,
+        "transform": "none",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "block"
+      },
+      "text": "RequirementsBuildLaunch and supportMost freight integration "
+    },
+    "declared:p.animate-fade-soft.text-[clamp(1.125rem,2.1vw,1.65rem)]": {
+      "hints": [
+        "animation-name:fade-soft",
+        "class-marker"
+      ],
+      "temporal": {
+        "candidate": "strong",
+        "kind": "css-animation",
+        "trigger": "load",
+        "animationName": "fade-soft",
+        "durationMs": 600,
+        "delayMs": 0,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)",
+        "iterationCount": "1",
+        "signals": [
+          "animation-name:fade-soft"
+        ],
+        "reason": "named CSS animation fade-soft with 600ms duration"
+      },
+      "startState": {
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "block"
+      },
+      "text": "Most freight integration starts as an operational problem, n"
+    },
+    "declared:div.relative": {
+      "hints": [
+        "attr:data-reveal"
+      ],
+      "startState": {
+        "opacity": 1,
+        "transform": "none",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "block"
+      },
+      "text": "Workflow deliveryBookings to ERPInitial carrier, lane and ta"
+    },
+    "declared:div.mb-8.space-y-1": {
+      "hints": [
+        "animation-name:fade-soft",
+        "class-marker"
+      ],
+      "temporal": {
+        "candidate": "strong",
+        "kind": "css-animation",
+        "trigger": "load",
+        "animationName": "fade-soft",
+        "durationMs": 600,
+        "delayMs": 0,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)",
+        "iterationCount": "1",
+        "signals": [
+          "animation-name:fade-soft"
+        ],
+        "reason": "named CSS animation fade-soft with 600ms duration"
+      },
+      "startState": {
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "block"
+      },
+      "text": "Workflow deliveryBookings to ERPInitial carrier, lane and ta"
+    },
+    "declared:div.pointer-events-none.absolute": {
+      "hints": [
+        "class-marker"
+      ],
+      "startState": {
+        "opacity": 0.3,
+        "transform": "none",
+        "filter": "blur(64px)",
+        "visibility": "visible",
+        "display": "block"
+      },
+      "text": null
+    },
+    "declared:div.flex.animate-bubble-in": {
+      "hints": [
+        "animation-name:bubble-in",
+        "class-marker"
+      ],
+      "temporal": {
+        "candidate": "strong",
+        "kind": "css-animation",
+        "trigger": "load",
+        "animationName": "bubble-in",
+        "durationMs": 550,
+        "delayMs": 0,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)",
+        "iterationCount": "1",
+        "signals": [
+          "animation-name:bubble-in"
+        ],
+        "reason": "named CSS animation bubble-in with 550ms duration"
+      },
+      "startState": {
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "flex"
+      },
+      "text": "What kind of flow are you trying to build?"
+    },
+    "declared:div.surface.rounded-[24px]": {
+      "hints": [
+        "attr:data-reveal"
+      ],
+      "startState": {
+        "opacity": 1,
+        "transform": "none",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "block"
+      },
+      "text": "Arrivals6 customers01Northgate ProvisionsRTM → CHI · Food di"
+    },
+    "declared:span.absolute.inset-x-4": {
+      "hints": [
+        "animation-name:quayside-progress"
+      ],
+      "temporal": {
+        "candidate": "strong",
+        "kind": "css-animation",
+        "trigger": "load",
+        "animationName": "quayside-progress",
+        "durationMs": 7000,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterationCount": "1",
+        "signals": [
+          "animation-name:quayside-progress"
+        ],
+        "reason": "named CSS animation quayside-progress with 7000ms duration"
+      },
+      "startState": {
+        "opacity": 1,
+        "transform": "matrix(0.0857131, 0, 0, 1, 0, 0)",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "block"
+      },
+      "text": null
+    },
+    "declared:div.relative.isolate": {
+      "hints": [
+        "attr:data-reveal"
+      ],
+      "startState": {
+        "opacity": 1,
+        "transform": "none",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "flex"
+      },
+      "text": "NorthgateProvisionsRTM → CHI“Quayside connected our customer"
+    },
+    "declared:span.animate-fade-soft.text-[20px]": {
+      "hints": [
+        "animation-name:fade-soft",
+        "class-marker"
+      ],
+      "temporal": {
+        "candidate": "strong",
+        "kind": "css-animation",
+        "trigger": "load",
+        "animationName": "fade-soft",
+        "durationMs": 600,
+        "delayMs": 0,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)",
+        "iterationCount": "1",
+        "signals": [
+          "animation-name:fade-soft"
+        ],
+        "reason": "named CSS animation fade-soft with 600ms duration"
+      },
+      "startState": {
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "block"
+      },
+      "text": "NorthgateProvisions"
+    },
+    "declared:blockquote.mt-7.animate-fade-soft": {
+      "hints": [
+        "animation-name:fade-soft",
+        "class-marker"
+      ],
+      "temporal": {
+        "candidate": "strong",
+        "kind": "css-animation",
+        "trigger": "load",
+        "animationName": "fade-soft",
+        "durationMs": 600,
+        "delayMs": 0,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)",
+        "iterationCount": "1",
+        "signals": [
+          "animation-name:fade-soft"
+        ],
+        "reason": "named CSS animation fade-soft with 600ms duration"
+      },
+      "startState": {
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "block"
+      },
+      "text": "“Quayside connected our customer portal to our ERP and now a"
+    },
+    "declared:span.flex.animate-fade-soft": {
+      "hints": [
+        "animation-name:fade-soft",
+        "class-marker"
+      ],
+      "temporal": {
+        "candidate": "strong",
+        "kind": "css-animation",
+        "trigger": "load",
+        "animationName": "fade-soft",
+        "durationMs": 600,
+        "delayMs": 0,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)",
+        "iterationCount": "1",
+        "signals": [
+          "animation-name:fade-soft"
+        ],
+        "reason": "named CSS animation fade-soft with 600ms duration"
+      },
+      "startState": {
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "flex"
+      },
+      "text": "SWShawn WilsonDirector of Operations, Northgate Provisions"
+    },
+    "declared:span.mt-2.block": {
+      "hints": [
+        "animation-name:fade-soft",
+        "class-marker"
+      ],
+      "temporal": {
+        "candidate": "strong",
+        "kind": "css-animation",
+        "trigger": "load",
+        "animationName": "fade-soft",
+        "durationMs": 600,
+        "delayMs": 0,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)",
+        "iterationCount": "1",
+        "signals": [
+          "animation-name:fade-soft"
+        ],
+        "reason": "named CSS animation fade-soft with 600ms duration"
+      },
+      "startState": {
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "block"
+      },
+      "text": "of inbound bookings land untouched"
+    },
+    "declared:span.flex.flex-col": {
+      "hints": [
+        "transition-from-start-state"
+      ],
+      "temporal": {
+        "candidate": "weak",
+        "mechanism": "css-transition",
+        "durationMs": 1400,
+        "delayMs": 0,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "signals": [
+          "transition-from-start-state"
+        ]
+      },
+      "startState": {
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, -890.859)",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "flex"
+      },
+      "text": "01234567890123456789"
+    },
+    "declared:div.lg:col-span-5": {
+      "hints": [
+        "attr:data-reveal"
+      ],
+      "startState": {
+        "opacity": 1,
+        "transform": "none",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "block"
+      },
+      "text": "Annual figuresEvents processedLive1,846,203,5170123456789012"
+    },
+    "declared:html>body>a[2][1]": {
+      "hints": [
+        "will-change:transform"
+      ],
+      "startState": {
+        "opacity": 1,
+        "transform": "none",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "block"
+      },
+      "text": null
+    }
+  }
+}

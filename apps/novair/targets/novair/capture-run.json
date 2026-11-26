@@ -1,0 +1,106 @@
+{
+  "kitVersion": "0.18.0",
+  "at": "2026-10-30T11:10:04.373Z",
+  "mode": "cdp-attached",
+  "chromeVersion": "Chrome/156.0.8078.74",
+  "headless": false,
+  "profile": "attached",
+  "viewport": {
+    "width": 1728,
+    "height": 982,
+    "dpr": 2,
+    "sources": {
+      "width": "target.json",
+      "height": "live.json",
+      "dpr": "live.json"
+    }
+  },
+  "sides": [
+    {
+      "side": "clone",
+      "url": "http://127.0.0.1:54491/",
+      "leaves": 647,
+      "byKind": {
+        "text": 366,
+        "media": 103,
+        "bg-image": 4,
+        "painted-box": 95,
+        "painted-container": 79
+      },
+      "settle": {
+        "stable": true,
+        "scrolledTo": 20840,
+        "imagesPending": 0
+      },
+      "files": [
+        {
+          "file": "clone.json",
+          "bytes": 502924
+        }
+      ],
+      "tookMs": 15196,
+      "viewportRead": {
+        "iw": 1728,
+        "cw": 1728,
+        "ih": 982,
+        "dpr": 2
+      },
+      "probe": {
+        "rafHz": 62,
+        "anim": {
+          "expectedPxPerSec": 100,
+          "measuredPxPerSec": 99.32
+        },
+        "attempts": 1
+      },
+      "paint": {
+        "stat": {
+          "width": 3456,
+          "height": 1964,
+          "sampled": 212112,
+          "nonUniformRatio": 0.756,
+          "lumaMean": 50.4,
+          "lumaStdev": 70.2,
+          "nearBlank": false
+        }
+      },
+      "freeze": {
+        "supported": true,
+        "frozen": 6,
+        "ids": [
+          "css:novair-breathe@div:nth-of-type(1)>section>div:nth-of-type(1)>div>div",
+          "css:novair-blink@div:nth-of-type(2)>div>div>span>span",
+          "css:novair-scan@div:nth-of-type(3)>div:nth-of-type(2)>div>div>span:nth-of-type(2)",
+          "css:novair-spin@div:nth-of-type(4)>div>a>span:nth-of-type(2)>svg",
+          "css:novair-marquee@div:nth-of-type(1)>main>section:nth-of-type(6)>div:nth-of-type(3)>div",
+          "css:novair-marquee@div:nth-of-type(1)>footer>section>div:nth-of-type(3)>div"
+        ],
+        "players": [],
+        "alreadyPaused": 0,
+        "skipped": {
+          "finished": 4,
+          "scrollLinked": 0,
+          "agentDom": 0,
+          "kitPlayer": 0,
+          "failed": 0
+        },
+        "unfreezable": [
+          "div:nth-of-type(1)>section>div:nth-of-type(3)>h1>span:nth-of-type(1)",
+          "div:nth-of-type(1)>section>div:nth-of-type(3)>h1>span:nth-of-type(2)",
+          "div:nth-of-type(1)>section>div:nth-of-type(3)>h1>span:nth-of-type(3)",
+          "main>div:nth-of-type(2)>section>div>div:nth-of-type(2)"
+        ],
+        "stillMoving": [],
+        "watch": {
+          "ran": true,
+          "intervals": 2,
+          "intervalMs": 180,
+          "tracked": 112,
+          "writes": 0,
+          "truncated": false
+        },
+        "excludedMarkCount": 84
+      }
+    }
+  ]
+}

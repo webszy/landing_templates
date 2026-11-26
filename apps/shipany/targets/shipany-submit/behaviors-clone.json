@@ -1,0 +1,84 @@
+{
+  "url": "http://127.0.0.1:60418/",
+  "viewport": {
+    "width": 1728,
+    "height": 982,
+    "dpr": 2
+  },
+  "mode": "CSS1Compat",
+  "discovery": {
+    "startedAt": "2026-10-30T10:18:09.144Z",
+    "endedAt": "2026-10-30T10:18:11.358Z",
+    "durationMs": 2214.8,
+    "documentHidden": false,
+    "scrollSweep": {
+      "from": 0,
+      "to": 450,
+      "steps": 6,
+      "positions": [
+        0,
+        75,
+        150,
+        225,
+        300,
+        375,
+        450
+      ]
+    },
+    "observeMs": 1500,
+    "elementsScanned": 255,
+    "staticCandidateCount": 0,
+    "keyframesFound": [
+      "spin",
+      "pulse",
+      "enter",
+      "exit",
+      "accordion-down",
+      "accordion-up",
+      "swipe-out-left",
+      "swipe-out-right",
+      "swipe-out-up",
+      "swipe-out-down",
+      "sonner-fade-in",
+      "sonner-fade-out",
+      "sonner-spin"
+    ],
+    "hoverTriggersProbed": [],
+    "marqueeSelectorsProbed": [],
+    "earlyMotionRecorder": {
+      "ran": true,
+      "durationMs": 3259,
+      "rowsObserved": 0,
+      "strongRows": 0
+    },
+    "runner": {
+      "kitVersion": "0.18.0",
+      "mode": "cdp-attached",
+      "chromeVersion": "Chrome/156.0.8078.74",
+      "headless": false,
+      "profile": "attached",
+      "viewport": {
+        "width": 1728,
+        "height": 982,
+        "dpr": 2,
+        "sources": {
+          "width": "target.json",
+          "height": "live.json",
+          "dpr": "live.json"
+        }
+      },
+      "rafProbe": {
+        "frames": 32,
+        "ms": 702,
+        "hz": 64,
+        "attempts": 1
+      },
+      "animProbe": {
+        "expectedPxPerSec": 100,
+        "measuredPxPerSec": 99.89
+      }
+    }
+  },
+  "behaviors": {},
+  "declared": {}
+}

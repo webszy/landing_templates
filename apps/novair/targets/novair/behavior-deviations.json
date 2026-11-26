@@ -1,0 +1,62 @@
+{
+  "reveal:div.nova-bloom.bloom-breathe": {
+    "reason": "REPRODUCED, not missing — the numeric delta is the sampling phase, not the reproduction. The clone ships the live stylesheet byte-for-byte (motion-pass receipt: 11 css-inherited tracks, motion-items pass-css-*), and @keyframes novair-breathe is 0%/100% scale(1) -> 50% scale(1.12) over 9s infinite. Both sides are mid-cycle samples of that same curve: live's own row records before=scale(1.10654) and after=scale(1.01977) from ONE page load, so the value is a function of when the sweep arrived, not of fidelity (LEARNINGS #38 phase poison). The compare round is the channel that judges whether the breathing looks right."
+  },
+  "reveal:span.rec-dot.size-1.5": {
+    "reason": "REPRODUCED, not missing — @keyframes novair-blink (steps(1), 1.6s infinite) toggles opacity 1 <-> 0.15; the clone runs the identical keyframes from the self-hosted stylesheet. live sampled 0.15, the clone sampled 1: two phases of the same step animation (a binary blink has no intermediate value to land on). Same class as LEARNINGS #38."
+  },
+  "reveal:div>a>span>svg[0][1][2]": {
+    "reason": "REPRODUCED, not missing — @keyframes novair-spin (18s linear infinite) on the round badge; the rotation angle sampled at sweep end depends on load time. The clone carries the same declaration (self-hosted CSS, motion-pass css-inherited). Phase artifact, not a reproduction gap."
+  },
+  "reveal:div.marquee-track.flex": {
+    "reason": "REPRODUCED, not missing — this is the same element as the passing marquee:marquee_track row, which the gate verifies by measured pxPerSec and which PASSES. @keyframes novair-marquee translates the track 0 -> -50% over 30s linear infinite, so the absolute translateX at sweep end is (elapsed time x speed) and cannot agree between two loads. Live recorded -130.832px at sweep start and -261.661px at its end in the SAME run. The speed contract is the measurable one and it is green."
+  },
+  "hover:nav_projects": {
+    "reason": "Live probe INCONCLUSIVE by construction: the effect is a CSS :hover underline (span.link-underline, a border/scale transition), and a synthetic MouseEvent sets no :hover — absence of evidence, not evidence of absence. The clone reproduces it with the site's own CSS (same stylesheet, same .link-underline rule), so hovering the nav on the draft draws the same underline. Confirm visually in the review round."
+  },
+  "hover:service_row": {
+    "reason": "Live probe INCONCLUSIVE by construction: the service rows drive a custom cursor label (data-cursor=\"Explore\" on the row link) plus a :hover background transition, neither reachable from a synthetic pointer event. The clone reproduces both — the hover transition is the captured CSS, and fixes.js drives the fixed cursor label from pointermove — so the row shows the 'Explore' cursor on a real hover. Confirm visually in the review round."
+  },
+  "reveal:div.absolute.inset-x-0": {
+    "reason": "The descriptor resolves to DIFFERENT elements on the two sides, and both are unmeasurable movers. Live's row is selector \"div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div>div\" with before=scale(1.32) / during=scale(1.197) @y=17376 / after=scale(1) — a GSAP SCALE ramp on a parallax band. The clone's row is selector \"section:nth-of-type(6)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div\", the [data-parallax-inner] band sitting at its captured translate(0%, -8%) = -128px. Two different nodes share the class, so the key collides. Neither is pixel-verified: both sides' parallax bands are receipted as UNFREEZABLE rAF movers and their subtrees are EXCLUDED from the pixel gate (84 marks, receipted in the snapshots' freeze field). The clone deliberately does not invent a translate law for the band: the live sweep produced a scale ramp, never a translate curve, and fabricating one would replace a measured behaviour with a guess (PLAYBOOK: never invent a value the live page did not exhibit). Residual risk is stated in NOTES.md: the parallax bands' motion is reproduced only as 'the captured pose', not as a measured law."
+  },
+  "declared:div.gutter.grid": {
+    "reason": "Marker-only, verified no-op. The hint is animation-name:novair-intro-failsafe, and the stylesheet ships @keyframes novair-intro-failsafe{to{opacity:1}} — a `to`-only failsafe whose entire job is to force the hero back to opacity 1 if the JS intro left it hidden (600ms, 3.4s delay). The clone ships that declaration byte-for-byte in the self-hosted stylesheet, so the same animation runs on the same element; it is invisible because the element is ALREADY at opacity 1 (measured start state: opacity 1, transform none, display grid) — it animates from its end state to its end state. Nothing to reproduce, nothing dropped."
+  },
+  "declared:div.relative.aspect-[9/16]": {
+    "reason": "Marker-only, verified no-op — same novair-intro-failsafe failsafe as declared:div.gutter.grid (@keyframes novair-intro-failsafe{to{opacity:1}}, shipped verbatim in the clone's stylesheet). The service preview frame is already at its end state (opacity 1), so the animation has no observable effect on either side."
+  },
+  "declared:h1.gutter.relative": {
+    "reason": "Marker-only, verified no-op — same novair-intro-failsafe failsafe (@keyframes novair-intro-failsafe{to{opacity:1}}), shipped verbatim. The hero h1 is already at opacity 1; its actual entrance is the GSAP word-mask reveal, which IS reproduced (rows reveal:span.word-inner and reveal:span.word-inner.font-serif are measured and green)."
+  },
+  "declared:reviews-title": {
+    "reason": "REPRODUCED and verified, but keyed by path, not by id. The clone reveals this h2 exactly as live does — direct probe on the draft: at load opacity 0 / transform translateY(56px) / visibility hidden, after scrolling to the section opacity 1 / transform none / visibility visible. The sweep also OBSERVED its words moving, recorded as mutation:section>div>h2>span[0][1][0] … span[12][1][0]. The declared row is keyed by the element's id (reviews-title) while discovery names observed rows by path or by id only for some sections, so the two descriptors cannot match; the motion itself is not missing. The six sibling titles (selected-work-title, services-title, process-title, studio-title, insights-title, footer-cta-title) did line up and are green."
+  },
+  "declared:span.relative.mx-[0.12em]": {
+    "reason": "Marker-only. The hint is class-marker (a class-name heuristic — the span's residual translateY(5.39px) is the tail of a mask reveal that had already finished), not a declared animation, transition or mutation. The element carries no data-reveal, no animation-name and no script hook in the captured DOM; there is no motion contract to reproduce."
+  },
+  "declared:video.invisible.absolute": {
+    "reason": "Not reproducible without inventing playback. Hint: video:scripted:none — a <video class=\"invisible absolute\"> that live starts from JavaScript (capture-build strips every <script>, which is what makes the clone byte-honest). The element is visibility:hidden / opacity 0 in both captures, so it paints nothing and no mark depends on it. Playing it would mean inventing a source + autoplay policy the captured DOM does not carry."
+  },
+  "declared:span.pointer-events-none.absolute": {
+    "reason": "Marker-only (transition-from-start-state, 500ms). The scan-line span sits at opacity 0 in both captures with a transition declared but no property change to trigger it: on live it is driven by the same scripted hero loop that is receipted unfreezable (its subtree marks are among the 84 excluded from the pixel gate). Reproducing it would require inventing a trigger the live sweep never exhibited."
+  },
+  "declared:div.inline-block.will-change-transform": {
+    "reason": "Marker-only: will-change:transform on the 'Get in touch' button. will-change is a compositor HINT, not an animation — it tells the engine to promote a layer, it does not move anything. Neither capture records any transform, transition or mutation on it (start state: transform none, opacity 1)."
+  },
+  "declared:div.pointer-events-none.fixed": {
+    "reason": "Pointer-driven, reproduced in fixes.js but unreachable from a synthetic sweep. This is the custom cursor (fixed, pointer-events:none, opacity 0, label 'View'): it only becomes visible on a real pointermove, which the capture never synthesises. fixes.js drives it from pointermove with the live label text, so it appears on a real hover; confirm visually in the review round (same class as hover:service_row)."
+  },
+  "declared:span.eyebrow.font-medium": {
+    "reason": "Pointer-driven, reproduced in fixes.js but unreachable from a synthetic sweep — the label INSIDE the custom cursor ('View'), opacity 0 until a real pointermove sets it. See declared:div.pointer-events-none.fixed; confirm visually in the review round."
+  },
+  "declared:div.absolute.inset-0": {
+    "reason": "Click-driven overlay, not a scroll animation. Hint: class-marker. The element is the mobile menu panel ('Novair Studio', visibility:hidden / opacity 0 at 1728px). It is opened by the burger button, which fixes.js reproduces (#site-menu toggle); at the 1728px gate width it stays closed on both sides, so there is nothing to sample in a scroll sweep."
+  },
+  "declared:html>body>a[4][1]": {
+    "reason": "Marker-only: will-change:transform on the skip-to-content link. will-change is a compositor hint, not an animation; the link has no transform, transition or mutation in either capture (start state: transform none, opacity 1)."
+  },
+  "declared:html>body>a[6][1]": {
+    "reason": "Marker-only, same element class as declared:html>body>a[4][1] — the second skip link (body's second <a>), hinted only by will-change:transform. A compositor hint is not motion: live's own start state is transform none / opacity 1, and no row on either side records a change."
+  }
+}

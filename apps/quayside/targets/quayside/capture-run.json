@@ -1,0 +1,138 @@
+{
+  "kitVersion": "0.18.0",
+  "at": "2026-10-30T10:20:02.355Z",
+  "mode": "cdp-launched",
+  "chromeVersion": "Chrome/156.0.8078.74",
+  "headless": true,
+  "profile": "temp",
+  "viewport": {
+    "width": 1728,
+    "height": 982,
+    "dpr": 2,
+    "sources": {
+      "width": "target.json",
+      "height": "live.json",
+      "dpr": "live.json"
+    }
+  },
+  "sides": [
+    {
+      "side": "clone",
+      "url": "http://127.0.0.1:60931/",
+      "leaves": 1872,
+      "byKind": {
+        "text": 1655,
+        "media": 55,
+        "bg-image": 22,
+        "painted-container": 48,
+        "painted-box": 92
+      },
+      "settle": {
+        "stable": true,
+        "scrolledTo": 7739,
+        "imagesPending": 0
+      },
+      "files": [
+        {
+          "file": "clone.json",
+          "bytes": 1580927
+        }
+      ],
+      "tookMs": 9793,
+      "viewportRead": {
+        "iw": 1728,
+        "cw": 1728,
+        "ih": 982,
+        "dpr": 2
+      },
+      "probe": {
+        "rafHz": 62,
+        "anim": {
+          "expectedPxPerSec": 100,
+          "measuredPxPerSec": 94.73
+        },
+        "attempts": 1
+      },
+      "paint": {
+        "stat": {
+          "width": 3456,
+          "height": 1964,
+          "sampled": 212112,
+          "nonUniformRatio": 0.6798,
+          "lumaMean": 220.9,
+          "lumaStdev": 55.3,
+          "nearBlank": false
+        }
+      },
+      "freeze": {
+        "supported": true,
+        "frozen": 18,
+        "ids": [
+          "css:pulse-ring@div>div>span>span>span:nth-of-type(1)",
+          "css:wash-a@div>main>section:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)",
+          "css:wash-b@div>main>section:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)",
+          "css:wash-c@div>main>section:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(3)",
+          "css:pulse-ring@div:nth-of-type(2)>div:nth-of-type(1)>a>span:nth-of-type(1)>span:nth-of-type(1)",
+          "css:float-soft@section:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)>div>div",
+          "css:pulse-ring@div>div:nth-of-type(1)>span:nth-of-type(1)>span>span:nth-of-type(1)",
+          "css:pulse-ring@div:nth-of-type(3)>div:nth-of-type(1)>span:nth-of-type(2)>span>span:nth-of-type(1)",
+          "css:spin@div:nth-of-type(3)>ol>li:nth-of-type(1)>span:nth-of-type(1)>span",
+          "css:typing-dot@div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(3)>div>span:nth-of-type(1)",
+          "css:typing-dot@div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(3)>div>span:nth-of-type(2)",
+          "css:typing-dot@div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(3)>div>span:nth-of-type(3)",
+          "css:pulse-ring@div:nth-of-type(1)>div:nth-of-type(1)>span:nth-of-type(2)>span>span:nth-of-type(1)",
+          "css:pulse-ring@div>div:nth-of-type(1)>span:nth-of-type(1)>span>span:nth-of-type(1)",
+          "css:pulse-ring@div:nth-of-type(1)>dt>span>span>span:nth-of-type(1)",
+          "css:float-soft@div>div:nth-of-type(3)>div:nth-of-type(2)>div>div",
+          "css:pulse-ring@div:nth-of-type(3)>div>span>span>span:nth-of-type(1)",
+          "css:pulse-ring@div:nth-of-type(3)>div:nth-of-type(2)>a>span>span:nth-of-type(1)"
+        ],
+        "players": [
+          {
+            "player": "motion-replay",
+            "frozen": 3,
+            "ids": [
+              "pingfusi:motion-replay",
+              "pingfusi:motion-replay",
+              "pingfusi:motion-replay"
+            ]
+          }
+        ],
+        "alreadyPaused": 1,
+        "skipped": {
+          "finished": 18,
+          "scrollLinked": 0,
+          "agentDom": 0,
+          "kitPlayer": 3,
+          "failed": 0
+        },
+        "unfreezable": [
+          "dd>span>span:nth-of-type(2)>span:nth-of-type(1)>span",
+          "dd>span>span:nth-of-type(2)>span:nth-of-type(2)>span",
+          "dd>span>span:nth-of-type(2)>span:nth-of-type(3)>span",
+          "dd>span>span:nth-of-type(2)>span:nth-of-type(4)>span",
+          "dd>span>span:nth-of-type(2)>span:nth-of-type(5)>span",
+          "dd>span>span:nth-of-type(2)>span:nth-of-type(7)>span",
+          "div:nth-of-type(2)>div:nth-of-type(1)>div>div:nth-of-type(2)>div",
+          "div:nth-of-type(3)>ol>li:nth-of-type(2)>span:nth-of-type(1)>span",
+          "div:nth-of-type(3)>ol>li:nth-of-type(3)>span:nth-of-type(1)>span",
+          "section:nth-of-type(1)>div:nth-of-type(3)>div>div>div",
+          "section:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div>div",
+          "section:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(2)>div>div",
+          "span:nth-of-type(1)>span>span:nth-of-type(2)>span:nth-of-type(1)>span",
+          "span:nth-of-type(1)>span>span:nth-of-type(2)>span:nth-of-type(2)>span"
+        ],
+        "stillMoving": [],
+        "watch": {
+          "ran": true,
+          "intervals": 2,
+          "intervalMs": 180,
+          "tracked": 109,
+          "writes": 0,
+          "truncated": false
+        },
+        "excludedMarkCount": 1383
+      }
+    }
+  ]
+}

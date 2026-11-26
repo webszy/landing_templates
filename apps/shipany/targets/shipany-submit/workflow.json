@@ -1,0 +1,126 @@
+{
+  "name": "shipany-submit",
+  "url": "https://dir.shipany.site/submit",
+  "width": 1728,
+  "createdAt": "2026-10-30T10:16:56.653Z",
+  "phaseOrder": [
+    "target",
+    "assets",
+    "measure",
+    "build",
+    "visual",
+    "coverage",
+    "strict",
+    "behavior",
+    "review",
+    "done"
+  ],
+  "phases": {
+    "target": {
+      "status": "pass",
+      "kind": "machine",
+      "runId": "a606bb60af",
+      "sha256": "ba29237608a5feea",
+      "evidence": null,
+      "ts": "2026-10-30T10:17:01.704Z",
+      "forced": false,
+      "blocked": false,
+      "overrode": []
+    },
+    "assets": {
+      "status": "pass",
+      "kind": "attested",
+      "runId": "b48fb2f998",
+      "sha256": "d80cbb83133e2ece",
+      "evidence": "capture-build 自托管 30 个字体（24 woff2 + 6 woff，wOF2 魔数校验），1 个媒体资源本地化；图标/logo 来自原站捕获，无重绘",
+      "ts": "2026-10-30T10:17:59.535Z",
+      "forced": false,
+      "blocked": false,
+      "overrode": []
+    },
+    "measure": {
+      "status": "pass",
+      "kind": "machine",
+      "runId": "3e2e111bab",
+      "sha256": "4e447594620edc99",
+      "evidence": null,
+      "ts": "2026-10-30T10:17:59.961Z",
+      "forced": false,
+      "blocked": false,
+      "overrode": []
+    },
+    "build": {
+      "status": "pass",
+      "kind": "machine",
+      "runId": "cea866e59a",
+      "sha256": "7ad209b045c3aff0",
+      "evidence": null,
+      "ts": "2026-10-30T10:18:00.134Z",
+      "forced": false,
+      "blocked": false,
+      "overrode": []
+    },
+    "visual": {
+      "status": "pass",
+      "kind": "machine",
+      "runId": "8b787bcc3d",
+      "sha256": "7ad209b045c3aff0",
+      "evidence": null,
+      "ts": "2026-10-30T10:18:00.254Z",
+      "forced": false,
+      "blocked": false,
+      "overrode": []
+    },
+    "coverage": {
+      "status": "pass",
+      "kind": "machine",
+      "runId": "4f1f55c8b9",
+      "sha256": "8aaa58e07a06c56e",
+      "evidence": null,
+      "ts": "2026-10-30T10:18:00.374Z",
+      "forced": false,
+      "blocked": false,
+      "overrode": []
+    },
+    "strict": {
+      "status": "pass",
+      "kind": "machine",
+      "runId": "ce0d5241b0",
+      "sha256": "7ad209b045c3aff0",
+      "evidence": null,
+      "ts": "2026-10-30T10:18:00.488Z",
+      "forced": false,
+      "blocked": false,
+      "overrode": []
+    },
+    "behavior": {
+      "status": "pass",
+      "kind": "machine",
+      "runId": "2e120cf28e",
+      "sha256": "09afd270d69e0198",
+      "evidence": null,
+      "ts": "2026-10-30T10:18:26.880Z",
+      "forced": false,
+      "blocked": false,
+      "overrode": []
+    },
+    "review": {
+      "status": "pending",
+      "kind": "machine",
+      "runId": null,
+      "sha256": null,
+      "evidence": null,
+      "ts": null,
+      "forced": false
+    },
+    "done": {
+      "status": "pending",
+      "kind": "machine",
+      "runId": null,
+      "sha256": null,
+      "evidence": null,
+      "ts": null,
+      "forced": false
+    }
+  }
+}

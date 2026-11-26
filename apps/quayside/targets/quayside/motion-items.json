@@ -1,0 +1,766 @@
+{
+  "schema": "pingfusi/motion-items@2",
+  "items": [
+    {
+      "id": "pass-css-89881709",
+      "createdAt": "2026-10-30T10:03:51.851Z",
+      "selector": "div>div>span>span>span:nth-of-type(1)",
+      "scope": "div>div>span>span>span:nth-of-type(1)",
+      "tier": "introspected-css",
+      "action": "css-inherited",
+      "verify": "pass",
+      "receipt": "2 track(s) carried by the captured CSS; @keyframes pulse-ring present in the clone's CSS — deep diff: pingfusi motion verify-introspected quayside pass-css-89881709",
+      "source": "motion-pass",
+      "status": "pass",
+      "updatedAt": "2026-10-30T10:19:45.349Z",
+      "introspectedBinding": {
+        "provenance": "introspected",
+        "docTrackId": "t-ce7f48b20c1e",
+        "trackFingerprint": "ce7f48b20c1e71ab21c1db2c320df37ac35937c5d4a51c533cc7b256774b4b68",
+        "docTrackIds": [
+          "t-ce7f48b20c1e",
+          "t-479a5ca3b266"
+        ]
+      }
+    },
+    {
+      "id": "pass-css-8e5ce465",
+      "createdAt": "2026-10-30T10:03:51.870Z",
+      "selector": "div>main>section:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)",
+      "scope": "div>main>section:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)",
+      "tier": "introspected-css",
+      "action": "css-inherited",
+      "verify": "pass",
+      "receipt": "1 track(s) carried by the captured CSS; @keyframes wash-a present in the clone's CSS — deep diff: pingfusi motion verify-introspected quayside pass-css-8e5ce465",
+      "source": "motion-pass",
+      "status": "pass",
+      "updatedAt": "2026-10-30T10:19:45.376Z",
+      "introspectedBinding": {
+        "provenance": "introspected",
+        "docTrackId": "t-12179e47c51d",
+        "trackFingerprint": "12179e47c51d0295789444c7bfaa3935371a09ac92a79d279a94eeeadcb048b6"
+      }
+    },
+    {
+      "id": "pass-css-6758707d",
+      "createdAt": "2026-10-30T10:03:51.896Z",
+      "selector": "div>main>section:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)",
+      "scope": "div>main>section:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)",
+      "tier": "introspected-css",
+      "action": "css-inherited",
+      "verify": "pass",
+      "receipt": "1 track(s) carried by the captured CSS; @keyframes wash-b present in the clone's CSS — deep diff: pingfusi motion verify-introspected quayside pass-css-6758707d",
+      "source": "motion-pass",
+      "status": "pass",
+      "updatedAt": "2026-10-30T10:19:45.404Z",
+      "introspectedBinding": {
+        "provenance": "introspected",
+        "docTrackId": "t-546281e9ead7",
+        "trackFingerprint": "546281e9ead7cce9101417c72547f3374679f4d791193d7cc2e819dbb33e83d6"
+      }
+    },
+    {
+      "id": "pass-css-dddcc8d6",
+      "createdAt": "2026-10-30T10:03:51.910Z",
+      "selector": "div>main>section:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(3)",
+      "scope": "div>main>section:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(3)",
+      "tier": "introspected-css",
+      "action": "css-inherited",
+      "verify": "pass",
+      "receipt": "1 track(s) carried by the captured CSS; @keyframes wash-c present in the clone's CSS — deep diff: pingfusi motion verify-introspected quayside pass-css-dddcc8d6",
+      "source": "motion-pass",
+      "status": "pass",
+      "updatedAt": "2026-10-30T10:19:45.424Z",
+      "introspectedBinding": {
+        "provenance": "introspected",
+        "docTrackId": "t-8a2a785338a0",
+        "trackFingerprint": "8a2a785338a04f801c816a0fef5810d26f88f42794c07919d09b5cc979b9ee6d"
+      }
+    },
+    {
+      "id": "pass-css-ab0cf326",
+      "createdAt": "2026-10-30T10:03:51.923Z",
+      "selector": "main>section:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>a",
+      "scope": "main>section:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>a",
+      "tier": "introspected-css",
+      "action": "css-inherited",
+      "verify": "pass",
+      "receipt": "2 track(s) carried by the captured CSS; @keyframes fade-soft present in the clone's CSS — deep diff: pingfusi motion verify-introspected quayside pass-css-ab0cf326",
+      "source": "motion-pass",
+      "status": "pass",
+      "updatedAt": "2026-10-30T10:19:45.443Z",
+      "introspectedBinding": {
+        "provenance": "introspected",
+        "docTrackId": "t-c306eb81458e",
+        "trackFingerprint": "c306eb81458ed9b0ab0362ea27217a305f77ae35935fc91f1a59c72a623ad950",
+        "docTrackIds": [
+          "t-c306eb81458e",
+          "t-d07fa8ad3868"
+        ]
+      }
+    },
+    {
+      "id": "pass-css-c313213d",
+      "createdAt": "2026-10-30T10:03:51.948Z",
+      "selector": "div:nth-of-type(2)>div:nth-of-type(1)>a>span:nth-of-type(1)>span:nth-of-type(1)",
+      "scope": "div:nth-of-type(2)>div:nth-of-type(1)>a>span:nth-of-type(1)>span:nth-of-type(1)",
+      "tier": "introspected-css",
+      "action": "css-inherited",
+      "verify": "pass",
+      "receipt": "2 track(s) carried by the captured CSS; @keyframes pulse-ring present in the clone's CSS — deep diff: pingfusi motion verify-introspected quayside pass-css-c313213d",
+      "source": "motion-pass",
+      "status": "pass",
+      "updatedAt": "2026-10-30T10:19:45.465Z",
+      "introspectedBinding": {
+        "provenance": "introspected",
+        "docTrackId": "t-ef6870006969",
+        "trackFingerprint": "ef6870006969978b772be4c9762699780cff9e90779dbd392c3f98b5481bd69c",
+        "docTrackIds": [
+          "t-ef6870006969",
+          "t-2d405622c59a"
+        ]
+      }
+    },
+    {
+      "id": "pass-css-f652afab",
+      "createdAt": "2026-10-30T10:03:51.963Z",
+      "selector": "section:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>h1>span:nth-of-type(1)",
+      "scope": "section:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>h1>span:nth-of-type(1)",
+      "tier": "introspected-css",
+      "action": "css-inherited",
+      "verify": "pass",
+      "receipt": "3 track(s) carried by the captured CSS; @keyframes hero-line present in the clone's CSS — deep diff: pingfusi motion verify-introspected quayside pass-css-f652afab",
+      "source": "motion-pass",
+      "status": "pass",
+      "updatedAt": "2026-10-30T10:19:45.498Z",
+      "introspectedBinding": {
+        "provenance": "introspected",
+        "docTrackId": "t-a7e76df88a50",
+        "trackFingerprint": "a7e76df88a503a6e81320c2fc8b87df94c7e61e7bf7beacd483d992ac9689125",
+        "docTrackIds": [
+          "t-a7e76df88a50",
+          "t-8e2c2d3745cc",
+          "t-c4dda7308694"
+        ]
+      }
+    },
+    {
+      "id": "pass-css-655f25dc",
+      "createdAt": "2026-10-30T10:03:51.976Z",
+      "selector": "section:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>h1>span:nth-of-type(2)",
+      "scope": "section:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>h1>span:nth-of-type(2)",
+      "tier": "introspected-css",
+      "action": "css-inherited",
+      "verify": "pass",
+      "receipt": "3 track(s) carried by the captured CSS; @keyframes hero-line present in the clone's CSS — deep diff: pingfusi motion verify-introspected quayside pass-css-655f25dc",
+      "source": "motion-pass",
+      "status": "pass",
+      "updatedAt": "2026-10-30T10:19:45.523Z",
+      "introspectedBinding": {
+        "provenance": "introspected",
+        "docTrackId": "t-af6021c64f5e",
+        "trackFingerprint": "af6021c64f5e2159670d464ff24a30ba18519f8ad2bf480755025f3b8abb0f1c",
+        "docTrackIds": [
+          "t-af6021c64f5e",
+          "t-380216900be3",
+          "t-de6487af6644"
+        ]
+      }
+    },
+    {
+      "id": "pass-css-af393744",
+      "createdAt": "2026-10-30T10:03:51.994Z",
+      "selector": "h1>span:nth-of-type(2)>span>svg>path",
+      "scope": "h1>span:nth-of-type(2)>span>svg>path",
+      "tier": "introspected-css",
+      "action": "css-inherited",
+      "verify": "pass",
+      "receipt": "1 track(s) carried by the captured CSS; @keyframes quayside-draw present in the clone's CSS — deep diff: pingfusi motion verify-introspected quayside pass-css-af393744",
+      "source": "motion-pass",
+      "status": "pass",
+      "updatedAt": "2026-10-30T10:19:45.546Z",
+      "introspectedBinding": {
+        "provenance": "introspected",
+        "docTrackId": "t-5f63bb409eb2",
+        "trackFingerprint": "5f63bb409eb21b41d97457f8f04cd941600443c4c2cc226471a959872674f1b6"
+      }
+    },
+    {
+      "id": "pass-css-40af9bce",
+      "createdAt": "2026-10-30T10:03:52.015Z",
+      "selector": "main>section:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>p",
+      "scope": "main>section:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>p",
+      "tier": "introspected-css",
+      "action": "css-inherited",
+      "verify": "pass",
+      "receipt": "2 track(s) carried by the captured CSS; @keyframes fade-soft present in the clone's CSS — deep diff: pingfusi motion verify-introspected quayside pass-css-40af9bce",
+      "source": "motion-pass",
+      "status": "pass",
+      "updatedAt": "2026-10-30T10:19:45.577Z",
+      "introspectedBinding": {
+        "provenance": "introspected",
+        "docTrackId": "t-80ca4454ea73",
+        "trackFingerprint": "80ca4454ea7369459f279489f7cdf12e51e712d20a89a46b4b49bc0f06e9c82c",
+        "docTrackIds": [
+          "t-80ca4454ea73",
+          "t-371a02842d9e"
+        ]
+      }
+    },
+    {
+      "id": "pass-css-68b29e4d",
+      "createdAt": "2026-10-30T10:03:52.029Z",
+      "selector": "main>section:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div",
+      "scope": "main>section:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div",
+      "tier": "introspected-css",
+      "action": "css-inherited",
+      "verify": "pass",
+      "receipt": "2 track(s) carried by the captured CSS; @keyframes fade-soft present in the clone's CSS — deep diff: pingfusi motion verify-introspected quayside pass-css-68b29e4d",
+      "source": "motion-pass",
+      "status": "pass",
+      "updatedAt": "2026-10-30T10:19:45.606Z",
+      "introspectedBinding": {
+        "provenance": "introspected",
+        "docTrackId": "t-ea66ece8d826",
+        "trackFingerprint": "ea66ece8d82634a328cab9d0697817c941a04c3f233343cd98d8aeae239c48a2",
+        "docTrackIds": [
+          "t-ea66ece8d826",
+          "t-e2643a034b8f"
+        ]
+      }
+    },
+    {
+      "id": "pass-css-c892586e",
+      "createdAt": "2026-10-30T10:03:52.044Z",
+      "selector": "div>main>section:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)",
+      "scope": "div>main>section:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)",
+      "tier": "introspected-css",
+      "action": "css-inherited",
+      "verify": "pass",
+      "receipt": "2 track(s) carried by the captured CSS; @keyframes fade-soft present in the clone's CSS — deep diff: pingfusi motion verify-introspected quayside pass-css-c892586e",
+      "source": "motion-pass",
+      "status": "pass",
+      "updatedAt": "2026-10-30T10:19:45.624Z",
+      "introspectedBinding": {
+        "provenance": "introspected",
+        "docTrackId": "t-1795f6a3b764",
+        "trackFingerprint": "1795f6a3b7646bf8e4bc4416894a7b592e961d1cb39229e643332f7f6e7edf9e",
+        "docTrackIds": [
+          "t-1795f6a3b764",
+          "t-cbe7a7671cff"
+        ]
+      }
+    },
+    {
+      "id": "pass-css-52bded0c",
+      "createdAt": "2026-10-30T10:03:52.066Z",
+      "selector": "section:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)>div>div",
+      "scope": "section:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)>div>div",
+      "tier": "introspected-css",
+      "action": "css-inherited",
+      "verify": "pass",
+      "receipt": "1 track(s) carried by the captured CSS; @keyframes float-soft present in the clone's CSS — deep diff: pingfusi motion verify-introspected quayside pass-css-52bded0c",
+      "source": "motion-pass",
+      "status": "pass",
+      "updatedAt": "2026-10-30T10:19:45.651Z",
+      "introspectedBinding": {
+        "provenance": "introspected",
+        "docTrackId": "t-3394d048ab7b",
+        "trackFingerprint": "3394d048ab7ba5484c2fc96e85a0b087e19da010224453286778ed78475a95d3"
+      }
+    },
+    {
+      "id": "pass-css-569ee406",
+      "createdAt": "2026-10-30T10:03:52.081Z",
+      "selector": "div>div:nth-of-type(1)>span:nth-of-type(1)>span>span:nth-of-type(1)",
+      "scope": "div>div:nth-of-type(1)>span:nth-of-type(1)>span>span:nth-of-type(1)",
+      "tier": "introspected-css",
+      "action": "css-inherited",
+      "verify": "pass",
+      "receipt": "2 track(s) carried by the captured CSS; @keyframes pulse-ring present in the clone's CSS — deep diff: pingfusi motion verify-introspected quayside pass-css-569ee406",
+      "source": "motion-pass",
+      "status": "pass",
+      "updatedAt": "2026-10-30T10:19:45.679Z",
+      "introspectedBinding": {
+        "provenance": "introspected",
+        "docTrackId": "t-288946081904",
+        "trackFingerprint": "288946081904f49eaefc0639ff26073a032f9071da543f476e92719089f896e8",
+        "docTrackIds": [
+          "t-288946081904",
+          "t-24888e4335ba"
+        ]
+      }
+    },
+    {
+      "id": "pass-css-675e0c17",
+      "createdAt": "2026-10-30T10:03:52.095Z",
+      "selector": "div>div>div:nth-of-type(2)>div:nth-of-type(2)>span",
+      "scope": "div>div>div:nth-of-type(2)>div:nth-of-type(2)>span",
+      "tier": "introspected-css",
+      "action": "css-inherited",
+      "verify": "pass",
+      "receipt": "2 track(s) carried by the captured CSS; @keyframes chip-pop present in the clone's CSS — deep diff: pingfusi motion verify-introspected quayside pass-css-675e0c17",
+      "source": "motion-pass",
+      "status": "pass",
+      "updatedAt": "2026-10-30T10:19:45.711Z",
+      "introspectedBinding": {
+        "provenance": "introspected",
+        "docTrackId": "t-a0fc7481fafa",
+        "trackFingerprint": "a0fc7481fafa9a9bd905b0738c91397cab81130feac40d8dbe69bb3306f9d88b",
+        "docTrackIds": [
+          "t-a0fc7481fafa",
+          "t-9f88593ec5fd"
+        ]
+      }
+    },
+    {
+      "id": "pass-css-9b6afc64",
+      "createdAt": "2026-10-30T10:03:52.124Z",
+      "selector": "div:nth-of-type(3)>div:nth-of-type(1)>span:nth-of-type(2)>span>span:nth-of-type(1)",
+      "scope": "div:nth-of-type(3)>div:nth-of-type(1)>span:nth-of-type(2)>span>span:nth-of-type(1)",
+      "tier": "introspected-css",
+      "action": "css-inherited",
+      "verify": "pass",
+      "receipt": "2 track(s) carried by the captured CSS; @keyframes pulse-ring present in the clone's CSS — deep diff: pingfusi motion verify-introspected quayside pass-css-9b6afc64",
+      "source": "motion-pass",
+      "status": "pass",
+      "updatedAt": "2026-10-30T10:19:45.733Z",
+      "introspectedBinding": {
+        "provenance": "introspected",
+        "docTrackId": "t-0d7e92049b85",
+        "trackFingerprint": "0d7e92049b856eb32c9c59e68dace02f06533423c75b896750f5bf0a8a44015e",
+        "docTrackIds": [
+          "t-0d7e92049b85",
+          "t-bd76254b71b9"
+        ]
+      }
+    },
+    {
+      "id": "pass-css-087aa9e4",
+      "createdAt": "2026-10-30T10:03:52.139Z",
+      "selector": "div:nth-of-type(3)>ol>li:nth-of-type(1)>span:nth-of-type(1)>span",
+      "scope": "div:nth-of-type(3)>ol>li:nth-of-type(1)>span:nth-of-type(1)>span",
+      "tier": "introspected-css",
+      "action": "css-inherited",
+      "verify": "pass",
+      "receipt": "1 track(s) carried by the captured CSS; @keyframes spin present in the clone's CSS — deep diff: pingfusi motion verify-introspected quayside pass-css-087aa9e4",
+      "source": "motion-pass",
+      "status": "pass",
+      "updatedAt": "2026-10-30T10:19:45.751Z",
+      "introspectedBinding": {
+        "provenance": "introspected",
+        "docTrackId": "t-22bd2e61b2dc",
+        "trackFingerprint": "22bd2e61b2dca9e4cd5c1939f653d4dc61198410313ebe15b6bac31bc05550f7"
+      }
+    },
+    {
+      "id": "pass-css-df834973",
+      "createdAt": "2026-10-30T10:03:52.153Z",
+      "selector": "article>div:nth-of-type(3)>div:nth-of-type(1)>div:nth-of-type(2)>span:nth-of-type(1)",
+      "scope": "article>div:nth-of-type(3)>div:nth-of-type(1)>div:nth-of-type(2)>span:nth-of-type(1)",
+      "tier": "introspected-css",
+      "action": "css-inherited",
+      "verify": "pass",
+      "receipt": "2 track(s) carried by the captured CSS; @keyframes fade-soft present in the clone's CSS — deep diff: pingfusi motion verify-introspected quayside pass-css-df834973",
+      "source": "motion-pass",
+      "status": "pass",
+      "updatedAt": "2026-10-30T10:19:45.783Z",
+      "introspectedBinding": {
+        "provenance": "introspected",
+        "docTrackId": "t-8d93518697af",
+        "trackFingerprint": "8d93518697af96a5646707c6b295cc1227b9df51165ab7fa3ef24cc66b78e663",
+        "docTrackIds": [
+          "t-8d93518697af",
+          "t-bce69ee02e71"
+        ]
+      }
+    },
+    {
+      "id": "pass-css-8c302aa4",
+      "createdAt": "2026-10-30T10:03:52.179Z",
+      "selector": "div>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)>p",
+      "scope": "div>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)>p",
+      "tier": "introspected-css",
+      "action": "css-inherited",
+      "verify": "pass",
+      "receipt": "2 track(s) carried by the captured CSS; @keyframes fade-soft present in the clone's CSS — deep diff: pingfusi motion verify-introspected quayside pass-css-8c302aa4",
+      "source": "motion-pass",
+      "status": "pass",
+      "updatedAt": "2026-10-30T10:19:45.803Z",
+      "introspectedBinding": {
+        "provenance": "introspected",
+        "docTrackId": "t-57a1533797ef",
+        "trackFingerprint": "57a1533797ef99c149f3316a745bb9e096f99e49c134c0b65686f9d8ee8e3d03",
+        "docTrackIds": [
+          "t-57a1533797ef",
+          "t-eee938737cfe"
+        ]
+      }
+    },
+    {
+      "id": "pass-css-0c828c45",
+      "createdAt": "2026-10-30T10:03:52.193Z",
+      "selector": "div>div:nth-of-type(2)>div:nth-of-type(2)>div>div:nth-of-type(1)",
+      "scope": "div>div:nth-of-type(2)>div:nth-of-type(2)>div>div:nth-of-type(1)",
+      "tier": "introspected-css",
+      "action": "css-inherited",
+      "verify": "pass",
+      "receipt": "2 track(s) carried by the captured CSS; @keyframes fade-soft present in the clone's CSS — deep diff: pingfusi motion verify-introspected quayside pass-css-0c828c45",
+      "source": "motion-pass",
+      "status": "pass",
+      "updatedAt": "2026-10-30T10:19:45.818Z",
+      "introspectedBinding": {
+        "provenance": "introspected",
+        "docTrackId": "t-a8c8dad27c0f",
+        "trackFingerprint": "a8c8dad27c0fb696cf931ab015ad2b0361069e78cd1ba1787366b868b8ea4c9f",
+        "docTrackIds": [
+          "t-a8c8dad27c0f",
+          "t-05dcf1b82084"
+        ]
+      }
+    },
+    {
+      "id": "pass-css-36953a27",
+      "createdAt": "2026-10-30T10:03:52.206Z",
+      "selector": "div>div:nth-of-type(3)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)",
+      "scope": "div>div:nth-of-type(3)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)",
+      "tier": "introspected-css",
+      "action": "css-inherited",
+      "verify": "pass",
+      "receipt": "2 track(s) carried by the captured CSS; @keyframes bubble-in present in the clone's CSS — deep diff: pingfusi motion verify-introspected quayside pass-css-36953a27",
+      "source": "motion-pass",
+      "status": "pass",
+      "updatedAt": "2026-10-30T10:19:45.835Z",
+      "introspectedBinding": {
+        "provenance": "introspected",
+        "docTrackId": "t-78d60b93b341",
+        "trackFingerprint": "78d60b93b34177cfb59c7817b8edca3b1f475a340c9e4b564b80d32c7aa04fcc",
+        "docTrackIds": [
+          "t-78d60b93b341",
+          "t-7abd06fd60c1"
+        ]
+      }
+    },
+    {
+      "id": "pass-css-eab5a77a",
+      "createdAt": "2026-10-30T10:03:52.224Z",
+      "selector": "div>div:nth-of-type(3)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(2)",
+      "scope": "div>div:nth-of-type(3)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(2)",
+      "tier": "introspected-css",
+      "action": "css-inherited",
+      "verify": "pass",
+      "receipt": "2 track(s) carried by the captured CSS; @keyframes bubble-in present in the clone's CSS — deep diff: pingfusi motion verify-introspected quayside pass-css-eab5a77a",
+      "source": "motion-pass",
+      "status": "pass",
+      "updatedAt": "2026-10-30T10:19:45.862Z",
+      "introspectedBinding": {
+        "provenance": "introspected",
+        "docTrackId": "t-78a4c720f8f5",
+        "trackFingerprint": "78a4c720f8f5a6e022572b60f8fbe3a8af151f162e32f37371fdc28e828f6a90",
+        "docTrackIds": [
+          "t-78a4c720f8f5",
+          "t-4971c7b017de"
+        ]
+      }
+    },
+    {
+      "id": "pass-css-d2ce4327",
+      "createdAt": "2026-10-30T10:03:52.243Z",
+      "selector": "div>div:nth-of-type(3)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(3)",
+      "scope": "div>div:nth-of-type(3)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(3)",
+      "tier": "introspected-css",
+      "action": "css-inherited",
+      "verify": "pass",
+      "receipt": "2 track(s) carried by the captured CSS; @keyframes bubble-in present in the clone's CSS — deep diff: pingfusi motion verify-introspected quayside pass-css-d2ce4327",
+      "source": "motion-pass",
+      "status": "pass",
+      "updatedAt": "2026-10-30T10:19:45.878Z",
+      "introspectedBinding": {
+        "provenance": "introspected",
+        "docTrackId": "t-80c00ea0b3b2",
+        "trackFingerprint": "80c00ea0b3b2b2f9937c076ad58a9957c721ce76c00cff5124a4841493f58b24",
+        "docTrackIds": [
+          "t-80c00ea0b3b2",
+          "t-37e7b8390939"
+        ]
+      }
+    },
+    {
+      "id": "pass-css-3a79588b",
+      "createdAt": "2026-10-30T10:03:52.256Z",
+      "selector": "div:nth-of-type(1)>div:nth-of-type(1)>span:nth-of-type(2)>span>span:nth-of-type(1)",
+      "scope": "div:nth-of-type(1)>div:nth-of-type(1)>span:nth-of-type(2)>span>span:nth-of-type(1)",
+      "tier": "introspected-css",
+      "action": "css-inherited",
+      "verify": "pass",
+      "receipt": "2 track(s) carried by the captured CSS; @keyframes pulse-ring present in the clone's CSS — deep diff: pingfusi motion verify-introspected quayside pass-css-3a79588b",
+      "source": "motion-pass",
+      "status": "pass",
+      "updatedAt": "2026-10-30T10:19:45.892Z",
+      "introspectedBinding": {
+        "provenance": "introspected",
+        "docTrackId": "t-c6f65fe18e93",
+        "trackFingerprint": "c6f65fe18e93e394edbc4adcf3adfaeb86378b967a1f9b4b1926a5655802f63e",
+        "docTrackIds": [
+          "t-c6f65fe18e93",
+          "t-70c144397f38"
+        ]
+      }
+    },
+    {
+      "id": "pass-css-5c12e18e",
+      "createdAt": "2026-10-30T10:03:52.272Z",
+      "selector": "div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(2)>button:nth-of-type(1)>span:nth-of-type(4)",
+      "scope": "div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(2)>button:nth-of-type(1)>span:nth-of-type(4)",
+      "tier": "introspected-css",
+      "action": "css-inherited",
+      "verify": "pass",
+      "receipt": "1 track(s) carried by the captured CSS; @keyframes quayside-progress present in the clone's CSS — deep diff: pingfusi motion verify-introspected quayside pass-css-5c12e18e",
+      "source": "motion-pass",
+      "status": "pass",
+      "updatedAt": "2026-10-30T10:19:45.907Z",
+      "introspectedBinding": {
+        "provenance": "introspected",
+        "docTrackId": "t-3749af8dc943",
+        "trackFingerprint": "3749af8dc943edfaa2e2b28eaf43b43953eef3e71c2fd21dfb5020fc617c764f"
+      }
+    },
+    {
+      "id": "pass-css-0664f69c",
+      "createdAt": "2026-10-30T10:03:52.299Z",
+      "selector": "div:nth-of-type(2)>div:nth-of-type(2)>figure>div>span:nth-of-type(1)",
+      "scope": "div:nth-of-type(2)>div:nth-of-type(2)>figure>div>span:nth-of-type(1)",
+      "tier": "introspected-css",
+      "action": "css-inherited",
+      "verify": "pass",
+      "receipt": "2 track(s) carried by the captured CSS; @keyframes fade-soft present in the clone's CSS — deep diff: pingfusi motion verify-introspected quayside pass-css-0664f69c",
+      "source": "motion-pass",
+      "status": "pass",
+      "updatedAt": "2026-10-30T10:19:45.935Z",
+      "introspectedBinding": {
+        "provenance": "introspected",
+        "docTrackId": "t-51b5c94569b7",
+        "trackFingerprint": "51b5c94569b79b058767dcfc2423f659fea43da1e11c89c462306d9b8d6ca7fc",
+        "docTrackIds": [
+          "t-51b5c94569b7",
+          "t-8ba6b1d25f9b"
+        ]
+      }
+    },
+    {
+      "id": "pass-css-6337c399",
+      "createdAt": "2026-10-30T10:03:52.313Z",
+      "selector": "div>div:nth-of-type(2)>div:nth-of-type(2)>figure>blockquote",
+      "scope": "div>div:nth-of-type(2)>div:nth-of-type(2)>figure>blockquote",
+      "tier": "introspected-css",
+      "action": "css-inherited",
+      "verify": "pass",
+      "receipt": "2 track(s) carried by the captured CSS; @keyframes fade-soft present in the clone's CSS — deep diff: pingfusi motion verify-introspected quayside pass-css-6337c399",
+      "source": "motion-pass",
+      "status": "pass",
+      "updatedAt": "2026-10-30T10:19:45.950Z",
+      "introspectedBinding": {
+        "provenance": "introspected",
+        "docTrackId": "t-ac4bdb818470",
+        "trackFingerprint": "ac4bdb8184700d98871fb2e163a7513b21462760e6736543c7e1d692e8b37526",
+        "docTrackIds": [
+          "t-ac4bdb818470",
+          "t-08bb196c6634"
+        ]
+      }
+    },
+    {
+      "id": "pass-css-f9eedef3",
+      "createdAt": "2026-10-30T10:03:52.325Z",
+      "selector": "div:nth-of-type(2)>div:nth-of-type(2)>figure>figcaption>span:nth-of-type(1)",
+      "scope": "div:nth-of-type(2)>div:nth-of-type(2)>figure>figcaption>span:nth-of-type(1)",
+      "tier": "introspected-css",
+      "action": "css-inherited",
+      "verify": "pass",
+      "receipt": "2 track(s) carried by the captured CSS; @keyframes fade-soft present in the clone's CSS — deep diff: pingfusi motion verify-introspected quayside pass-css-f9eedef3",
+      "source": "motion-pass",
+      "status": "pass",
+      "updatedAt": "2026-10-30T10:19:45.966Z",
+      "introspectedBinding": {
+        "provenance": "introspected",
+        "docTrackId": "t-064b9bda8b68",
+        "trackFingerprint": "064b9bda8b6867d704060991d369fe8b71bd60235b8c44c3cf5d2c50991ffe50",
+        "docTrackIds": [
+          "t-064b9bda8b68",
+          "t-28a35d0598e5"
+        ]
+      }
+    },
+    {
+      "id": "pass-css-4039ce38",
+      "createdAt": "2026-10-30T10:03:52.350Z",
+      "selector": "div:nth-of-type(2)>figure>figcaption>span:nth-of-type(2)>span:nth-of-type(2)",
+      "scope": "div:nth-of-type(2)>figure>figcaption>span:nth-of-type(2)>span:nth-of-type(2)",
+      "tier": "introspected-css",
+      "action": "css-inherited",
+      "verify": "pass",
+      "receipt": "2 track(s) carried by the captured CSS; @keyframes fade-soft present in the clone's CSS — deep diff: pingfusi motion verify-introspected quayside pass-css-4039ce38",
+      "source": "motion-pass",
+      "status": "pass",
+      "updatedAt": "2026-10-30T10:19:45.996Z",
+      "introspectedBinding": {
+        "provenance": "introspected",
+        "docTrackId": "t-e23ab574950f",
+        "trackFingerprint": "e23ab574950f2e31d66ca8cf0f673a5aa4d826636b12dc9b99624018344858ab",
+        "docTrackIds": [
+          "t-e23ab574950f",
+          "t-5461e5dce954"
+        ]
+      }
+    },
+    {
+      "id": "pass-css-5f0c16df",
+      "createdAt": "2026-10-30T10:03:52.364Z",
+      "selector": "div:nth-of-type(1)>dt>span>span>span:nth-of-type(1)",
+      "scope": "div:nth-of-type(1)>dt>span>span>span:nth-of-type(1)",
+      "tier": "introspected-css",
+      "action": "css-inherited",
+      "verify": "pass",
+      "receipt": "2 track(s) carried by the captured CSS; @keyframes pulse-ring present in the clone's CSS — deep diff: pingfusi motion verify-introspected quayside pass-css-5f0c16df",
+      "source": "motion-pass",
+      "status": "pass",
+      "updatedAt": "2026-10-30T10:19:46.026Z",
+      "introspectedBinding": {
+        "provenance": "introspected",
+        "docTrackId": "t-efeaadbee4f2",
+        "trackFingerprint": "efeaadbee4f206fb765cf36c8416ed0d4286da67ed8d11c0e539dae96ab07f1b",
+        "docTrackIds": [
+          "t-efeaadbee4f2",
+          "t-f224c94b2eb4"
+        ]
+      }
+    },
+    {
+      "id": "pass-css-8070d362",
+      "createdAt": "2026-10-30T10:03:52.377Z",
+      "selector": "div>div:nth-of-type(3)>div:nth-of-type(2)>div>div",
+      "scope": "div>div:nth-of-type(3)>div:nth-of-type(2)>div>div",
+      "tier": "introspected-css",
+      "action": "css-inherited",
+      "verify": "pass",
+      "receipt": "1 track(s) carried by the captured CSS; @keyframes float-soft present in the clone's CSS — deep diff: pingfusi motion verify-introspected quayside pass-css-8070d362",
+      "source": "motion-pass",
+      "status": "pass",
+      "updatedAt": "2026-10-30T10:19:46.050Z",
+      "introspectedBinding": {
+        "provenance": "introspected",
+        "docTrackId": "t-52392fb7a0ab",
+        "trackFingerprint": "52392fb7a0abf0b44add2a839b6059988d6ff8895366af4decde320142138283"
+      }
+    },
+    {
+      "id": "pass-css-63c344d6",
+      "createdAt": "2026-10-30T10:03:52.403Z",
+      "selector": "div:nth-of-type(3)>div>span>span>span:nth-of-type(1)",
+      "scope": "div:nth-of-type(3)>div>span>span>span:nth-of-type(1)",
+      "tier": "introspected-css",
+      "action": "css-inherited",
+      "verify": "pass",
+      "receipt": "2 track(s) carried by the captured CSS; @keyframes pulse-ring present in the clone's CSS — deep diff: pingfusi motion verify-introspected quayside pass-css-63c344d6",
+      "source": "motion-pass",
+      "status": "pass",
+      "updatedAt": "2026-10-30T10:19:46.070Z",
+      "introspectedBinding": {
+        "provenance": "introspected",
+        "docTrackId": "t-0b36aa090b4a",
+        "trackFingerprint": "0b36aa090b4a2cc04184410ed46b865f0eaa3da4efb2bdc2b47d8e533a62d8eb",
+        "docTrackIds": [
+          "t-0b36aa090b4a",
+          "t-96d518a1a439"
+        ]
+      }
+    },
+    {
+      "id": "pass-css-ad54878e",
+      "createdAt": "2026-10-30T10:03:52.418Z",
+      "selector": "div:nth-of-type(3)>div:nth-of-type(2)>a>span>span:nth-of-type(1)",
+      "scope": "div:nth-of-type(3)>div:nth-of-type(2)>a>span>span:nth-of-type(1)",
+      "tier": "introspected-css",
+      "action": "css-inherited",
+      "verify": "pass",
+      "receipt": "2 track(s) carried by the captured CSS; @keyframes pulse-ring present in the clone's CSS — deep diff: pingfusi motion verify-introspected quayside pass-css-ad54878e",
+      "source": "motion-pass",
+      "status": "pass",
+      "updatedAt": "2026-10-30T10:19:46.112Z",
+      "introspectedBinding": {
+        "provenance": "introspected",
+        "docTrackId": "t-6069ea8d4243",
+        "trackFingerprint": "6069ea8d42435cde86b591ac8af333cd47963e7708085fb5c8eca05ee2187dfd",
+        "docTrackIds": [
+          "t-6069ea8d4243",
+          "t-b965a0261a90"
+        ]
+      }
+    },
+    {
+      "id": "pass-sampled-fe3fbe3a",
+      "createdAt": "2026-10-30T10:03:52.430Z",
+      "selector": "section:nth-of-type(1)>div:nth-of-type(3)>div>div>div",
+      "scope": "section:nth-of-type(1)>div:nth-of-type(3)>div>div>div",
+      "tier": "sampled",
+      "action": "player-applied",
+      "verify": "pass",
+      "receipt": "1 track(s) replayed as time-based WAAPI in clone/motion-replay.js (parameters verbatim from motion-doc.json; owner probe clean)",
+      "source": "motion-pass",
+      "status": "pass",
+      "updatedAt": "2026-10-30T10:19:46.127Z"
+    },
+    {
+      "id": "pass-sampled-4cd18775",
+      "createdAt": "2026-10-30T10:03:52.450Z",
+      "selector": "section:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div>div",
+      "scope": "section:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div>div",
+      "tier": "sampled",
+      "action": "player-applied",
+      "verify": "pass",
+      "receipt": "1 track(s) replayed as time-based WAAPI in clone/motion-replay.js (parameters verbatim from motion-doc.json; owner probe clean)",
+      "source": "motion-pass",
+      "status": "pass",
+      "updatedAt": "2026-10-30T10:19:46.140Z"
+    },
+    {
+      "id": "pass-sampled-f32a0e93",
+      "createdAt": "2026-10-30T10:03:52.474Z",
+      "selector": "section:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(2)>div>div",
+      "scope": "section:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(2)>div>div",
+      "tier": "sampled",
+      "action": "player-applied",
+      "verify": "pass",
+      "receipt": "1 track(s) replayed as time-based WAAPI in clone/motion-replay.js (parameters verbatim from motion-doc.json; owner probe clean)",
+      "source": "motion-pass",
+      "status": "pass",
+      "updatedAt": "2026-10-30T10:19:46.167Z"
+    },
+    {
+      "id": "pass-sampled-0c03ba86",
+      "createdAt": "2026-10-30T10:03:52.487Z",
+      "selector": "div:nth-of-type(3)>ol>li:nth-of-type(2)>span:nth-of-type(1)>span",
+      "scope": "div:nth-of-type(3)>ol>li:nth-of-type(2)>span:nth-of-type(1)>span",
+      "tier": "sampled",
+      "action": "player-applied",
+      "verify": "pass",
+      "receipt": "2 track(s) replayed as time-based WAAPI in clone/motion-replay.js (parameters verbatim from motion-doc.json; owner probe clean)",
+      "source": "motion-pass",
+      "status": "pass",
+      "updatedAt": "2026-10-30T10:19:46.183Z"
+    },
+    {
+      "id": "pass-sampled-8dd1720d",
+      "createdAt": "2026-10-30T10:03:52.502Z",
+      "selector": "div:nth-of-type(3)>ol>li:nth-of-type(3)>span:nth-of-type(1)>span",
+      "scope": "div:nth-of-type(3)>ol>li:nth-of-type(3)>span:nth-of-type(1)>span",
+      "tier": "sampled",
+      "action": "player-applied",
+      "verify": "pass",
+      "receipt": "4 track(s) replayed as time-based WAAPI in clone/motion-replay.js (parameters verbatim from motion-doc.json; owner probe clean)",
+      "source": "motion-pass",
+      "status": "pass",
+      "updatedAt": "2026-10-30T10:19:46.197Z"
+    }
+  ]
+}

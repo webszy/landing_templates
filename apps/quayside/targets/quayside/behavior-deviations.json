@@ -1,0 +1,92 @@
+{
+  "reveal:span.absolute.inset-0": {
+    "reason": "Infinite CSS animation, not a reveal. `@keyframes pulse-ring` is present in the clone's self-hosted stylesheet (motion pass tier introspected-css / css-inherited, 60 of 69 tracks), so the loop itself is reproduced by construction. The row's measured transform is a PHASE SAMPLE of that loop (live scale 2.726 vs clone 2.772, on a 1 → 2.8 loop), taken at a different millisecond on each side; an end-state for a never-settling animation is not a stable measurement. Documented as a phase artifact, not a behavioural difference."
+  },
+  "reveal:div.absolute.-right-[12%]": {
+    "reason": "Infinite CSS animation (`@keyframes wash-a`, present in the clone's self-hosted stylesheet, motion pass tier css-inherited). The row compares a phase sample of a continuously drifting blob — live matrix(1.0626, translate 46.98/21.34) vs clone matrix(1.0365, translate 27.38/12.44) are two instants of the same loop, not two designs. Reproduced by the captured CSS; documented as a phase artifact."
+  },
+  "reveal:div.absolute.-left-[18%]": {
+    "reason": "Infinite CSS animation (`@keyframes wash-b`, present in the clone's self-hosted stylesheet, motion pass tier css-inherited). Same class as wash-a: the compared matrices are two instants of one looping drift (live -26.62/18.95 vs clone -14.64/10.42). Reproduced by the captured CSS; documented as a phase artifact."
+  },
+  "reveal:div.absolute.left-[22%]": {
+    "reason": "Infinite CSS animation (`@keyframes wash-c`, present in the clone's self-hosted stylesheet, motion pass tier css-inherited). Two phase samples of one looping drift (live 15.52/-10.09 vs clone 8.33/-5.41). Reproduced by the captured CSS; documented as a phase artifact."
+  },
+  "reveal:div.animate-float-soft": {
+    "reason": "Infinite CSS animation (`@keyframes float-soft`, present in the clone's self-hosted stylesheet, motion pass tier css-inherited). The compared translateY values (-0.36px live, -7.20px clone) are two instants of the same 0 → -N → 0 float; sampling an infinite loop at an arbitrary millisecond cannot agree across two page loads. Reproduced by the captured CSS; documented as a phase artifact."
+  },
+  "reveal:span.size-5.animate-spin": {
+    "reason": "Infinite CSS animation (`@keyframes spin`, present in the clone's self-hosted stylesheet, motion pass tier css-inherited). The compared matrices are two instants of a continuous rotation — live -0.9785/-0.2061 vs clone -0.9779/+0.2092 are the same spin sampled a few degrees apart (and on opposite sides of a quarter turn), not a different rotation. A never-settling rotation has no stable end-state to compare; reproduced by the captured CSS, documented as a phase artifact."
+  },
+  "declared:html>body>a[3][1]": {
+    "reason": "Same anchor, same marker on both sides — only the auto-generated structural path differs: live `html>body>a[3][1]` vs clone `html>body>a[2][1]`. capture-build strips non-rendered `<script>` siblings, so the element's index shifts by one (LEARNINGS #23: a measurement must be invariant under the build's own transforms — this path is not). The candidate is weak anyway (`will-change: transform` only, no observed motion), and the clone's own discovery did record the same anchor at its shifted path."
+  },
+  "declared:platform-menu": {
+    "reason": "CSS transition declared on this element (300ms, delay 0ms, captured start state still in the markup). The clone carries the identical transition declaration and start state in its self-hosted CSS, so the transition reproduces whenever the page's own class/attribute change happens — but a static capture performs no such change, so clone-side discovery has no state change to observe."
+  },
+  "declared:mobile-menu": {
+    "reason": "CSS transition declared on this element (300ms, delay 0ms, captured start state still in the markup). The clone carries the identical transition declaration and start state in its self-hosted CSS, so the transition reproduces whenever the page's own class/attribute change happens — but a static capture performs no such change, so clone-side discovery has no state change to observe."
+  },
+  "declared:a.group/badge.inline-flex": {
+    "reason": "One-shot CSS animation `fade-soft` (600ms, delay 0ms) declared on this element. The clone reproduces it by construction — `@keyframes fade-soft` is present in the self-hosted captured stylesheet (motion pass tier introspected-css, verified statically) — but clone-side discovery attaches after the one-shot has already finished, so it has nothing left to observe; live's pre-navigation recorder caught it at startup. Not a missing behaviour: the same keyframes run on the clone."
+  },
+  "declared:span.block.animate-hero-first": {
+    "reason": "One-shot CSS animation `hero-line` (900ms, delay 50ms) declared on this element. The clone reproduces it by construction — `@keyframes hero-line` is present in the self-hosted captured stylesheet (motion pass tier introspected-css, verified statically) — but clone-side discovery attaches after the one-shot has already finished, so it has nothing left to observe; live's pre-navigation recorder caught it at startup. Not a missing behaviour: the same keyframes run on the clone."
+  },
+  "declared:span.block.animate-hero-line": {
+    "reason": "One-shot CSS animation `hero-line` (1000ms, delay 500ms) declared on this element. The clone reproduces it by construction — `@keyframes hero-line` is present in the self-hosted captured stylesheet (motion pass tier introspected-css, verified statically) — but clone-side discovery attaches after the one-shot has already finished, so it has nothing left to observe; live's pre-navigation recorder caught it at startup. Not a missing behaviour: the same keyframes run on the clone."
+  },
+  "declared:span>span>svg>path[0][0][0]": {
+    "reason": "One-shot CSS animation `quayside-draw` (1400ms, delay 1200ms) declared on this element. The clone reproduces it by construction — `@keyframes quayside-draw` is present in the self-hosted captured stylesheet (motion pass tier introspected-css, verified statically) — but clone-side discovery attaches after the one-shot has already finished, so it has nothing left to observe; live's pre-navigation recorder caught it at startup. Not a missing behaviour: the same keyframes run on the clone."
+  },
+  "declared:p.mt-6.max-w-[36rem]": {
+    "reason": "One-shot CSS animation `fade-soft` (600ms, delay 900ms) declared on this element. The clone reproduces it by construction — `@keyframes fade-soft` is present in the self-hosted captured stylesheet (motion pass tier introspected-css, verified statically) — but clone-side discovery attaches after the one-shot has already finished, so it has nothing left to observe; live's pre-navigation recorder caught it at startup. Not a missing behaviour: the same keyframes run on the clone."
+  },
+  "declared:div.mt-9.flex": {
+    "reason": "One-shot CSS animation `fade-soft` (600ms, delay 1050ms) declared on this element. The clone reproduces it by construction — `@keyframes fade-soft` is present in the self-hosted captured stylesheet (motion pass tier introspected-css, verified statically) — but clone-side discovery attaches after the one-shot has already finished, so it has nothing left to observe; live's pre-navigation recorder caught it at startup. Not a missing behaviour: the same keyframes run on the clone."
+  },
+  "declared:div.animate-fade-soft": {
+    "reason": "One-shot CSS animation `fade-soft` (600ms, delay 400ms) declared on this element. The clone reproduces it by construction — `@keyframes fade-soft` is present in the self-hosted captured stylesheet (motion pass tier introspected-css, verified statically) — but clone-side discovery attaches after the one-shot has already finished, so it has nothing left to observe; live's pre-navigation recorder caught it at startup. Not a missing behaviour: the same keyframes run on the clone."
+  },
+  "declared:customers-title": {
+    "reason": "CSS transition declared on this element (900ms, delay 0ms, captured start state still in the markup). The clone carries the identical transition declaration and start state in its self-hosted CSS, so the transition reproduces whenever the page's own class/attribute change happens — but a static capture performs no such change, so clone-side discovery has no state change to observe."
+  },
+  "declared:span.eyebrow.w-9": {
+    "reason": "CSS transition declared on this element (500ms, delay 0ms, captured start state still in the markup). The clone carries the identical transition declaration and start state in its self-hosted CSS, so the transition reproduces whenever the page's own class/attribute change happens — but a static capture performs no such change, so clone-side discovery has no state change to observe."
+  },
+  "declared:div.flex.justify-end": {
+    "reason": "CSS transition declared on this element (500ms, delay 0ms, captured start state still in the markup). The clone carries the identical transition declaration and start state in its self-hosted CSS, so the transition reproduces whenever the page's own class/attribute change happens — but a static capture performs no such change, so clone-side discovery has no state change to observe."
+  },
+  "declared:div.flex.items-end": {
+    "reason": "CSS transition declared on this element (500ms, delay 0ms, captured start state still in the markup). The clone carries the identical transition declaration and start state in its self-hosted CSS, so the transition reproduces whenever the page's own class/attribute change happens — but a static capture performs no such change, so clone-side discovery has no state change to observe."
+  },
+  "declared:span.flex.items-center": {
+    "reason": "One-shot CSS animation `fade-soft` (600ms, delay 0ms) declared on this element. The clone reproduces it by construction — `@keyframes fade-soft` is present in the self-hosted captured stylesheet (motion pass tier introspected-css, verified statically) — but clone-side discovery attaches after the one-shot has already finished, so it has nothing left to observe; live's pre-navigation recorder caught it at startup. Not a missing behaviour: the same keyframes run on the clone."
+  },
+  "declared:p.animate-fade-soft.text-[clamp(1.125rem,2.1vw,1.65rem)]": {
+    "reason": "One-shot CSS animation `fade-soft` (600ms, delay 0ms) declared on this element. The clone reproduces it by construction — `@keyframes fade-soft` is present in the self-hosted captured stylesheet (motion pass tier introspected-css, verified statically) — but clone-side discovery attaches after the one-shot has already finished, so it has nothing left to observe; live's pre-navigation recorder caught it at startup. Not a missing behaviour: the same keyframes run on the clone."
+  },
+  "declared:div.mb-8.space-y-1": {
+    "reason": "One-shot CSS animation `fade-soft` (600ms, delay 0ms) declared on this element. The clone reproduces it by construction — `@keyframes fade-soft` is present in the self-hosted captured stylesheet (motion pass tier introspected-css, verified statically) — but clone-side discovery attaches after the one-shot has already finished, so it has nothing left to observe; live's pre-navigation recorder caught it at startup. Not a missing behaviour: the same keyframes run on the clone."
+  },
+  "declared:div.pointer-events-none.absolute": {
+    "reason": "Marker-only candidate: the discovery pass flagged this element on a class marker alone — no animation-name and no transition is declared on it, and no motion was observed on live during the scroll sweep either. It is a decorative blurred backdrop (`pointer-events-none absolute`), not a behaviour awaiting reproduction."
+  },
+  "declared:div.max-w-xl.lg:col-span-5": {
+    "reason": "CSS transition declared on this element (900ms, delay 100ms, captured start state still in the markup). The clone carries the identical transition declaration and start state in its self-hosted CSS, so the transition reproduces whenever the page's own class/attribute change happens — but a static capture performs no such change, so clone-side discovery has no state change to observe."
+  },
+  "declared:span.animate-fade-soft.text-[20px]": {
+    "reason": "One-shot CSS animation `fade-soft` (600ms, delay 0ms) declared on this element. The clone reproduces it by construction — `@keyframes fade-soft` is present in the self-hosted captured stylesheet (motion pass tier introspected-css, verified statically) — but clone-side discovery attaches after the one-shot has already finished, so it has nothing left to observe; live's pre-navigation recorder caught it at startup. Not a missing behaviour: the same keyframes run on the clone."
+  },
+  "declared:blockquote.mt-7.animate-fade-soft": {
+    "reason": "One-shot CSS animation `fade-soft` (600ms, delay 0ms) declared on this element. The clone reproduces it by construction — `@keyframes fade-soft` is present in the self-hosted captured stylesheet (motion pass tier introspected-css, verified statically) — but clone-side discovery attaches after the one-shot has already finished, so it has nothing left to observe; live's pre-navigation recorder caught it at startup. Not a missing behaviour: the same keyframes run on the clone."
+  },
+  "declared:span.flex.animate-fade-soft": {
+    "reason": "One-shot CSS animation `fade-soft` (600ms, delay 0ms) declared on this element. The clone reproduces it by construction — `@keyframes fade-soft` is present in the self-hosted captured stylesheet (motion pass tier introspected-css, verified statically) — but clone-side discovery attaches after the one-shot has already finished, so it has nothing left to observe; live's pre-navigation recorder caught it at startup. Not a missing behaviour: the same keyframes run on the clone."
+  },
+  "declared:span.mt-2.block": {
+    "reason": "One-shot CSS animation `fade-soft` (600ms, delay 0ms) declared on this element. The clone reproduces it by construction — `@keyframes fade-soft` is present in the self-hosted captured stylesheet (motion pass tier introspected-css, verified statically) — but clone-side discovery attaches after the one-shot has already finished, so it has nothing left to observe; live's pre-navigation recorder caught it at startup. Not a missing behaviour: the same keyframes run on the clone."
+  },
+  "declared:span.flex.flex-col": {
+    "reason": "CSS transition declared on this element (1400ms, delay 0ms, captured start state still in the markup). The clone carries the identical transition declaration and start state in its self-hosted CSS, so the transition reproduces whenever the page's own class/attribute change happens — but a static capture performs no such change, so clone-side discovery has no state change to observe."
+  }
+}
