@@ -1,0 +1,74 @@
+{
+  "declared:span.pointer-events-none.absolute": {
+    "reason": "See reveal:span.pointer-events-none.absolute — a second span with the same two classes stayed at opacity 0 and its skewed matrix for every live sample. The instance that moved is that observed reveal row (the hero highlight). This instance has no separate measured end state."
+  },
+  "declared:div.relative.hidden": {
+    "reason": "Routing card. The class tokens matched a marker, but opacity, transform, filter, visibility, and display stayed constant for the whole live scroll sweep (display remained block). The clone keeps the captured card."
+  },
+  "declared:div.relative.translate-y-[24px]": {
+    "reason": "Output card reading “Output JSON / Output ready”. The translate utility is in the class list, but computed transform stayed none at every live sample. The clone keeps that captured style."
+  },
+  "declared:div.absolute.rounded-full": {
+    "reason": "Decorative blurred disc (opacity 0.55, blur 70px) with no animation name. Its snapshotted style never changed on the live sweep. The clone keeps the captured paint."
+  },
+  "declared:div.animate-[float-y_7.2s_ease-in-out_infinite]": {
+    "reason": "See reveal:div.animate-[float-y_7.2s_ease-in-out_infinite] — another Routing card with the same float-y class kept transform none at every live sample. The card that moved is the observed reveal row. Both use the captured float-y keyframes (translateY -12px at 50%)."
+  },
+  "declared:span.travel-dot.absolute": {
+    "reason": "See reveal:span.travel-dot.absolute — this travel dot stayed at opacity 0 and transform none for every live sample. offset-distance is not in the style snapshot. The dot whose opacity changed is the observed reveal row. Both use the captured travel keyframes."
+  },
+  "declared:div.animate-[float-y_6.8s_ease-in-out_infinite]": {
+    "reason": "See reveal:div.animate-[float-y_6.8s_ease-in-out_infinite] — the Integrations card with this same float-y class kept transform none at every live sample. The card that moved is the observed reveal row. Both use the captured float-y keyframes."
+  },
+  "declared:div.animate-[float-y_5.6s_ease-in-out_infinite]": {
+    "reason": "See reveal:div.animate-[float-y_5.6s_ease-in-out_infinite] — the Prompt card with this same float-y class kept transform none at every live sample. The card that moved is the observed reveal row. Both use the captured float-y keyframes."
+  },
+  "declared:span.ml-px.inline-block": {
+    "reason": "See reveal:span.ml-px.inline-block — this caret stayed at opacity 1 for every live sample. The caret whose opacity changed is the observed reveal row. Both use the captured caret-blink keyframes."
+  },
+  "declared:div.pointer-events-none.absolute": {
+    "reason": "See reveal:div.pointer-events-none.absolute — this blurred layer (opacity 0.25, blur 260px) did not change during the live sweep. The sibling that moved is the observed reveal row."
+  },
+  "declared:li.flex.items-center": {
+    "reason": "See mutation:li.flex.items-center — this Slack row’s snapshotted style never changed. A different li with the same two classes is the observed mutation. No separate end state was measured on this row."
+  },
+  "declared:span.block.size-4": {
+    "reason": "Class marker only: no animation name and no text. Opacity, transform, filter, visibility, and display stayed constant on the live sweep. The clone keeps the captured element."
+  },
+  "declared:span.size-1.5.rounded-full": {
+    "reason": "pulse-dot animates box-shadow only (0 0 #2a55d699 to 0 0 0 8px transparent). The discovery snapshot records opacity, transform, filter, visibility, and display, which stayed constant on live, so the row never became an observation. Both pages use the captured 1.8s pulse-dot rule."
+  },
+  "declared:li.flex.items-start": {
+    "reason": "Feed row “Refund requests up 38%…”. Class marker only. Its snapshotted style stayed constant on the live sweep. The clone keeps the captured row."
+  },
+  "declared:div.grid.transition-[grid-template-rows,opacity]": {
+    "reason": "See reveal:div.grid.transition-[grid-template-rows,opacity] — this process panel stayed at opacity 0 through the live sweep. The sweep scrolls and does not click steps, and live did not record a toggle on this panel. The panel that changed is the observed reveal and mutation rows. The clone keeps the captured open and closed grid-rows."
+  },
+  "declared:div.absolute.bottom-0": {
+    "reason": "Blurred glow (opacity 0.4, blur 18px) with no animation name. Its snapshotted style never changed on the live sweep. The clone keeps the captured paint."
+  },
+  "declared:span.absolute.left-0.5": {
+    "reason": "Class marker only, no text and no animation name. Its snapshotted style stayed constant on the live sweep. The clone keeps the captured element."
+  },
+  "declared:div.absolute.left-[38%]": {
+    "reason": "Blurred glow (opacity 0.8, blur 100px) with no animation name. Its snapshotted style never changed on the live sweep. The clone keeps the captured paint."
+  },
+  "declared:span.absolute.inset-x-0": {
+    "reason": "See reveal:span.absolute.inset-x-0 — this digit strip stayed on the identity matrix for every live sample. The strip that moved is the observed reveal row."
+  },
+  "declared:div.absolute.-right-1/3": {
+    "reason": "Blurred glow (opacity 0.55, blur 110px) with no animation name. Its snapshotted style never changed on the live sweep. The clone keeps the captured paint."
+  },
+  "declared:div.absolute.-bottom-1/4": {
+    "reason": "Blurred glow (opacity 0.8, blur 100px) with no animation name. Its snapshotted style never changed on the live sweep. The clone keeps the captured paint."
+  },
+  "declared:input.pointer-events-none.absolute": {
+    "reason": "Hidden input left at opacity 0. Class marker only. Its snapshotted style stayed constant on the live sweep. The clone keeps the captured control."
+  },
+  "declared:canvas.pointer-events-none.size-full": {
+    "reason": "Footer noise canvas. Computed style stays opacity 0.9 and blur 3px; the motion is pixel writes, which the style sweep does not record. Live left this declared rather than observed. The clone runs the same seeded painter from fixes.js."
+  },
+  "declared:html>body>a[6][1]": {
+    "reason": "Anchor with will-change:transform and no class. Transform stayed none for every live sample, so the hint was not a moving animation. The clone keeps the captured link."
+  }
+}

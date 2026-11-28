@@ -1,0 +1,989 @@
+{
+  "url": "http://127.0.0.1:61644/",
+  "viewport": {
+    "width": 1728,
+    "height": 982,
+    "dpr": 2
+  },
+  "mode": "CSS1Compat",
+  "discovery": {
+    "startedAt": "2026-11-28T07:04:49.248Z",
+    "endedAt": "2026-11-28T07:04:51.481Z",
+    "durationMs": 2232.7,
+    "documentHidden": false,
+    "scrollSweep": {
+      "from": 0,
+      "to": 12761,
+      "steps": 6,
+      "positions": [
+        0,
+        2127,
+        4254,
+        6381,
+        8507,
+        10634,
+        12761
+      ]
+    },
+    "observeMs": 1500,
+    "elementsScanned": 3377,
+    "staticCandidateCount": 176,
+    "keyframesFound": [
+      "marquee",
+      "caret-blink",
+      "spin-slow",
+      "float-y",
+      "bar-breathe",
+      "pulse-dot",
+      "orbit",
+      "travel",
+      "hero-breathe",
+      "glow-pulse",
+      "haze-drift",
+      "shimmer-sweep",
+      "grain-shift",
+      "spin",
+      "pulse",
+      "enter",
+      "exit"
+    ],
+    "hoverTriggersProbed": [],
+    "marqueeSelectorsProbed": [],
+    "earlyMotionRecorder": {
+      "ran": true,
+      "durationMs": 3359.9,
+      "rowsObserved": 0,
+      "strongRows": 0
+    },
+    "runner": {
+      "kitVersion": "0.18.0",
+      "mode": "cdp-launched",
+      "chromeVersion": "Chrome/158.0.8127.38",
+      "headless": true,
+      "profile": "temp",
+      "viewport": {
+        "width": 1728,
+        "height": 982,
+        "dpr": 2,
+        "sources": {
+          "width": "target.json",
+          "height": "live.json",
+          "dpr": "live.json"
+        }
+      },
+      "rafProbe": {
+        "frames": 31,
+        "ms": 701,
+        "hz": 62,
+        "attempts": 1
+      },
+      "animProbe": {
+        "expectedPxPerSec": 100,
+        "measuredPxPerSec": 96.33
+      }
+    }
+  },
+  "behaviors": {
+    "reveal:div.absolute.inset-0": {
+      "trigger": "scroll-sweep",
+      "kind": "class-toggle-or-style-mutation",
+      "selector": "div>main>section:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)",
+      "hints": [
+        "class-marker",
+        "will-change:transform"
+      ],
+      "temporal": {
+        "trigger": "scroll-sweep",
+        "reason": "computed style changed during the measured scroll sweep and returned to its start state"
+      },
+      "measured": {
+        "before": {
+          "opacity": 1,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "after": {
+          "opacity": 1,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "during": {
+          "atY": 2127,
+          "snapshot": {
+            "opacity": 0,
+            "transform": "matrix(1, 0, 0, 1, 0, -260.391)",
+            "filter": "none",
+            "visibility": "visible",
+            "display": "block"
+          }
+        },
+        "changedDuringSweep": true,
+        "returnedToStart": true,
+        "maxChangedProperties": 2,
+        "sampleCount": 7,
+        "mutatedDuringSweep": true
+      }
+    },
+    "mutation:span.inline-block.text-white": {
+      "trigger": "mutation",
+      "kind": "observed-mutation",
+      "selector": "main>section:nth-of-type(3)>h2>span:nth-of-type(1)>span:nth-of-type(1)",
+      "measured": {
+        "after": {
+          "opacity": 0.15,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "sampleCount": 2
+      }
+    },
+    "mutation:span.inline-block.text-electric": {
+      "trigger": "mutation",
+      "kind": "observed-mutation",
+      "selector": "main>section:nth-of-type(3)>h2>span:nth-of-type(4)>span:nth-of-type(1)",
+      "measured": {
+        "after": {
+          "opacity": 0.15,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "sampleCount": 2
+      }
+    },
+    "mutation:span.inline-flex.h-[72px]": {
+      "trigger": "mutation",
+      "kind": "observed-mutation",
+      "selector": "main>section:nth-of-type(3)>h2>span:nth-of-type(1)>span:nth-of-type(7)",
+      "measured": {
+        "after": {
+          "opacity": 0,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "flex"
+        },
+        "sampleCount": 2
+      }
+    },
+    "mutation:span.block.shrink-0": {
+      "trigger": "mutation",
+      "kind": "observed-mutation",
+      "selector": "section:nth-of-type(3)>h2>span:nth-of-type(1)>span:nth-of-type(7)>span",
+      "measured": {
+        "after": {
+          "opacity": 1,
+          "transform": "matrix(0.391259, 0.0831647, -0.0831647, 0.391259, 0, 0)",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "sampleCount": 2
+      }
+    }
+  },
+  "declared": {
+    "declared:div.film-grain.absolute": {
+      "hints": [
+        "animation-name:grain-shift",
+        "class-marker"
+      ],
+      "temporal": {
+        "candidate": "strong",
+        "kind": "css-animation",
+        "trigger": "load",
+        "animationName": "grain-shift",
+        "durationMs": 1100,
+        "delayMs": 0,
+        "easing": "steps(8)",
+        "iterationCount": "infinite",
+        "signals": [
+          "animation-name:grain-shift"
+        ],
+        "reason": "named CSS animation grain-shift with 1100ms duration"
+      },
+      "startState": {
+        "opacity": 0.28,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "block"
+      },
+      "text": null
+    },
+    "declared:span.pointer-events-none.absolute": {
+      "hints": [
+        "transition-from-start-state"
+      ],
+      "temporal": {
+        "candidate": "weak",
+        "mechanism": "css-transition",
+        "durationMs": 650,
+        "delayMs": 0,
+        "easing": "cubic-bezier(0.7, 0, 0.2, 1)",
+        "signals": [
+          "transition-from-start-state"
+        ]
+      },
+      "startState": {
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 193, -2)",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "block"
+      },
+      "text": "Agent / scout"
+    },
+    "declared:div.relative.hidden": {
+      "hints": [
+        "class-marker"
+      ],
+      "startState": {
+        "opacity": 1,
+        "transform": "none",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "block"
+      },
+      "text": "RoutingI’am not sure which plan is right for me. Can you hel"
+    },
+    "declared:div.animate-[float-y_6.4s_ease-in-out_infinite]": {
+      "hints": [
+        "animation-name:float-y",
+        "class-marker"
+      ],
+      "temporal": {
+        "candidate": "strong",
+        "kind": "css-animation",
+        "trigger": "load",
+        "animationName": "float-y",
+        "durationMs": 6400,
+        "delayMs": 0,
+        "easing": "ease-in-out",
+        "iterationCount": "infinite",
+        "signals": [
+          "animation-name:float-y"
+        ],
+        "reason": "named CSS animation float-y with 6400ms duration"
+      },
+      "startState": {
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "block"
+      },
+      "text": "RoutingI’am not sure which plan is right for me. Can you hel"
+    },
+    "declared:span.travel-dot.absolute": {
+      "hints": [
+        "animation-name:travel"
+      ],
+      "temporal": {
+        "candidate": "strong",
+        "kind": "css-animation",
+        "trigger": "load",
+        "animationName": "travel",
+        "durationMs": 2600,
+        "delayMs": 0,
+        "easing": "cubic-bezier(0.65, 0, 0.35, 1)",
+        "iterationCount": "infinite",
+        "signals": [
+          "animation-name:travel"
+        ],
+        "reason": "named CSS animation travel with 2600ms duration"
+      },
+      "startState": {
+        "opacity": 0,
+        "transform": "none",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "block"
+      },
+      "text": null
+    },
+    "declared:div.relative.translate-y-[24px]": {
+      "hints": [
+        "class-marker"
+      ],
+      "startState": {
+        "opacity": 1,
+        "transform": "none",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "block"
+      },
+      "text": "OutputJSONOutput ready"
+    },
+    "declared:div.animate-[float-y_7.2s_ease-in-out_infinite]": {
+      "hints": [
+        "animation-name:float-y",
+        "class-marker"
+      ],
+      "temporal": {
+        "candidate": "strong",
+        "kind": "css-animation",
+        "trigger": "load",
+        "animationName": "float-y",
+        "durationMs": 7200,
+        "delayMs": 0,
+        "easing": "ease-in-out",
+        "iterationCount": "infinite",
+        "signals": [
+          "animation-name:float-y"
+        ],
+        "reason": "named CSS animation float-y with 7200ms duration"
+      },
+      "startState": {
+        "opacity": 1,
+        "transform": "none",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "block"
+      },
+      "text": "OutputJSONOutput ready"
+    },
+    "declared:div.pointer-events-none.absolute": {
+      "hints": [
+        "animation-name:spin-slow",
+        "class-marker"
+      ],
+      "temporal": {
+        "candidate": "strong",
+        "kind": "css-animation",
+        "trigger": "load",
+        "animationName": "spin-slow",
+        "durationMs": 38000,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterationCount": "infinite",
+        "signals": [
+          "animation-name:spin-slow"
+        ],
+        "reason": "named CSS animation spin-slow with 38000ms duration"
+      },
+      "startState": {
+        "opacity": 0.6,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)",
+        "filter": "blur(16px)",
+        "visibility": "visible",
+        "display": "block"
+      },
+      "text": null
+    },
+    "declared:div.animate-[float-y_5.6s_ease-in-out_infinite]": {
+      "hints": [
+        "animation-name:float-y",
+        "class-marker"
+      ],
+      "temporal": {
+        "candidate": "strong",
+        "kind": "css-animation",
+        "trigger": "load",
+        "animationName": "float-y",
+        "durationMs": 5600,
+        "delayMs": 0,
+        "easing": "ease-in-out",
+        "iterationCount": "infinite",
+        "signals": [
+          "animation-name:float-y"
+        ],
+        "reason": "named CSS animation float-y with 5600ms duration"
+      },
+      "startState": {
+        "opacity": 1,
+        "transform": "none",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "block"
+      },
+      "text": "PromptDescribe your pr|Deep SearchThinkEdit Image"
+    },
+    "declared:span.ml-px.inline-block": {
+      "hints": [
+        "animation-name:caret-blink",
+        "class-marker"
+      ],
+      "temporal": {
+        "candidate": "strong",
+        "kind": "css-animation",
+        "trigger": "load",
+        "animationName": "caret-blink",
+        "durationMs": 1000,
+        "delayMs": 0,
+        "easing": "steps(1)",
+        "iterationCount": "infinite",
+        "signals": [
+          "animation-name:caret-blink"
+        ],
+        "reason": "named CSS animation caret-blink with 1000ms duration"
+      },
+      "startState": {
+        "opacity": 1,
+        "transform": "none",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "inline-block"
+      },
+      "text": "|"
+    },
+    "declared:div.animate-[float-y_6.8s_ease-in-out_infinite]": {
+      "hints": [
+        "animation-name:float-y",
+        "class-marker"
+      ],
+      "temporal": {
+        "candidate": "strong",
+        "kind": "css-animation",
+        "trigger": "load",
+        "animationName": "float-y",
+        "durationMs": 6800,
+        "delayMs": 0,
+        "easing": "ease-in-out",
+        "iterationCount": "infinite",
+        "signals": [
+          "animation-name:float-y"
+        ],
+        "reason": "named CSS animation float-y with 6800ms duration"
+      },
+      "startState": {
+        "opacity": 1,
+        "transform": "none",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "block"
+      },
+      "text": "ModelClaude Fable 5.2Built for deep reasoning and long agent"
+    },
+    "declared:div.absolute.rounded-full": {
+      "hints": [
+        "class-marker"
+      ],
+      "startState": {
+        "opacity": 0.55,
+        "transform": "none",
+        "filter": "blur(70px)",
+        "visibility": "visible",
+        "display": "block"
+      },
+      "text": null
+    },
+    "declared:div.animate-[float-y_7.6s_ease-in-out_infinite]": {
+      "hints": [
+        "animation-name:float-y",
+        "class-marker"
+      ],
+      "temporal": {
+        "candidate": "strong",
+        "kind": "css-animation",
+        "trigger": "load",
+        "animationName": "float-y",
+        "durationMs": 7600,
+        "delayMs": 0,
+        "easing": "ease-in-out",
+        "iterationCount": "infinite",
+        "signals": [
+          "animation-name:float-y"
+        ],
+        "reason": "named CSS animation float-y with 7600ms duration"
+      },
+      "startState": {
+        "opacity": 1,
+        "transform": "none",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "block"
+      },
+      "text": "IntegrationsNotionSlackLinearSend voice-generated alerts dir"
+    },
+    "declared:ul.marquee-track.flex": {
+      "hints": [
+        "animation-name:marquee",
+        "class-marker"
+      ],
+      "temporal": {
+        "candidate": "strong",
+        "kind": "css-animation",
+        "trigger": "load",
+        "animationName": "marquee",
+        "durationMs": 40000,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterationCount": "infinite",
+        "signals": [
+          "animation-name:marquee"
+        ],
+        "reason": "named CSS animation marquee with 40000ms duration"
+      },
+      "startState": {
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "flex"
+      },
+      "text": "DropboxstripeSpotifyOutreachDiscordhotjarLatticeDropboxstrip"
+    },
+    "declared:li.flex.items-center": {
+      "hints": [
+        "class-marker"
+      ],
+      "startState": {
+        "opacity": 1,
+        "transform": "none",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "flex"
+      },
+      "text": "SlackPost updates and approvals straight into the right chan"
+    },
+    "declared:span.block.size-4": {
+      "hints": [
+        "class-marker"
+      ],
+      "startState": {
+        "opacity": 1,
+        "transform": "none",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "block"
+      },
+      "text": null
+    },
+    "declared:div.relative.w-full": {
+      "hints": [
+        "animation-name:float-y",
+        "class-marker"
+      ],
+      "temporal": {
+        "candidate": "strong",
+        "kind": "css-animation",
+        "trigger": "load",
+        "animationName": "float-y",
+        "durationMs": 7000,
+        "delayMs": 0,
+        "easing": "ease-in-out",
+        "iterationCount": "infinite",
+        "signals": [
+          "animation-name:float-y"
+        ],
+        "reason": "named CSS animation float-y with 7000ms duration"
+      },
+      "startState": {
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "block"
+      },
+      "text": "ReasoningHotGPT-6.2 AstraThe new standard for multistep prof"
+    },
+    "declared:span.size-1.5.rounded-full": {
+      "hints": [
+        "animation-name:pulse-dot",
+        "class-marker"
+      ],
+      "temporal": {
+        "candidate": "strong",
+        "kind": "css-animation",
+        "trigger": "load",
+        "animationName": "pulse-dot",
+        "durationMs": 1800,
+        "delayMs": 0,
+        "easing": "ease-out",
+        "iterationCount": "infinite",
+        "signals": [
+          "animation-name:pulse-dot"
+        ],
+        "reason": "named CSS animation pulse-dot with 1800ms duration"
+      },
+      "startState": {
+        "opacity": 1,
+        "transform": "none",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "block"
+      },
+      "text": null
+    },
+    "declared:span.flex-1.origin-bottom": {
+      "hints": [
+        "animation-name:bar-breathe",
+        "class-marker"
+      ],
+      "temporal": {
+        "candidate": "strong",
+        "kind": "css-animation",
+        "trigger": "load",
+        "animationName": "bar-breathe",
+        "durationMs": 2400,
+        "delayMs": 0,
+        "easing": "ease-in-out",
+        "iterationCount": "infinite",
+        "signals": [
+          "animation-name:bar-breathe"
+        ],
+        "reason": "named CSS animation bar-breathe with 2400ms duration"
+      },
+      "startState": {
+        "opacity": 0.571,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "block"
+      },
+      "text": null
+    },
+    "declared:li.flex.items-start": {
+      "hints": [
+        "class-marker"
+      ],
+      "startState": {
+        "opacity": 1,
+        "transform": "none",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "flex"
+      },
+      "text": "Refund requests up 38% in the last hourFlagged to finance09:"
+    },
+    "declared:div.grid.transition-[grid-template-rows,opacity]": {
+      "hints": [
+        "class-marker",
+        "transition-from-start-state"
+      ],
+      "temporal": {
+        "candidate": "weak",
+        "mechanism": "css-transition",
+        "durationMs": 700,
+        "delayMs": 0,
+        "easing": "cubic-bezier(0.65, 0, 0.35, 1)",
+        "signals": [
+          "transition-from-start-state"
+        ]
+      },
+      "startState": {
+        "opacity": 0,
+        "transform": "none",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "grid"
+      },
+      "text": "Each task becomes a plain-language playbook with clear rules"
+    },
+    "declared:div.absolute.bottom-0": {
+      "hints": [
+        "class-marker"
+      ],
+      "startState": {
+        "opacity": 0.4,
+        "transform": "none",
+        "filter": "blur(18px)",
+        "visibility": "visible",
+        "display": "block"
+      },
+      "text": null
+    },
+    "declared:ul>li>span>svg[0][0][0]": {
+      "hints": [
+        "animation-name:spin",
+        "transition-from-start-state"
+      ],
+      "temporal": {
+        "candidate": "strong",
+        "kind": "css-animation",
+        "trigger": "load",
+        "animationName": "spin",
+        "durationMs": 1000,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterationCount": "infinite",
+        "signals": [
+          "animation-name:spin"
+        ],
+        "reason": "named CSS animation spin with 1000ms duration"
+      },
+      "startState": {
+        "opacity": 0,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "block"
+      },
+      "text": null
+    },
+    "declared:ul>li>span>svg[0][0][1]": {
+      "hints": [
+        "animation-name:spin"
+      ],
+      "temporal": {
+        "candidate": "strong",
+        "kind": "css-animation",
+        "trigger": "load",
+        "animationName": "spin",
+        "durationMs": 1000,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterationCount": "infinite",
+        "signals": [
+          "animation-name:spin"
+        ],
+        "reason": "named CSS animation spin with 1000ms duration"
+      },
+      "startState": {
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "block"
+      },
+      "text": null
+    },
+    "declared:ul>li>span>svg[0][0][2]": {
+      "hints": [
+        "animation-name:spin"
+      ],
+      "temporal": {
+        "candidate": "strong",
+        "kind": "css-animation",
+        "trigger": "load",
+        "animationName": "spin",
+        "durationMs": 1000,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterationCount": "infinite",
+        "signals": [
+          "animation-name:spin"
+        ],
+        "reason": "named CSS animation spin with 1000ms duration"
+      },
+      "startState": {
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "block"
+      },
+      "text": null
+    },
+    "declared:ul>li>span>svg[0][0][3]": {
+      "hints": [
+        "animation-name:spin"
+      ],
+      "temporal": {
+        "candidate": "strong",
+        "kind": "css-animation",
+        "trigger": "load",
+        "animationName": "spin",
+        "durationMs": 1000,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterationCount": "infinite",
+        "signals": [
+          "animation-name:spin"
+        ],
+        "reason": "named CSS animation spin with 1000ms duration"
+      },
+      "startState": {
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "block"
+      },
+      "text": null
+    },
+    "declared:span.inline-flex": {
+      "hints": [
+        "animation-name:orbit"
+      ],
+      "temporal": {
+        "candidate": "strong",
+        "kind": "css-animation",
+        "trigger": "load",
+        "animationName": "orbit",
+        "durationMs": 9000,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterationCount": "infinite",
+        "signals": [
+          "animation-name:orbit"
+        ],
+        "reason": "named CSS animation orbit with 9000ms duration"
+      },
+      "startState": {
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 4, 0)",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "flex"
+      },
+      "text": "Next.js"
+    },
+    "declared:span.absolute.left-0.5": {
+      "hints": [
+        "class-marker"
+      ],
+      "startState": {
+        "opacity": 1,
+        "transform": "none",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "block"
+      },
+      "text": null
+    },
+    "declared:span.absolute.inset-x-0": {
+      "hints": [
+        "class-marker",
+        "will-change:transform",
+        "transition-from-start-state"
+      ],
+      "temporal": {
+        "candidate": "weak",
+        "mechanism": "css-transition",
+        "durationMs": 1600,
+        "delayMs": 0,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)",
+        "signals": [
+          "transition-from-start-state"
+        ]
+      },
+      "startState": {
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, -652.8)",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "flex"
+      },
+      "text": "0123456789012345678901234567890123456789"
+    },
+    "declared:div.absolute.left-[38%]": {
+      "hints": [
+        "class-marker"
+      ],
+      "startState": {
+        "opacity": 0.8,
+        "transform": "none",
+        "filter": "blur(100px)",
+        "visibility": "visible",
+        "display": "block"
+      },
+      "text": null
+    },
+    "declared:div.absolute.-right-1/3": {
+      "hints": [
+        "class-marker"
+      ],
+      "startState": {
+        "opacity": 0.55,
+        "transform": "none",
+        "filter": "blur(110px)",
+        "visibility": "visible",
+        "display": "block"
+      },
+      "text": null
+    },
+    "declared:div.absolute.-bottom-1/4": {
+      "hints": [
+        "class-marker"
+      ],
+      "startState": {
+        "opacity": 0.8,
+        "transform": "none",
+        "filter": "blur(100px)",
+        "visibility": "visible",
+        "display": "block"
+      },
+      "text": null
+    },
+    "declared:div.absolute.-left-[6%]": {
+      "hints": [
+        "animation-name:haze-drift",
+        "class-marker"
+      ],
+      "temporal": {
+        "candidate": "strong",
+        "kind": "css-animation",
+        "trigger": "load",
+        "animationName": "haze-drift",
+        "durationMs": 16000,
+        "delayMs": 0,
+        "easing": "ease-in-out",
+        "iterationCount": "infinite",
+        "signals": [
+          "animation-name:haze-drift"
+        ],
+        "reason": "named CSS animation haze-drift with 16000ms duration"
+      },
+      "startState": {
+        "opacity": 0.6,
+        "transform": "matrix(1, 0, 0, 1, -23.4, 0)",
+        "filter": "blur(100px)",
+        "visibility": "visible",
+        "display": "block"
+      },
+      "text": null
+    },
+    "declared:span.inline-block.will-change-[filter,transform]": {
+      "hints": [
+        "class-marker",
+        "will-change:filter, transform"
+      ],
+      "startState": {
+        "opacity": 1,
+        "transform": "none",
+        "filter": "blur(0px)",
+        "visibility": "visible",
+        "display": "inline-block"
+      },
+      "text": "D"
+    },
+    "declared:input.pointer-events-none.absolute": {
+      "hints": [
+        "class-marker"
+      ],
+      "startState": {
+        "opacity": 0,
+        "transform": "none",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "block"
+      },
+      "text": null
+    },
+    "declared:canvas.pointer-events-none.size-full": {
+      "hints": [
+        "class-marker"
+      ],
+      "startState": {
+        "opacity": 0.9,
+        "transform": "none",
+        "filter": "blur(3px)",
+        "visibility": "visible",
+        "display": "block"
+      },
+      "text": null
+    },
+    "declared:html>body>a[5][1]": {
+      "hints": [
+        "will-change:transform"
+      ],
+      "startState": {
+        "opacity": 1,
+        "transform": "none",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "block"
+      },
+      "text": null
+    }
+  }
+}

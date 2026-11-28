@@ -1,0 +1,85 @@
+{
+  "schema": "pingfusi/motion-pass@1",
+  "at": "2026-11-28T06:55:32.657Z",
+  "target": "nexagent",
+  "ok": true,
+  "doc": {
+    "file": "targets/nexagent/motion-doc.json",
+    "sha256_16": "1e7c3e53ef093364"
+  },
+  "tracks": {
+    "total": 48,
+    "cssInherited": 47,
+    "playersApplied": 0,
+    "skipped": 1
+  },
+  "ownerProbe": {
+    "mode": "ran",
+    "changed": [],
+    "elements": 0
+  },
+  "replay": null,
+  "items": {
+    "schema": "pingfusi/motion-items@2",
+    "ids": [
+      "pass-transition-842ebb46",
+      "pass-css-2075b2b8",
+      "pass-css-7aaf86fe",
+      "pass-css-a88d13b3",
+      "pass-css-3ad76b40",
+      "pass-css-05aa94eb",
+      "pass-css-fa5bff23",
+      "pass-css-a7940b78",
+      "pass-css-0427b740",
+      "pass-css-8bd21dc2",
+      "pass-css-cdc9527c",
+      "pass-css-8ef945a5",
+      "pass-css-61e7927c",
+      "pass-css-1b1e28b0",
+      "pass-css-7871d03d",
+      "pass-css-3ab413f9",
+      "pass-css-886527b4",
+      "pass-css-d9236736",
+      "pass-css-72339a36",
+      "pass-css-1b5612c1",
+      "pass-css-c57c3711",
+      "pass-css-829c70e8",
+      "pass-css-aae6e530",
+      "pass-css-5ae76bde",
+      "pass-css-a31b9498",
+      "pass-css-4e1541f7",
+      "pass-css-f1673a9f",
+      "pass-css-8d1f9ca8",
+      "pass-css-402f3bef",
+      "pass-css-c3be8f69",
+      "pass-css-2798394d",
+      "pass-css-52ba5917",
+      "pass-css-43e60dbd",
+      "pass-css-6af18ed6",
+      "pass-css-4a80e0cc",
+      "pass-css-284e5aa7",
+      "pass-css-c680f629",
+      "pass-css-380ac77c",
+      "pass-css-186027e6",
+      "pass-css-8bc01a7f",
+      "pass-css-4dcc0e9a",
+      "pass-css-89bc34cb",
+      "pass-css-31da59f1",
+      "pass-css-b0ae7992",
+      "pass-waapi-47927660"
+    ]
+  },
+  "assets": [],
+  "skipped": [
+    {
+      "track": "t-67dafc31842d",
+      "selector": "div>main>section:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)",
+      "tier": "introspected-waapi",
+      "reason": "view-linked — no time-based player form (receipted; the input linkage cannot be reproduced by a clock)"
+    }
+  ],
+  "warnings": [
+    "introspected-waapi track on div>main>section:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1) is view-linked — skipped (no time-based player form)"
+  ],
+  "summary": "48 track(s), 47 css-inherited, 0 player-applied, 1 skipped, 1 warning(s) — receipts and warnings only; motion never fails a build"
+}

@@ -31,6 +31,7 @@ npm run dev:flowcraft
 npm run dev:kerning
 npm run dev:liquid-type
 npm run dev:membrane
+npm run dev:nexagent
 npm run dev:onda
 npm run dev:peelmark
 npm run dev:quayside
@@ -46,6 +47,7 @@ npm run dev:quayside
 | Kerning | `@templates/kerning` | 随机端口 3100–3200（见启动日志） | `apps/kerning/dist/` |
 | Liquid Type | `@templates/liquid-type` | 随机端口 3100–3200（见启动日志） | `apps/liquid-type/dist/` |
 | Membrane | `@templates/membrane` | 随机端口 3100–3200（见启动日志） | `apps/membrane/dist/` |
+| Nexagent | `@templates/nexagent` | 随机端口 3100–3200（见启动日志） | `apps/nexagent/dist/` |
 | Onda Studio | `@templates/onda` | 随机端口 3100–3200（见启动日志） | `apps/onda/dist/` |
 | Peelmark | `@templates/peelmark` | 随机端口 3100–3200（见启动日志） | `apps/peelmark/dist/` |
 | Quayside | `@templates/quayside` | 随机端口 3100–3200（见启动日志） | `apps/quayside/dist/` |

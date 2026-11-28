@@ -23,6 +23,7 @@
     "dev:liquid-type": "npm run dev --workspace=@templates/liquid-type",
     "dev:manila": "npm run dev --workspace=@templates/manila",
     "dev:membrane": "npm run dev --workspace=@templates/membrane",
+    "dev:nexagent": "npm run dev --workspace=@templates/nexagent",
     "dev:novair": "npm run dev --workspace=@templates/novair",
     "dev:onda": "npm run dev --workspace=@templates/onda",
     "dev:peelmark": "npm run dev --workspace=@templates/peelmark",

@@ -1,0 +1,16 @@
+{
+  "name": "@templates/nexagent",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Nexagent template cloned with CopyAnything (pingfusi).",
+  "config": {
+    "siteRoot": "targets/nexagent/clone",
+    "checkRoutes": false
+  },
+  "scripts": {
+    "dev": "node ../../scripts/static-site.mjs serve",
+    "start": "node ../../scripts/static-site.mjs serve",
+    "build": "node ../../scripts/static-site.mjs build",
+    "check": "node ../../scripts/static-site.mjs check"
+  }
+}

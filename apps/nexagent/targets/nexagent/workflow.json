@@ -1,0 +1,126 @@
+{
+  "name": "nexagent",
+  "url": "https://nexagent-template.modulify.website/",
+  "width": 1728,
+  "createdAt": "2026-11-28T06:08:17.971Z",
+  "phaseOrder": [
+    "target",
+    "assets",
+    "measure",
+    "build",
+    "visual",
+    "coverage",
+    "strict",
+    "behavior",
+    "review",
+    "done"
+  ],
+  "phases": {
+    "target": {
+      "status": "pass",
+      "kind": "machine",
+      "runId": "59a32978fc",
+      "sha256": "4cda8681577c1728",
+      "evidence": "target.json pins https://nexagent-template.modulify.website/ at 1728px",
+      "ts": "2026-11-28T06:08:22.487Z",
+      "forced": false,
+      "blocked": false,
+      "overrode": []
+    },
+    "assets": {
+      "status": "pass",
+      "kind": "attested",
+      "runId": "a455f527ed",
+      "sha256": "f04881a78f49327d",
+      "evidence": "capture-build self-hosted 20 woff2 fonts; every file starts with wOF2. 135 media files saved under clone/assets/media. Icons are captured inline SVG (lucide), not redrawn.",
+      "ts": "2026-11-28T06:14:22.174Z",
+      "forced": false,
+      "blocked": false,
+      "overrode": []
+    },
+    "measure": {
+      "status": "pass",
+      "kind": "machine",
+      "runId": "ea3e4798f9",
+      "sha256": "14c825312277498b",
+      "evidence": "capture-run wrote live.json at 1728px: 2256 leaves, settle stable true, scrolledTo 13743, imagesPending 0, 45 animations phase-frozen.",
+      "ts": "2026-11-28T06:14:22.305Z",
+      "forced": false,
+      "blocked": false,
+      "overrode": []
+    },
+    "build": {
+      "status": "pass",
+      "kind": "machine",
+      "runId": "2eb98e889c",
+      "sha256": "0014a8991fc14792",
+      "evidence": "capture-build wrote clone/index.html from settled dom.html (doctype standards, 2 CSS, 20 woff2, 135 media). Recapture measured 2256 clone leaves at 1728x982 @2x, settle stable.",
+      "ts": "2026-11-28T06:15:44.972Z",
+      "forced": false,
+      "blocked": false,
+      "overrode": []
+    },
+    "visual": {
+      "status": "pass",
+      "kind": "machine",
+      "runId": "e64bd02cf2",
+      "sha256": "d1102fe32d12e037",
+      "evidence": "clone-only recapture after fixes.js freeze hook. pixel-diff --visual 31123/31123 within 0.5px. Highlight pinned to live.json mid-transition pose (themselves geometry, Agent / scout label), film-grain translate(-17.28px, 11.84px), delayed travel-dot offset-distance 100%. live.json unchanged (mtime 14:15:05).",
+      "ts": "2026-11-28T06:56:45.474Z",
+      "forced": false,
+      "blocked": false,
+      "overrode": []
+    },
+    "coverage": {
+      "status": "pass",
+      "kind": "machine",
+      "runId": "425383aa6e",
+      "sha256": "7163128fdb7f0ee3",
+      "evidence": "gate coverage PASS: all 2256 enumerated painted leaves are covered. Same clone.json as the visual pass (2256 leaves, settle stable).",
+      "ts": "2026-11-28T06:56:54.748Z",
+      "forced": false,
+      "blocked": false,
+      "overrode": []
+    },
+    "strict": {
+      "status": "pass",
+      "kind": "machine",
+      "runId": "310a133f70",
+      "sha256": "d1102fe32d12e037",
+      "evidence": "gate strict PASS: 0 structural deltas on the same live.json/clone.json pair as the visual pass (31123 comparisons, 0 fails).",
+      "ts": "2026-11-28T06:56:59.638Z",
+      "forced": false,
+      "blocked": false,
+      "overrode": []
+    },
+    "behavior": {
+      "status": "pass",
+      "kind": "machine",
+      "runId": "cfcf8be25a",
+      "sha256": "5609e3374d9b3fc8",
+      "evidence": "behavior gate exit 0 after post-park behavior-capture: 5 scroll-driven rows within tolerance, 19 temporal rows satisfied by motion receipts, 24 declared rows excused because the live sweep recorded no style change on those instances. Temporal reveal/mutation rows were not written into behavior-deviations.json.",
+      "ts": "2026-11-28T07:13:47.153Z",
+      "forced": false,
+      "blocked": false,
+      "overrode": []
+    },
+    "review": {
+      "status": "pending",
+      "kind": "machine",
+      "runId": null,
+      "sha256": null,
+      "evidence": null,
+      "ts": null,
+      "forced": false
+    },
+    "done": {
+      "status": "pending",
+      "kind": "machine",
+      "runId": null,
+      "sha256": null,
+      "evidence": null,
+      "ts": null,
+      "forced": false
+    }
+  }
+}
