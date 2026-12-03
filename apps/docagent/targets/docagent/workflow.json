@@ -1,0 +1,126 @@
+{
+  "name": "docagent",
+  "url": "https://docagent-template.modulify.website/",
+  "width": 1728,
+  "createdAt": "2026-12-02T09:14:41.977Z",
+  "phaseOrder": [
+    "target",
+    "assets",
+    "measure",
+    "build",
+    "visual",
+    "coverage",
+    "strict",
+    "behavior",
+    "review",
+    "done"
+  ],
+  "phases": {
+    "target": {
+      "status": "pass",
+      "kind": "machine",
+      "runId": "bff6b86a13",
+      "sha256": "0424f07b64af0fc1",
+      "evidence": "target.json records https://docagent-template.modulify.website/ at 1728px",
+      "ts": "2026-12-02T09:14:50.907Z",
+      "forced": false,
+      "blocked": false,
+      "overrode": []
+    },
+    "assets": {
+      "status": "pass",
+      "kind": "attested",
+      "runId": "18efc07e5a",
+      "sha256": "3dee6e48d3204ab0",
+      "evidence": "13 woff2 fonts captured from the live page, each with wOF2 magic. Two stylesheets self-hosted. No img/video media; icons and marks are inline SVG from the captured DOM, not redrawn.",
+      "ts": "2026-12-02T09:20:13.592Z",
+      "forced": false,
+      "blocked": false,
+      "overrode": []
+    },
+    "measure": {
+      "status": "pass",
+      "kind": "machine",
+      "runId": "0ef73b565a",
+      "sha256": "657eb264b2ef10a3",
+      "evidence": "live.json measures 1423 elements at 1728px, dpr 2, height 982. Capture settled stable:true, scrolledTo 14806, imagesPending 0.",
+      "ts": "2026-12-02T09:39:27.195Z",
+      "forced": false,
+      "blocked": false,
+      "overrode": []
+    },
+    "build": {
+      "status": "pass",
+      "kind": "machine",
+      "runId": "84b808bd3c",
+      "sha256": "5322a23663405584",
+      "evidence": "capture-build --fixes wrote clone/index.html from dom.html (285373 bytes, standards mode). 2 stylesheets and 13 woff2 fonts self-hosted. fixes.js wired. clone.json recaptured at 1728px: 1423 leaves, settle stable, scrolledTo 14806.",
+      "ts": "2026-12-02T09:44:46.640Z",
+      "forced": false,
+      "blocked": false,
+      "overrode": []
+    },
+    "visual": {
+      "status": "pass",
+      "kind": "machine",
+      "runId": "44d590fd53",
+      "sha256": "5322a23663405584",
+      "evidence": "score --visual PASS 0/9400 at 1728px. Trailing-space text nodes split in fixes.js. 753 unfreezable rAF marks excluded and receipted.",
+      "ts": "2026-12-02T09:44:55.129Z",
+      "forced": false,
+      "blocked": false,
+      "overrode": []
+    },
+    "coverage": {
+      "status": "pass",
+      "kind": "machine",
+      "runId": "40eace46ed",
+      "sha256": "acbe0eff0202eec8",
+      "evidence": "coverage gate passed against clone.json: every painted leaf in coverage.json is measured at 1728px.",
+      "ts": "2026-12-02T09:44:55.192Z",
+      "forced": false,
+      "blocked": false,
+      "overrode": []
+    },
+    "strict": {
+      "status": "pass",
+      "kind": "machine",
+      "runId": "1db518c6d1",
+      "sha256": "5322a23663405584",
+      "evidence": "strict score 0/32018 fails at 1728px. Same capture as the visual pass.",
+      "ts": "2026-12-02T09:44:55.273Z",
+      "forced": false,
+      "blocked": false,
+      "overrode": []
+    },
+    "behavior": {
+      "status": "pass",
+      "kind": "machine",
+      "runId": "57350d9ad8",
+      "sha256": "147c5ac7db3e60d9",
+      "evidence": "behavior gate passed. 97 live rows: temporal rows are advisory or satisfied by motion receipts, not phase-compared. 30 declared rows excused because the live sweep recorded no style change on those instances. Marquee and typing-dot phase deltas are not in behavior-deviations.json.",
+      "ts": "2026-12-02T09:47:33.617Z",
+      "forced": false,
+      "blocked": false,
+      "overrode": []
+    },
+    "review": {
+      "status": "pending",
+      "kind": "machine",
+      "runId": null,
+      "sha256": null,
+      "evidence": null,
+      "ts": null,
+      "forced": false
+    },
+    "done": {
+      "status": "pending",
+      "kind": "machine",
+      "runId": null,
+      "sha256": null,
+      "evidence": null,
+      "ts": null,
+      "forced": false
+    }
+  }
+}

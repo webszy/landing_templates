@@ -1,0 +1,92 @@
+{
+  "declared:div.h-full.w-[32vw]": {
+    "reason": "Top progress shimmer. Class marker only. The live scroll sweep left it at opacity 0 and translateX(-552.95px); opacity, transform, filter, visibility, and display never changed, so it stayed declared. The clone keeps that captured bar."
+  },
+  "declared:header.fixed.inset-x-0": {
+    "reason": "Header reading “DocAgent Product Customers Pricing Docs Book a demo”. Class marker only. Opacity stayed 1 and transform stayed none for every live sample. The clone keeps the captured header."
+  },
+  "declared:span.mb-fill.bg-brand": {
+    "reason": "Brand menu-bar fill. The transition hint started at a zero scale matrix. The live sweep recorded no change in opacity, transform, filter, visibility, or display. The clone keeps the captured scale."
+  },
+  "declared:span>span>span>svg[1][0][1]": {
+    "reason": "Icon with a 500ms transition hint, captured at translateX(-17.55px). The live sweep never moved it off that start state. The clone keeps the captured transform."
+  },
+  "declared:div>h1>span>span[0][1][1]": {
+    "reason": "Hero word rotator. It already had data-revealed and transform none, frozen on “agents”, with the offscreen copies “customers” and “team” in the same text. The live sweep did not observe a word change, and no cycle duration was measured. The clone keeps that captured frame."
+  },
+  "declared:span.mb-fill.bg-ink/[0.06]": {
+    "reason": "Ink menu-bar fill. The transition hint started at a zero scale matrix. The live sweep recorded no style change. The clone keeps the captured scale."
+  },
+  "declared:problem-title": {
+    "reason": "Heading “Your team ships twice a week. Your docs fall further behind.” already had data-revealed and transform none in the captured DOM. The live sweep did not see it move. The clone keeps that revealed heading."
+  },
+  "declared:inbox-title": {
+    "reason": "Heading “Each release lands as a task, ready to review.” already had data-revealed and transform none. The live sweep did not see it move. The line that did move is a different rv-inner, recorded as a temporal reveal, not this row. The clone keeps the revealed heading."
+  },
+  "declared:span.rv-inner": {
+    "reason": "The word “Each” was captured at translateY(73.815px), a 1100ms transition hint. This instance did not change during the live sweep. The rv-inner that did move is a separate temporal reveal row. The clone keeps this element’s captured pose and the captured [data-revealed] rule."
+  },
+  "declared:button.ml-auto.inline-flex": {
+    "reason": "Replay control, captured at opacity 0. The live sweep scrolls and does not click Replay, and opacity, transform, filter, visibility, and display stayed constant. The clone keeps the captured hidden control."
+  },
+  "declared:span.absolute.inset-x-0": {
+    "reason": "Digit strip “0123456789”, captured at translateY(-10.5px) with an 800ms transition hint. This instance stayed on that matrix for every live sample. The clone keeps the captured strip."
+  },
+  "declared:span.pointer-events-none.absolute": {
+    "reason": "Label “Scheduled weekly scan”, captured at opacity 0. The live sweep recorded no style change. The clone keeps that captured label."
+  },
+  "declared:introducing-title": {
+    "reason": "Heading “DocAgent keeps pace with every release…” already had data-revealed and transform none. The live sweep did not see it move. The clone keeps the revealed heading."
+  },
+  "declared:collaboration-title": {
+    "reason": "Heading “One review, shared by your team and DocAgent.” already had data-revealed and transform none. The live sweep did not see it move. The clone keeps the revealed heading."
+  },
+  "declared:workflows-title": {
+    "reason": "Heading “Wired into the tools you already use.” already had data-revealed and transform none. The live sweep did not see it move. The clone keeps the revealed heading."
+  },
+  "declared:div>svg>g>path[1][1][0]": {
+    "reason": "flow-dash, 1200ms linear infinite. The discovery snapshot records opacity, transform, filter, visibility, and display, which stayed constant on the live sweep, so the row never became an observation. The motion is stroke-dashoffset in the captured stylesheet. The clone keeps that rule."
+  },
+  "declared:div>svg>g>path[1][2][0]": {
+    "reason": "A second flow-dash path, 1200ms linear infinite. Its snapshotted opacity and transform stayed constant on the live sweep. The clone keeps the captured flow-dash rule."
+  },
+  "declared:span.size-1.5.shrink-0": {
+    "reason": "pulse, 2000ms infinite. Opacity stayed 1 and transform stayed none for every live sample, so the marker never became an observation. The clone keeps the captured pulse rule."
+  },
+  "declared:div>div>svg>path[1][2][0]": {
+    "reason": "A third flow-dash path, 1200ms linear infinite. Its snapshotted opacity and transform stayed constant on the live sweep. The clone keeps the captured flow-dash rule."
+  },
+  "declared:div>div>svg>circle[4][2][0]": {
+    "reason": "Circle captured at opacity 0 and scale(0.6), a 500ms transition hint. The live sweep recorded no style change. The clone keeps that captured circle."
+  },
+  "declared:testimonials-title": {
+    "reason": "Heading “From the people who review the drafts.” already had data-revealed and transform none. The live sweep did not see it move. The clone keeps the revealed heading."
+  },
+  "declared:span.link-arrow": {
+    "reason": "Link arrow captured at opacity 0 and translateX(-6px), a 450ms transition hint. The live sweep does not hover, and the snapshotted style never changed. The clone keeps the captured arrow and its stylesheet transition."
+  },
+  "declared:closing-title": {
+    "reason": "Heading “Your product keeps moving. Your docs can keep pace.” already had data-revealed and transform none. The live sweep did not see it move. The clone keeps the revealed heading."
+  },
+  "declared:span.mb-fill.bg-[#dfe7ef]": {
+    "reason": "Menu-bar fill captured at a zero scale matrix, a 600ms transition hint. The live sweep recorded no style change. The clone keeps the captured scale."
+  },
+  "declared:div.cursor-root": {
+    "reason": "Custom cursor root, captured at opacity 0 with data-state default and data-visible false. The live sweep never moves the pointer, so the row stayed declared. fixes.js follows a real fine pointer in a normal browser. Headless measurement skips that follower so it cannot shift the pixel capture."
+  },
+  "declared:div.cursor-ring": {
+    "reason": "Cursor ring. will-change is transform, and transform stayed none for every live sample because the sweep never moves the pointer. fixes.js places the ring on a real fine pointer. The clone keeps the captured ring for measurement."
+  },
+  "declared:div.cursor-dot": {
+    "reason": "Cursor dot. will-change is transform, and transform stayed none for every live sample because the sweep never moves the pointer. fixes.js places the dot on a real fine pointer. The clone keeps the captured dot for measurement."
+  },
+  "declared:div.cursor-label": {
+    "reason": "Cursor label “Try it”. will-change is transform, and the live sweep recorded no style change. fixes.js shows it when a real pointer is over a demo target. The clone keeps the captured label for measurement."
+  },
+  "declared:div.cursor-label-inner": {
+    "reason": "Cursor label inner, captured at opacity 0 and scale(0.6). The live sweep never moves the pointer, so the transition hint did not fire. The clone keeps that captured pose for measurement."
+  },
+  "declared:html>body>a[3][1]": {
+    "reason": "Anchor with will-change:transform and no class. Transform stayed none for every live sample, so the hint was not a moving animation. The clone keeps the captured link."
+  }
+}

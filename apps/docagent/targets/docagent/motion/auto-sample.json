@@ -1,0 +1,365 @@
+{
+  "schema": "pingfusi/motion-sample@1",
+  "at": "2026-12-02T09:24:34.765Z",
+  "target": "docagent",
+  "item": "auto (capture-run)",
+  "url": "https://docagent-template.modulify.website/",
+  "viewport": {
+    "width": 1728,
+    "height": 982,
+    "dpr": 2,
+    "sources": {
+      "width": "target.json",
+      "height": "live.json",
+      "dpr": "live.json"
+    }
+  },
+  "detected": [
+    {
+      "selector": "div>main>section:nth-of-type(3)>div>div:nth-of-type(2)",
+      "property": "transform",
+      "depth": 3925
+    },
+    {
+      "selector": "main>section:nth-of-type(5)>div>div>div:nth-of-type(2)",
+      "property": "transform",
+      "depth": 8635
+    },
+    {
+      "selector": "main>section:nth-of-type(6)>div>div>div:nth-of-type(2)",
+      "property": "transform",
+      "depth": 10205
+    },
+    {
+      "selector": "div>div:nth-of-type(2)>div>svg>g:nth-of-type(3)",
+      "property": "transform",
+      "depth": 10205
+    },
+    {
+      "selector": "div>div:nth-of-type(2)>div>svg>g:nth-of-type(4)",
+      "property": "transform",
+      "depth": 10205
+    },
+    {
+      "selector": "div>div:nth-of-type(2)>div>svg>g:nth-of-type(5)",
+      "property": "transform",
+      "depth": 10205
+    },
+    {
+      "selector": "div>div:nth-of-type(2)>div>svg>g:nth-of-type(6)",
+      "property": "transform",
+      "depth": 10205
+    }
+  ],
+  "depthsProbed": 18,
+  "runs": [
+    {
+      "trigger": "scroll-to:div>main>section:nth-of-type(3)>div>div:nth-of-type(2)",
+      "scopes": [
+        "div>main>section:nth-of-type(3)>div>div:nth-of-type(2)"
+      ],
+      "fps": 60,
+      "frames": 240,
+      "stepMs": 16.666666666666668,
+      "virtualTime": {
+        "mode": "hooked-clock",
+        "fallbackReason": "virtual time does not drive frames on this Chrome (1 rAF frame(s) across a 200 virtual-ms advance; headless=new has no begin-frame control)",
+        "epochMs": 1700000000000,
+        "hookedSurface": "performance.now+Date.now+rAF+setTimeout/Interval+IntersectionObserver",
+        "settlePolicy": "drain+step+freeze",
+        "networkPinning": "fetch-batch+layout-batch",
+        "cacheDisabled": true,
+        "wallBarrierMs": 3000,
+        "freezeMs": 250
+      },
+      "settle": {
+        "loadFrames": 0,
+        "preTriggerFrames": 120,
+        "loadDriftMs": null,
+        "preTriggerMs": null,
+        "frames": 120,
+        "policy": "hooked-clock-step",
+        "resourcesAtRecord": 34,
+        "network": {
+          "batches": 7,
+          "released": 35,
+          "streamingExcluded": 0,
+          "layoutBatchReleased": 2,
+          "heldAtStop": 0
+        }
+      },
+      "recorder": {
+        "tracking": 45,
+        "truncated": false,
+        "writes": 920
+      },
+      "sampling": {
+        "fps": 60,
+        "stepMs": 16.666666666666668,
+        "frames": 240,
+        "elements": 45,
+        "tracks": 13,
+        "staticDropped": 167,
+        "unaddressable": 0,
+        "writesTotal": 920,
+        "writesMerged": 797,
+        "truncated": false,
+        "ongoing": 2
+      },
+      "determinism": {
+        "runs": 1
+      },
+      "fit": {
+        "attempted": 13,
+        "attached": [
+          {
+            "selector": "span>span>span:nth-of-type(1)>span:nth-of-type(2)>span:nth-of-type(2)",
+            "property": "transform",
+            "channel": "ty",
+            "kind": "tween",
+            "nrmse": 0.02828
+          },
+          {
+            "selector": "span>span>span:nth-of-type(1)>span:nth-of-type(2)>span:nth-of-type(2)",
+            "property": "transform",
+            "channel": "ty",
+            "kind": "marquee",
+            "nrmse": 0.07827
+          }
+        ],
+        "rejected": 10,
+        "reclassified": [
+          {
+            "selector": "span>span>span:nth-of-type(1)>span:nth-of-type(2)>span:nth-of-type(2)",
+            "property": "transform",
+            "channel": "ty",
+            "from": "tween",
+            "to": "marquee",
+            "velocityPxPerSec": 5.1033
+          }
+        ]
+      },
+      "sampledTrackIds": [
+        "t-fe5d7129401d",
+        "t-580b5828c2a3",
+        "t-7704997b7298",
+        "t-b7e533945f7c",
+        "t-d5295497b99c",
+        "t-fcc75ad3a514",
+        "t-cd1479e9dfc6",
+        "t-60d41ac72c70",
+        "t-9ce9eff7bcf3",
+        "t-49f9b15c6255",
+        "t-e29933507563",
+        "t-cdbecb5b9592",
+        "t-97b727b124c1"
+      ]
+    },
+    {
+      "trigger": "scroll-to:main>section:nth-of-type(5)>div>div>div:nth-of-type(2)",
+      "scopes": [
+        "main>section:nth-of-type(5)>div>div>div:nth-of-type(2)"
+      ],
+      "fps": 60,
+      "frames": 240,
+      "stepMs": 16.666666666666668,
+      "virtualTime": {
+        "mode": "hooked-clock",
+        "fallbackReason": "virtual time does not drive frames on this Chrome (1 rAF frame(s) across a 200 virtual-ms advance; headless=new has no begin-frame control)",
+        "epochMs": 1700000000000,
+        "hookedSurface": "performance.now+Date.now+rAF+setTimeout/Interval+IntersectionObserver",
+        "settlePolicy": "drain+step+freeze",
+        "networkPinning": "fetch-batch+layout-batch",
+        "cacheDisabled": true,
+        "wallBarrierMs": 3000,
+        "freezeMs": 250
+      },
+      "settle": {
+        "loadFrames": 0,
+        "preTriggerFrames": 120,
+        "loadDriftMs": null,
+        "preTriggerMs": null,
+        "frames": 120,
+        "policy": "hooked-clock-step",
+        "resourcesAtRecord": 34,
+        "network": {
+          "batches": 6,
+          "released": 35,
+          "streamingExcluded": 0,
+          "layoutBatchReleased": 2,
+          "heldAtStop": 0
+        }
+      },
+      "recorder": {
+        "tracking": 3,
+        "truncated": false,
+        "writes": 661
+      },
+      "sampling": {
+        "fps": 60,
+        "stepMs": 16.666666666666668,
+        "frames": 240,
+        "elements": 3,
+        "tracks": 3,
+        "staticDropped": 9,
+        "unaddressable": 0,
+        "writesTotal": 661,
+        "writesMerged": 324,
+        "truncated": false,
+        "ongoing": 1
+      },
+      "determinism": {
+        "runs": 1
+      },
+      "fit": {
+        "attempted": 5,
+        "attached": [
+          {
+            "selector": "div>div:nth-of-type(2)>div>div:nth-of-type(2)>div:nth-of-type(1)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.0169
+          },
+          {
+            "selector": "div>div:nth-of-type(2)>div>div:nth-of-type(2)>div:nth-of-type(1)",
+            "property": "transform",
+            "channel": "ty",
+            "kind": "tween",
+            "nrmse": 0.01054
+          },
+          {
+            "selector": "div>div:nth-of-type(2)>div>div:nth-of-type(2)>div:nth-of-type(2)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "tween",
+            "nrmse": 0.01992
+          },
+          {
+            "selector": "div>div:nth-of-type(2)>div>div:nth-of-type(2)>div:nth-of-type(2)",
+            "property": "transform",
+            "channel": "ty",
+            "kind": "tween",
+            "nrmse": 0.02656
+          }
+        ],
+        "rejected": 0,
+        "reclassified": []
+      },
+      "sampledTrackIds": [
+        "t-8c465aff63c1",
+        "t-4be6683ef96c",
+        "t-0101d65a896b"
+      ]
+    },
+    {
+      "trigger": "scroll-to:main>section:nth-of-type(6)>div>div>div:nth-of-type(2)",
+      "scopes": [
+        "main>section:nth-of-type(6)>div>div>div:nth-of-type(2)",
+        "div>div:nth-of-type(2)>div>svg>g:nth-of-type(5)",
+        "div>div:nth-of-type(2)>div>svg>g:nth-of-type(3)",
+        "div>div:nth-of-type(2)>div>svg>g:nth-of-type(6)",
+        "div>div:nth-of-type(2)>div>svg>g:nth-of-type(4)"
+      ],
+      "fps": 60,
+      "frames": 240,
+      "stepMs": 16.666666666666668,
+      "virtualTime": {
+        "mode": "hooked-clock",
+        "fallbackReason": "virtual time does not drive frames on this Chrome (1 rAF frame(s) across a 200 virtual-ms advance; headless=new has no begin-frame control)",
+        "epochMs": 1700000000000,
+        "hookedSurface": "performance.now+Date.now+rAF+setTimeout/Interval+IntersectionObserver",
+        "settlePolicy": "drain+step+freeze",
+        "networkPinning": "fetch-batch+layout-batch",
+        "cacheDisabled": true,
+        "wallBarrierMs": 3000,
+        "freezeMs": 250
+      },
+      "settle": {
+        "loadFrames": 0,
+        "preTriggerFrames": 120,
+        "loadDriftMs": null,
+        "preTriggerMs": null,
+        "frames": 120,
+        "policy": "hooked-clock-step",
+        "resourcesAtRecord": 34,
+        "network": {
+          "batches": 6,
+          "released": 35,
+          "streamingExcluded": 0,
+          "layoutBatchReleased": 2,
+          "heldAtStop": 0
+        }
+      },
+      "recorder": {
+        "tracking": 9,
+        "truncated": false,
+        "writes": 40
+      },
+      "sampling": {
+        "fps": 60,
+        "stepMs": 16.666666666666668,
+        "frames": 240,
+        "elements": 9,
+        "tracks": 11,
+        "staticDropped": 25,
+        "unaddressable": 0,
+        "writesTotal": 40,
+        "writesMerged": 28,
+        "truncated": false,
+        "ongoing": 8
+      },
+      "determinism": {
+        "runs": 1
+      },
+      "fit": {
+        "attempted": 16,
+        "attached": [
+          {
+            "selector": "div>div:nth-of-type(2)>div>svg>g:nth-of-type(5)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "marquee",
+            "nrmse": 0.01921
+          },
+          {
+            "selector": "div>div:nth-of-type(2)>div>svg>g:nth-of-type(5)",
+            "property": "opacity",
+            "channel": "opacity",
+            "kind": "tween",
+            "nrmse": 0.093
+          },
+          {
+            "selector": "div>div:nth-of-type(2)>div>svg>g:nth-of-type(6)",
+            "property": "transform",
+            "channel": "tx",
+            "kind": "marquee",
+            "nrmse": 0.01923
+          },
+          {
+            "selector": "div:nth-of-type(2)>div>div:nth-of-type(1)>div:nth-of-type(2)>span",
+            "property": "opacity",
+            "channel": "opacity",
+            "kind": "tween",
+            "nrmse": 0
+          }
+        ],
+        "rejected": 9,
+        "reclassified": []
+      },
+      "sampledTrackIds": [
+        "t-f23fe271067e",
+        "t-5a69a08ace7c",
+        "t-e74e7a4354fa",
+        "t-e476078576b5",
+        "t-51d56dd3140e",
+        "t-1ae3b34212e7",
+        "t-e983fbc68387",
+        "t-2960a0f618c3",
+        "t-3b34dd02ee5c",
+        "t-9c2f4ae1214b",
+        "t-70839f9cdfb4"
+      ]
+    }
+  ]
+}

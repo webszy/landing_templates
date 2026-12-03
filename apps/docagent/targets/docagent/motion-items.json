@@ -1,0 +1,877 @@
+{
+  "schema": "pingfusi/motion-items@2",
+  "items": [
+    {
+      "id": "pass-css-b871d4df",
+      "createdAt": "2026-12-02T09:19:48.410Z",
+      "selector": "main>section:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>a::after",
+      "scope": "main>section:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>a::after",
+      "tier": "introspected-css",
+      "action": "css-inherited",
+      "verify": "pass",
+      "receipt": "1 track(s) carried by the captured CSS; @keyframes pill-shimmer present in the clone's CSS — deep diff: pingfusi motion verify-introspected docagent pass-css-b871d4df",
+      "source": "motion-pass",
+      "status": "pass",
+      "updatedAt": "2026-12-02T09:39:58.305Z",
+      "introspectedBinding": {
+        "provenance": "introspected",
+        "docTrackId": "t-812df426c428",
+        "trackFingerprint": "812df426c4287c24247ccd2f6ff6c058b50ac9f4b2bc6d442da9a0c092f2fd2a"
+      }
+    },
+    {
+      "id": "pass-css-79eb0f90",
+      "createdAt": "2026-12-02T09:19:48.411Z",
+      "selector": "section:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(3)>div>div:nth-of-type(1)",
+      "scope": "section:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(3)>div>div:nth-of-type(1)",
+      "tier": "introspected-css",
+      "action": "css-inherited",
+      "verify": "pass",
+      "receipt": "1 track(s) carried by the captured CSS; @keyframes marquee-x present in the clone's CSS — deep diff: pingfusi motion verify-introspected docagent pass-css-79eb0f90",
+      "source": "motion-pass",
+      "status": "pass",
+      "updatedAt": "2026-12-02T09:39:58.306Z",
+      "introspectedBinding": {
+        "provenance": "introspected",
+        "docTrackId": "t-f4cfa5eb7f45",
+        "trackFingerprint": "f4cfa5eb7f45bc69eac699de87699396bfdf68bcfbf3781cf7c15cf76f836c54"
+      }
+    },
+    {
+      "id": "pass-css-758d3021",
+      "createdAt": "2026-12-02T09:19:48.411Z",
+      "selector": "section:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(3)>div>div:nth-of-type(2)",
+      "scope": "section:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(3)>div>div:nth-of-type(2)",
+      "tier": "introspected-css",
+      "action": "css-inherited",
+      "verify": "pass",
+      "receipt": "1 track(s) carried by the captured CSS; @keyframes marquee-x present in the clone's CSS — deep diff: pingfusi motion verify-introspected docagent pass-css-758d3021",
+      "source": "motion-pass",
+      "status": "pass",
+      "updatedAt": "2026-12-02T09:39:58.307Z",
+      "introspectedBinding": {
+        "provenance": "introspected",
+        "docTrackId": "t-39a6b1abb478",
+        "trackFingerprint": "39a6b1abb478aa71c2ef618f78e3addf262df36195fc869d584d41c07232acdb"
+      }
+    },
+    {
+      "id": "pass-css-b6e9c6ff",
+      "createdAt": "2026-12-02T09:19:48.411Z",
+      "selector": "div:nth-of-type(2)>div>p:nth-of-type(2)>span:nth-of-type(3)>span:nth-of-type(2)::after",
+      "scope": "div:nth-of-type(2)>div>p:nth-of-type(2)>span:nth-of-type(3)>span:nth-of-type(2)::after",
+      "tier": "introspected-css",
+      "action": "css-inherited",
+      "verify": "pass",
+      "receipt": "1 track(s) carried by the captured CSS; @keyframes caret-blink present in the clone's CSS — deep diff: pingfusi motion verify-introspected docagent pass-css-b6e9c6ff",
+      "source": "motion-pass",
+      "status": "pass",
+      "updatedAt": "2026-12-02T09:39:58.307Z",
+      "introspectedBinding": {
+        "provenance": "introspected",
+        "docTrackId": "t-6b32196546a5",
+        "trackFingerprint": "6b32196546a5d5057e6b392e13be8cce5cc11d1461f3b71cff765a1c0fcf98e8"
+      }
+    },
+    {
+      "id": "pass-css-2f80dabb",
+      "createdAt": "2026-12-02T09:19:48.411Z",
+      "selector": "div>div>div:nth-of-type(2)>p:nth-of-type(3)>span::after",
+      "scope": "div>div>div:nth-of-type(2)>p:nth-of-type(3)>span::after",
+      "tier": "introspected-css",
+      "action": "css-inherited",
+      "verify": "pass",
+      "receipt": "1 track(s) carried by the captured CSS; @keyframes caret-blink present in the clone's CSS — deep diff: pingfusi motion verify-introspected docagent pass-css-2f80dabb",
+      "source": "motion-pass",
+      "status": "pass",
+      "updatedAt": "2026-12-02T09:39:58.309Z",
+      "introspectedBinding": {
+        "provenance": "introspected",
+        "docTrackId": "t-10172027f46f",
+        "trackFingerprint": "10172027f46f6b28422e92980e0b63b0b900c1ddb54c727723ae56635d860197"
+      }
+    },
+    {
+      "id": "pass-css-fef77d8d",
+      "createdAt": "2026-12-02T09:19:48.412Z",
+      "selector": "div:nth-of-type(2)>div>div>span>span:nth-of-type(1)",
+      "scope": "div:nth-of-type(2)>div>div>span>span:nth-of-type(1)",
+      "tier": "introspected-css",
+      "action": "css-inherited",
+      "verify": "pass",
+      "receipt": "3 track(s) carried by the captured CSS; @keyframes typing-dot present in the clone's CSS; @keyframes pulse present in the clone's CSS — deep diff: pingfusi motion verify-introspected docagent pass-css-fef77d8d",
+      "source": "motion-pass",
+      "status": "pass",
+      "updatedAt": "2026-12-02T09:39:58.310Z",
+      "introspectedBinding": {
+        "provenance": "introspected",
+        "docTrackId": "t-6e467e3b7968",
+        "trackFingerprint": "6e467e3b7968f9583fe843dc82483b90f780030e0fe9dafca29c051a5b862a8e",
+        "docTrackIds": [
+          "t-6e467e3b7968",
+          "t-dee3b97fbd95",
+          "t-88316502afac"
+        ]
+      }
+    },
+    {
+      "id": "pass-css-08b71654",
+      "createdAt": "2026-12-02T09:19:48.412Z",
+      "selector": "div:nth-of-type(2)>div>div>span>span:nth-of-type(2)",
+      "scope": "div:nth-of-type(2)>div>div>span>span:nth-of-type(2)",
+      "tier": "introspected-css",
+      "action": "css-inherited",
+      "verify": "pass",
+      "receipt": "2 track(s) carried by the captured CSS; @keyframes typing-dot present in the clone's CSS — deep diff: pingfusi motion verify-introspected docagent pass-css-08b71654",
+      "source": "motion-pass",
+      "status": "pass",
+      "updatedAt": "2026-12-02T09:39:58.310Z",
+      "introspectedBinding": {
+        "provenance": "introspected",
+        "docTrackId": "t-7f7581561366",
+        "trackFingerprint": "7f7581561366ddb3ffb7139c75063606d63f17a1be18b8b43e48d598348eb0ca",
+        "docTrackIds": [
+          "t-7f7581561366",
+          "t-963f1ebe43fc"
+        ]
+      }
+    },
+    {
+      "id": "pass-css-01db178b",
+      "createdAt": "2026-12-02T09:19:48.412Z",
+      "selector": "div:nth-of-type(2)>div>div>span>span:nth-of-type(3)",
+      "scope": "div:nth-of-type(2)>div>div>span>span:nth-of-type(3)",
+      "tier": "introspected-css",
+      "action": "css-inherited",
+      "verify": "pass",
+      "receipt": "2 track(s) carried by the captured CSS; @keyframes typing-dot present in the clone's CSS — deep diff: pingfusi motion verify-introspected docagent pass-css-01db178b",
+      "source": "motion-pass",
+      "status": "pass",
+      "updatedAt": "2026-12-02T09:39:58.311Z",
+      "introspectedBinding": {
+        "provenance": "introspected",
+        "docTrackId": "t-751face7d03e",
+        "trackFingerprint": "751face7d03e6a12a8b724216d4155f862adae4f39ea373cc671c70784d3c601",
+        "docTrackIds": [
+          "t-751face7d03e",
+          "t-10d2d3a7b710"
+        ]
+      }
+    },
+    {
+      "id": "pass-css-b2365b14",
+      "createdAt": "2026-12-02T09:19:48.412Z",
+      "selector": "div>div:nth-of-type(2)>div:nth-of-type(2)>div>span:nth-of-type(1)::after",
+      "scope": "div>div:nth-of-type(2)>div:nth-of-type(2)>div>span:nth-of-type(1)::after",
+      "tier": "introspected-css",
+      "action": "css-inherited",
+      "verify": "pass",
+      "receipt": "1 track(s) carried by the captured CSS; @keyframes caret-blink present in the clone's CSS — deep diff: pingfusi motion verify-introspected docagent pass-css-b2365b14",
+      "source": "motion-pass",
+      "status": "pass",
+      "updatedAt": "2026-12-02T09:39:58.311Z",
+      "introspectedBinding": {
+        "provenance": "introspected",
+        "docTrackId": "t-ea801d4d7b79",
+        "trackFingerprint": "ea801d4d7b796c98889e8313aae9a80cce998a72a4c71303f6f32d108077cac2"
+      }
+    },
+    {
+      "id": "pass-css-aaac44bc",
+      "createdAt": "2026-12-02T09:19:48.413Z",
+      "selector": "div:nth-of-type(2)>div>svg>g:nth-of-type(1)>path:nth-of-type(2)",
+      "scope": "div:nth-of-type(2)>div>svg>g:nth-of-type(1)>path:nth-of-type(2)",
+      "tier": "introspected-css",
+      "action": "css-inherited",
+      "verify": "pass",
+      "receipt": "1 track(s) carried by the captured CSS; @keyframes flow-dash present in the clone's CSS — deep diff: pingfusi motion verify-introspected docagent pass-css-aaac44bc",
+      "source": "motion-pass",
+      "status": "pass",
+      "updatedAt": "2026-12-02T09:39:58.312Z",
+      "introspectedBinding": {
+        "provenance": "introspected",
+        "docTrackId": "t-e9f29c7553c4",
+        "trackFingerprint": "e9f29c7553c449a6083897669b09211fc5d4a528f6c2f7f271338a542b111f7e"
+      }
+    },
+    {
+      "id": "pass-css-959c914b",
+      "createdAt": "2026-12-02T09:19:48.413Z",
+      "selector": "div:nth-of-type(2)>div>svg>g:nth-of-type(2)>path:nth-of-type(2)",
+      "scope": "div:nth-of-type(2)>div>svg>g:nth-of-type(2)>path:nth-of-type(2)",
+      "tier": "introspected-css",
+      "action": "css-inherited",
+      "verify": "pass",
+      "receipt": "1 track(s) carried by the captured CSS; @keyframes flow-dash present in the clone's CSS — deep diff: pingfusi motion verify-introspected docagent pass-css-959c914b",
+      "source": "motion-pass",
+      "status": "pass",
+      "updatedAt": "2026-12-02T09:39:58.312Z",
+      "introspectedBinding": {
+        "provenance": "introspected",
+        "docTrackId": "t-945b1db8fd29",
+        "trackFingerprint": "945b1db8fd295494550179b9a007b4229b4b48d838a0c9a026cb81cdaa83b1ee"
+      }
+    },
+    {
+      "id": "pass-css-0965fdcc",
+      "createdAt": "2026-12-02T09:19:48.413Z",
+      "selector": "div>div:nth-of-type(4)>div>svg>path:nth-of-type(1)",
+      "scope": "div>div:nth-of-type(4)>div>svg>path:nth-of-type(1)",
+      "tier": "introspected-css",
+      "action": "css-inherited",
+      "verify": "pass",
+      "receipt": "1 track(s) carried by the captured CSS; @keyframes flow-dash present in the clone's CSS — deep diff: pingfusi motion verify-introspected docagent pass-css-0965fdcc",
+      "source": "motion-pass",
+      "status": "pass",
+      "updatedAt": "2026-12-02T09:39:58.313Z",
+      "introspectedBinding": {
+        "provenance": "introspected",
+        "docTrackId": "t-a6630aa0185e",
+        "trackFingerprint": "a6630aa0185eb2e97d5c5f0b48fc8534dfbe1d2aa10c0c79b58285c53e81952e"
+      }
+    },
+    {
+      "id": "pass-css-2df62782",
+      "createdAt": "2026-12-02T09:19:48.414Z",
+      "selector": "div>div:nth-of-type(2)>div>div:nth-of-type(1)>div:nth-of-type(1)",
+      "scope": "div>div:nth-of-type(2)>div>div:nth-of-type(1)>div:nth-of-type(1)",
+      "tier": "introspected-css",
+      "action": "css-inherited",
+      "verify": "pass",
+      "receipt": "1 track(s) carried by the captured CSS; @keyframes marquee-x present in the clone's CSS — deep diff: pingfusi motion verify-introspected docagent pass-css-2df62782",
+      "source": "motion-pass",
+      "status": "pass",
+      "updatedAt": "2026-12-02T09:39:58.313Z",
+      "introspectedBinding": {
+        "provenance": "introspected",
+        "docTrackId": "t-84c5be5fa60f",
+        "trackFingerprint": "84c5be5fa60fd765431a4475844dc2cce1a84ac80bfe0bbb584b96968903ffd0"
+      }
+    },
+    {
+      "id": "pass-css-e90e7549",
+      "createdAt": "2026-12-02T09:19:48.414Z",
+      "selector": "div>div:nth-of-type(2)>div>div:nth-of-type(1)>div:nth-of-type(2)",
+      "scope": "div>div:nth-of-type(2)>div>div:nth-of-type(1)>div:nth-of-type(2)",
+      "tier": "introspected-css",
+      "action": "css-inherited",
+      "verify": "pass",
+      "receipt": "1 track(s) carried by the captured CSS; @keyframes marquee-x present in the clone's CSS — deep diff: pingfusi motion verify-introspected docagent pass-css-e90e7549",
+      "source": "motion-pass",
+      "status": "pass",
+      "updatedAt": "2026-12-02T09:39:58.314Z",
+      "introspectedBinding": {
+        "provenance": "introspected",
+        "docTrackId": "t-2387c05f1967",
+        "trackFingerprint": "2387c05f19671fa52819ad05c7ed3f466b7fa95c669bb0dadce757bc24b11555"
+      }
+    },
+    {
+      "id": "pass-css-a778976a",
+      "createdAt": "2026-12-02T09:19:48.414Z",
+      "selector": "div>div:nth-of-type(2)>div>div:nth-of-type(2)>div:nth-of-type(1)",
+      "scope": "div>div:nth-of-type(2)>div>div:nth-of-type(2)>div:nth-of-type(1)",
+      "tier": "introspected-css",
+      "action": "css-inherited",
+      "verify": "pass",
+      "receipt": "1 track(s) carried by the captured CSS; @keyframes marquee-x present in the clone's CSS — deep diff: pingfusi motion verify-introspected docagent pass-css-a778976a",
+      "source": "motion-pass",
+      "status": "pass",
+      "updatedAt": "2026-12-02T09:39:58.314Z",
+      "introspectedBinding": {
+        "provenance": "introspected",
+        "docTrackId": "t-a50d4fec9ae8",
+        "trackFingerprint": "a50d4fec9ae8df068afdd53298a1956801bed44406d7b41a0e8b19b667ca69ba"
+      }
+    },
+    {
+      "id": "pass-css-8658ba03",
+      "createdAt": "2026-12-02T09:19:48.415Z",
+      "selector": "div>div:nth-of-type(2)>div>div:nth-of-type(2)>div:nth-of-type(2)",
+      "scope": "div>div:nth-of-type(2)>div>div:nth-of-type(2)>div:nth-of-type(2)",
+      "tier": "introspected-css",
+      "action": "css-inherited",
+      "verify": "pass",
+      "receipt": "1 track(s) carried by the captured CSS; @keyframes marquee-x present in the clone's CSS — deep diff: pingfusi motion verify-introspected docagent pass-css-8658ba03",
+      "source": "motion-pass",
+      "status": "pass",
+      "updatedAt": "2026-12-02T09:39:58.315Z",
+      "introspectedBinding": {
+        "provenance": "introspected",
+        "docTrackId": "t-a4e271f81ba2",
+        "trackFingerprint": "a4e271f81ba2e754e2cdca585b5701b247a4062d996d8e70c6293ab895025d22"
+      }
+    },
+    {
+      "id": "pass-waapi-389f035a",
+      "createdAt": "2026-12-02T09:19:48.415Z",
+      "selector": "div>div:nth-of-type(2)>p:nth-of-type(2)>span>span",
+      "scope": "div>div:nth-of-type(2)>p:nth-of-type(2)>span>span",
+      "tier": "introspected-waapi",
+      "action": "player-applied",
+      "verify": "warn",
+      "receipt": "1 track(s) replayed as time-based WAAPI in clone/motion-replay.js (parameters verbatim from motion-doc.json; owner probe unavailable)",
+      "source": "motion-pass",
+      "status": "pending",
+      "updatedAt": "2026-12-02T09:39:58.315Z",
+      "introspectedBinding": {
+        "provenance": "introspected",
+        "docTrackId": "t-8ae3bf872c63",
+        "trackFingerprint": "8ae3bf872c63dbfcc8a18ce351bc40f38f6ffe83d9e741fc88ef0d558b1cd506"
+      }
+    },
+    {
+      "id": "pass-waapi-456b205c",
+      "createdAt": "2026-12-02T09:19:48.415Z",
+      "selector": "span:nth-of-type(1)>span:nth-of-type(2)>span>span:nth-of-type(1)>span:nth-of-type(2)",
+      "scope": "span:nth-of-type(1)>span:nth-of-type(2)>span>span:nth-of-type(1)>span:nth-of-type(2)",
+      "tier": "introspected-waapi",
+      "action": "player-applied",
+      "verify": "warn",
+      "receipt": "1 track(s) replayed as time-based WAAPI in clone/motion-replay.js (parameters verbatim from motion-doc.json; owner probe unavailable)",
+      "source": "motion-pass",
+      "status": "pending",
+      "updatedAt": "2026-12-02T09:39:58.316Z",
+      "introspectedBinding": {
+        "provenance": "introspected",
+        "docTrackId": "t-3bb85e37fceb",
+        "trackFingerprint": "3bb85e37fcebf723f4ff055125dd923141c513f557c1974fcbf6b0333eebeddc"
+      }
+    },
+    {
+      "id": "pass-waapi-8b78f83f",
+      "createdAt": "2026-12-02T09:19:48.416Z",
+      "selector": "span:nth-of-type(6)>span:nth-of-type(1)>span:nth-of-type(2)>span>span:nth-of-type(2)",
+      "scope": "span:nth-of-type(6)>span:nth-of-type(1)>span:nth-of-type(2)>span>span:nth-of-type(2)",
+      "tier": "introspected-waapi",
+      "action": "player-applied",
+      "verify": "warn",
+      "receipt": "1 track(s) replayed as time-based WAAPI in clone/motion-replay.js (parameters verbatim from motion-doc.json; owner probe unavailable)",
+      "source": "motion-pass",
+      "status": "pending",
+      "updatedAt": "2026-12-02T09:39:58.316Z",
+      "introspectedBinding": {
+        "provenance": "introspected",
+        "docTrackId": "t-0f3169f6883d",
+        "trackFingerprint": "0f3169f6883d3ff71dee1b2139239020e010adda42e97b32ccbbacbe7a9f8731"
+      }
+    },
+    {
+      "id": "pass-waapi-1c26ca8f",
+      "createdAt": "2026-12-02T09:19:48.416Z",
+      "selector": "span:nth-of-type(1)>span:nth-of-type(2)>span>span:nth-of-type(1)>span:nth-of-type(3)",
+      "scope": "span:nth-of-type(1)>span:nth-of-type(2)>span>span:nth-of-type(1)>span:nth-of-type(3)",
+      "tier": "introspected-waapi",
+      "action": "player-applied",
+      "verify": "warn",
+      "receipt": "1 track(s) replayed as time-based WAAPI in clone/motion-replay.js (parameters verbatim from motion-doc.json; owner probe unavailable)",
+      "source": "motion-pass",
+      "status": "pending",
+      "updatedAt": "2026-12-02T09:39:58.318Z",
+      "introspectedBinding": {
+        "provenance": "introspected",
+        "docTrackId": "t-aa5557053977",
+        "trackFingerprint": "aa55570539774352521662125d771d600c9319e587d5f3a2997ead0d0f97d732"
+      }
+    },
+    {
+      "id": "pass-sampled-5cbb019d",
+      "createdAt": "2026-12-02T09:19:48.416Z",
+      "selector": "div>main>section:nth-of-type(3)>div>div:nth-of-type(2)",
+      "scope": "div>main>section:nth-of-type(3)>div>div:nth-of-type(2)",
+      "tier": "sampled",
+      "action": "player-applied",
+      "verify": "warn",
+      "receipt": "1 track(s) replayed as time-based WAAPI in clone/motion-replay.js (parameters verbatim from motion-doc.json; owner probe unavailable)",
+      "source": "motion-pass",
+      "status": "pending",
+      "updatedAt": "2026-12-02T09:39:58.318Z"
+    },
+    {
+      "id": "pass-sampled-37d819b3",
+      "createdAt": "2026-12-02T09:19:48.417Z",
+      "selector": "div:nth-of-type(2)>div:nth-of-type(3)>div>div:nth-of-type(2)>div:nth-of-type(2)",
+      "scope": "div:nth-of-type(2)>div:nth-of-type(3)>div>div:nth-of-type(2)>div:nth-of-type(2)",
+      "tier": "sampled",
+      "action": "player-applied",
+      "verify": "warn",
+      "receipt": "1 track(s) replayed as time-based WAAPI in clone/motion-replay.js (parameters verbatim from motion-doc.json; owner probe unavailable)",
+      "source": "motion-pass",
+      "status": "pending",
+      "updatedAt": "2026-12-02T09:39:58.319Z"
+    },
+    {
+      "id": "pass-sampled-ef1d121f",
+      "createdAt": "2026-12-02T09:19:48.417Z",
+      "selector": "div:nth-of-type(2)>div:nth-of-type(3)>div>div:nth-of-type(2)>div:nth-of-type(3)",
+      "scope": "div:nth-of-type(2)>div:nth-of-type(3)>div>div:nth-of-type(2)>div:nth-of-type(3)",
+      "tier": "sampled",
+      "action": "player-applied",
+      "verify": "warn",
+      "receipt": "1 track(s) replayed as time-based WAAPI in clone/motion-replay.js (parameters verbatim from motion-doc.json; owner probe unavailable)",
+      "source": "motion-pass",
+      "status": "pending",
+      "updatedAt": "2026-12-02T09:39:58.319Z"
+    },
+    {
+      "id": "pass-sampled-7caa6fba",
+      "createdAt": "2026-12-02T09:19:48.418Z",
+      "selector": "div:nth-of-type(2)>div:nth-of-type(3)>div>div:nth-of-type(2)>div:nth-of-type(4)",
+      "scope": "div:nth-of-type(2)>div:nth-of-type(3)>div>div:nth-of-type(2)>div:nth-of-type(4)",
+      "tier": "sampled",
+      "action": "player-applied",
+      "verify": "warn",
+      "receipt": "1 track(s) replayed as time-based WAAPI in clone/motion-replay.js (parameters verbatim from motion-doc.json; owner probe unavailable)",
+      "source": "motion-pass",
+      "status": "pending",
+      "updatedAt": "2026-12-02T09:39:58.320Z"
+    },
+    {
+      "id": "pass-sampled-d5dd735b",
+      "createdAt": "2026-12-02T09:19:48.418Z",
+      "selector": "div:nth-of-type(2)>div:nth-of-type(3)>div>div:nth-of-type(2)>div:nth-of-type(5)",
+      "scope": "div:nth-of-type(2)>div:nth-of-type(3)>div>div:nth-of-type(2)>div:nth-of-type(5)",
+      "tier": "sampled",
+      "action": "player-applied",
+      "verify": "warn",
+      "receipt": "1 track(s) replayed as time-based WAAPI in clone/motion-replay.js (parameters verbatim from motion-doc.json; owner probe unavailable)",
+      "source": "motion-pass",
+      "status": "pending",
+      "updatedAt": "2026-12-02T09:39:58.321Z"
+    },
+    {
+      "id": "pass-sampled-83c03606",
+      "createdAt": "2026-12-02T09:19:48.419Z",
+      "selector": "div:nth-of-type(2)>div:nth-of-type(3)>div>div:nth-of-type(2)>div:nth-of-type(6)",
+      "scope": "div:nth-of-type(2)>div:nth-of-type(3)>div>div:nth-of-type(2)>div:nth-of-type(6)",
+      "tier": "sampled",
+      "action": "player-applied",
+      "verify": "warn",
+      "receipt": "1 track(s) replayed as time-based WAAPI in clone/motion-replay.js (parameters verbatim from motion-doc.json; owner probe unavailable)",
+      "source": "motion-pass",
+      "status": "pending",
+      "updatedAt": "2026-12-02T09:39:58.321Z"
+    },
+    {
+      "id": "pass-sampled-cffdfcfb",
+      "createdAt": "2026-12-02T09:19:48.419Z",
+      "selector": "div:nth-of-type(2)>div:nth-of-type(3)>div>div:nth-of-type(2)>div:nth-of-type(7)",
+      "scope": "div:nth-of-type(2)>div:nth-of-type(3)>div>div:nth-of-type(2)>div:nth-of-type(7)",
+      "tier": "sampled",
+      "action": "player-applied",
+      "verify": "warn",
+      "receipt": "1 track(s) replayed as time-based WAAPI in clone/motion-replay.js (parameters verbatim from motion-doc.json; owner probe unavailable)",
+      "source": "motion-pass",
+      "status": "pending",
+      "updatedAt": "2026-12-02T09:39:58.322Z"
+    },
+    {
+      "id": "pass-sampled-c03e7c2b",
+      "createdAt": "2026-12-02T09:19:48.419Z",
+      "selector": "div:nth-of-type(2)>div:nth-of-type(3)>div>div:nth-of-type(2)>div:nth-of-type(8)",
+      "scope": "div:nth-of-type(2)>div:nth-of-type(3)>div>div:nth-of-type(2)>div:nth-of-type(8)",
+      "tier": "sampled",
+      "action": "player-applied",
+      "verify": "warn",
+      "receipt": "1 track(s) replayed as time-based WAAPI in clone/motion-replay.js (parameters verbatim from motion-doc.json; owner probe unavailable)",
+      "source": "motion-pass",
+      "status": "pending",
+      "updatedAt": "2026-12-02T09:39:58.322Z"
+    },
+    {
+      "id": "pass-sampled-e98c1f34",
+      "createdAt": "2026-12-02T09:19:48.420Z",
+      "selector": "div:nth-of-type(2)>div:nth-of-type(3)>div>div:nth-of-type(2)>div:nth-of-type(9)",
+      "scope": "div:nth-of-type(2)>div:nth-of-type(3)>div>div:nth-of-type(2)>div:nth-of-type(9)",
+      "tier": "sampled",
+      "action": "player-applied",
+      "verify": "warn",
+      "receipt": "1 track(s) replayed as time-based WAAPI in clone/motion-replay.js (parameters verbatim from motion-doc.json; owner probe unavailable)",
+      "source": "motion-pass",
+      "status": "pending",
+      "updatedAt": "2026-12-02T09:39:58.324Z"
+    },
+    {
+      "id": "pass-sampled-116a2a5f",
+      "createdAt": "2026-12-02T09:19:48.420Z",
+      "selector": "div:nth-of-type(2)>div:nth-of-type(3)>div>div:nth-of-type(2)>div:nth-of-type(10)",
+      "scope": "div:nth-of-type(2)>div:nth-of-type(3)>div>div:nth-of-type(2)>div:nth-of-type(10)",
+      "tier": "sampled",
+      "action": "player-applied",
+      "verify": "warn",
+      "receipt": "1 track(s) replayed as time-based WAAPI in clone/motion-replay.js (parameters verbatim from motion-doc.json; owner probe unavailable)",
+      "source": "motion-pass",
+      "status": "pending",
+      "updatedAt": "2026-12-02T09:39:58.325Z"
+    },
+    {
+      "id": "pass-sampled-86218c39",
+      "createdAt": "2026-12-02T09:19:48.421Z",
+      "selector": "div:nth-of-type(2)>div:nth-of-type(3)>div>div:nth-of-type(2)>div:nth-of-type(11)",
+      "scope": "div:nth-of-type(2)>div:nth-of-type(3)>div>div:nth-of-type(2)>div:nth-of-type(11)",
+      "tier": "sampled",
+      "action": "player-applied",
+      "verify": "warn",
+      "receipt": "1 track(s) replayed as time-based WAAPI in clone/motion-replay.js (parameters verbatim from motion-doc.json; owner probe unavailable)",
+      "source": "motion-pass",
+      "status": "pending",
+      "updatedAt": "2026-12-02T09:39:58.326Z"
+    },
+    {
+      "id": "pass-sampled-f00d1774",
+      "createdAt": "2026-12-02T09:19:48.421Z",
+      "selector": "main>section:nth-of-type(5)>div>div>div:nth-of-type(2)",
+      "scope": "main>section:nth-of-type(5)>div>div>div:nth-of-type(2)",
+      "tier": "sampled",
+      "action": "player-applied",
+      "verify": "warn",
+      "receipt": "1 track(s) replayed as time-based WAAPI in clone/motion-replay.js (parameters verbatim from motion-doc.json; owner probe unavailable)",
+      "source": "motion-pass",
+      "status": "pending",
+      "updatedAt": "2026-12-02T09:39:58.326Z"
+    },
+    {
+      "id": "pass-sampled-edaea5be",
+      "createdAt": "2026-12-02T09:19:48.422Z",
+      "selector": "main>section:nth-of-type(6)>div>div>div:nth-of-type(2)",
+      "scope": "main>section:nth-of-type(6)>div>div>div:nth-of-type(2)",
+      "tier": "sampled",
+      "action": "player-applied",
+      "verify": "warn",
+      "receipt": "1 track(s) replayed as time-based WAAPI in clone/motion-replay.js (parameters verbatim from motion-doc.json; owner probe unavailable)",
+      "source": "motion-pass",
+      "status": "pending",
+      "updatedAt": "2026-12-02T09:39:58.327Z"
+    },
+    {
+      "id": "pass-sampled-d143e7c2",
+      "createdAt": "2026-12-02T09:19:48.423Z",
+      "selector": "div>div:nth-of-type(2)>div>svg>g:nth-of-type(5)",
+      "scope": "div>div:nth-of-type(2)>div>svg>g:nth-of-type(5)",
+      "tier": "sampled",
+      "action": "player-applied",
+      "verify": "warn",
+      "receipt": "1 track(s) replayed as time-based WAAPI in clone/motion-replay.js (parameters verbatim from motion-doc.json; owner probe unavailable); 1 track(s) skipped",
+      "source": "motion-pass",
+      "status": "pending",
+      "updatedAt": "2026-12-02T09:39:58.327Z"
+    },
+    {
+      "id": "pass-sampled-7209a6cb",
+      "createdAt": "2026-12-02T09:19:48.424Z",
+      "selector": "div>div:nth-of-type(2)>div>svg>g:nth-of-type(6)",
+      "scope": "div>div:nth-of-type(2)>div>svg>g:nth-of-type(6)",
+      "tier": "sampled",
+      "action": "player-applied",
+      "verify": "warn",
+      "receipt": "1 track(s) replayed as time-based WAAPI in clone/motion-replay.js (parameters verbatim from motion-doc.json; owner probe unavailable); 1 track(s) skipped",
+      "source": "motion-pass",
+      "status": "pending",
+      "updatedAt": "2026-12-02T09:39:58.327Z"
+    },
+    {
+      "id": "pass-sampled-443e8c55",
+      "createdAt": "2026-12-02T09:19:48.424Z",
+      "selector": "div:nth-of-type(2)>div>div:nth-of-type(1)>div:nth-of-type(2)>span",
+      "scope": "div:nth-of-type(2)>div>div:nth-of-type(1)>div:nth-of-type(2)>span",
+      "tier": "sampled",
+      "action": "player-applied",
+      "verify": "warn",
+      "receipt": "2 track(s) replayed as time-based WAAPI in clone/motion-replay.js (parameters verbatim from motion-doc.json; owner probe unavailable)",
+      "source": "motion-pass",
+      "status": "pending",
+      "updatedAt": "2026-12-02T09:39:58.328Z"
+    },
+    {
+      "id": "pass-waapi-cf15e721",
+      "createdAt": "2026-12-02T09:19:48.425Z",
+      "selector": "div>div>div:nth-of-type(1)>div>p",
+      "scope": "div>div>div:nth-of-type(1)>div>p",
+      "tier": "introspected-waapi",
+      "action": "skipped",
+      "verify": "skipped",
+      "receipt": "skipped — view-linked — no time-based player form (receipted; the input linkage cannot be reproduced by a clock)",
+      "source": "motion-pass",
+      "status": "skipped",
+      "updatedAt": "2026-12-02T09:39:58.328Z",
+      "introspectedBinding": {
+        "provenance": "introspected",
+        "docTrackId": "t-85935d03a1a5",
+        "trackFingerprint": "85935d03a1a5bdf05abe90be90582c6dd636f3183912f7322e0da7ffb2d1cf6f"
+      }
+    },
+    {
+      "id": "pass-waapi-fdba0be9",
+      "createdAt": "2026-12-02T09:19:48.425Z",
+      "selector": "div>div>div>div:nth-of-type(1)>span:nth-of-type(1)",
+      "scope": "div>div>div>div:nth-of-type(1)>span:nth-of-type(1)",
+      "tier": "introspected-waapi",
+      "action": "skipped",
+      "verify": "skipped",
+      "receipt": "skipped — view-linked — no time-based player form (receipted; the input linkage cannot be reproduced by a clock)",
+      "source": "motion-pass",
+      "status": "skipped",
+      "updatedAt": "2026-12-02T09:39:58.329Z",
+      "introspectedBinding": {
+        "provenance": "introspected",
+        "docTrackId": "t-95963313d223",
+        "trackFingerprint": "95963313d223e9825aa9f1dd7b90885c8ac6057283a878f2bc02eb27d7f02b43"
+      }
+    },
+    {
+      "id": "pass-waapi-f72d19b1",
+      "createdAt": "2026-12-02T09:19:48.425Z",
+      "selector": "div>div>div>div:nth-of-type(1)>span:nth-of-type(2)",
+      "scope": "div>div>div>div:nth-of-type(1)>span:nth-of-type(2)",
+      "tier": "introspected-waapi",
+      "action": "skipped",
+      "verify": "skipped",
+      "receipt": "skipped — view-linked — no time-based player form (receipted; the input linkage cannot be reproduced by a clock)",
+      "source": "motion-pass",
+      "status": "skipped",
+      "updatedAt": "2026-12-02T09:39:58.329Z",
+      "introspectedBinding": {
+        "provenance": "introspected",
+        "docTrackId": "t-9f5709c07d43",
+        "trackFingerprint": "9f5709c07d436af0cd4ca21993bffe9c54758e811b5465905350f6358cf3e6a5"
+      }
+    },
+    {
+      "id": "pass-waapi-5a4d345e",
+      "createdAt": "2026-12-02T09:19:48.425Z",
+      "selector": "div:nth-of-type(2)>div:nth-of-type(2)>div>span:nth-of-type(2)>span:nth-of-type(1)",
+      "scope": "div:nth-of-type(2)>div:nth-of-type(2)>div>span:nth-of-type(2)>span:nth-of-type(1)",
+      "tier": "introspected-waapi",
+      "action": "skipped",
+      "verify": "skipped",
+      "receipt": "skipped — view-linked — no time-based player form (receipted; the input linkage cannot be reproduced by a clock)",
+      "source": "motion-pass",
+      "status": "skipped",
+      "updatedAt": "2026-12-02T09:39:58.330Z",
+      "introspectedBinding": {
+        "provenance": "introspected",
+        "docTrackId": "t-2313ff0518a1",
+        "trackFingerprint": "2313ff0518a1b38a6b2d70cba735c8683f8f1c84c481fe2264cb63098873cb82"
+      }
+    },
+    {
+      "id": "pass-waapi-fbb042db",
+      "createdAt": "2026-12-02T09:19:48.426Z",
+      "selector": "div:nth-of-type(2)>div:nth-of-type(2)>div>span:nth-of-type(2)>span:nth-of-type(2)",
+      "scope": "div:nth-of-type(2)>div:nth-of-type(2)>div>span:nth-of-type(2)>span:nth-of-type(2)",
+      "tier": "introspected-waapi",
+      "action": "skipped",
+      "verify": "skipped",
+      "receipt": "skipped — view-linked — no time-based player form (receipted; the input linkage cannot be reproduced by a clock)",
+      "source": "motion-pass",
+      "status": "skipped",
+      "updatedAt": "2026-12-02T09:39:58.331Z",
+      "introspectedBinding": {
+        "provenance": "introspected",
+        "docTrackId": "t-19cd334d14be",
+        "trackFingerprint": "19cd334d14bea87fe409f78c1da535b3876dea4d4aeb107280354473faba9653"
+      }
+    },
+    {
+      "id": "pass-waapi-85feebba",
+      "createdAt": "2026-12-02T09:19:48.426Z",
+      "selector": "div>div>div:nth-of-type(2)>div:nth-of-type(2)>p:nth-of-type(3)",
+      "scope": "div>div>div:nth-of-type(2)>div:nth-of-type(2)>p:nth-of-type(3)",
+      "tier": "introspected-waapi",
+      "action": "skipped",
+      "verify": "skipped",
+      "receipt": "skipped — view-linked — no time-based player form (receipted; the input linkage cannot be reproduced by a clock)",
+      "source": "motion-pass",
+      "status": "skipped",
+      "updatedAt": "2026-12-02T09:39:58.331Z",
+      "introspectedBinding": {
+        "provenance": "introspected",
+        "docTrackId": "t-238de69c2646",
+        "trackFingerprint": "238de69c264662140920dff015a84ffbd14c4fedcf709c836b0e7d17ed4b6642"
+      }
+    },
+    {
+      "id": "pass-waapi-bc603cf5",
+      "createdAt": "2026-12-02T09:19:48.426Z",
+      "selector": "div>div>div:nth-of-type(2)>div>span",
+      "scope": "div>div>div:nth-of-type(2)>div>span",
+      "tier": "introspected-waapi",
+      "action": "skipped",
+      "verify": "skipped",
+      "receipt": "skipped — view-linked — no time-based player form (receipted; the input linkage cannot be reproduced by a clock)",
+      "source": "motion-pass",
+      "status": "skipped",
+      "updatedAt": "2026-12-02T09:39:58.332Z",
+      "introspectedBinding": {
+        "provenance": "introspected",
+        "docTrackId": "t-af8d2ec2ac02",
+        "trackFingerprint": "af8d2ec2ac023acf0e3453ef1f0f7b450ab41c2669169db0469ab1825724f934"
+      }
+    },
+    {
+      "id": "pass-waapi-1e30d70f",
+      "createdAt": "2026-12-02T09:19:48.427Z",
+      "selector": "div>div:nth-of-type(2)>div>div>p",
+      "scope": "div>div:nth-of-type(2)>div>div>p",
+      "tier": "introspected-waapi",
+      "action": "skipped",
+      "verify": "skipped",
+      "receipt": "skipped — view-linked — no time-based player form (receipted; the input linkage cannot be reproduced by a clock)",
+      "source": "motion-pass",
+      "status": "skipped",
+      "updatedAt": "2026-12-02T09:39:58.332Z",
+      "introspectedBinding": {
+        "provenance": "introspected",
+        "docTrackId": "t-695d22ad610f",
+        "trackFingerprint": "695d22ad610f15045a3765d96d958d3bffd2df8b2225ecbd7ec3915397154b63"
+      }
+    },
+    {
+      "id": "pass-waapi-3d3b6133",
+      "createdAt": "2026-12-02T09:19:48.427Z",
+      "selector": "div>div:nth-of-type(2)>div>div>span",
+      "scope": "div>div:nth-of-type(2)>div>div>span",
+      "tier": "introspected-waapi",
+      "action": "skipped",
+      "verify": "skipped",
+      "receipt": "skipped — view-linked — no time-based player form (receipted; the input linkage cannot be reproduced by a clock)",
+      "source": "motion-pass",
+      "status": "skipped",
+      "updatedAt": "2026-12-02T09:39:58.332Z",
+      "introspectedBinding": {
+        "provenance": "introspected",
+        "docTrackId": "t-3abcdef71d0a",
+        "trackFingerprint": "3abcdef71d0ac406dbd279096452dd219f28c992b5532caff299b6bcf55a7a5c"
+      }
+    },
+    {
+      "id": "pass-waapi-46e5716f",
+      "createdAt": "2026-12-02T09:19:48.427Z",
+      "selector": "div>div>div>div:nth-of-type(2)>p:nth-of-type(2)",
+      "scope": "div>div>div>div:nth-of-type(2)>p:nth-of-type(2)",
+      "tier": "introspected-waapi",
+      "action": "skipped",
+      "verify": "skipped",
+      "receipt": "skipped — view-linked — no time-based player form (receipted; the input linkage cannot be reproduced by a clock)",
+      "source": "motion-pass",
+      "status": "skipped",
+      "updatedAt": "2026-12-02T09:39:58.333Z",
+      "introspectedBinding": {
+        "provenance": "introspected",
+        "docTrackId": "t-e71ce5a2edba",
+        "trackFingerprint": "e71ce5a2edba20a782413676ea291918ecc33ac43eed361419a19986cebe914e"
+      }
+    },
+    {
+      "id": "pass-waapi-aefbd45f",
+      "createdAt": "2026-12-02T09:19:48.428Z",
+      "selector": "div>div>div>div:nth-of-type(2)>p:nth-of-type(3)",
+      "scope": "div>div>div>div:nth-of-type(2)>p:nth-of-type(3)",
+      "tier": "introspected-waapi",
+      "action": "skipped",
+      "verify": "skipped",
+      "receipt": "skipped — view-linked — no time-based player form (receipted; the input linkage cannot be reproduced by a clock)",
+      "source": "motion-pass",
+      "status": "skipped",
+      "updatedAt": "2026-12-02T09:39:58.336Z",
+      "introspectedBinding": {
+        "provenance": "introspected",
+        "docTrackId": "t-10b9c5e3915f",
+        "trackFingerprint": "10b9c5e3915ff50759b64999c355f0b4f8d1d0a2dd939fa7cb135074809fcb79"
+      }
+    },
+    {
+      "id": "pass-sampled-c75cdf6c",
+      "createdAt": "2026-12-02T09:19:48.428Z",
+      "selector": "span>span>span:nth-of-type(1)>span:nth-of-type(2)>span:nth-of-type(2)",
+      "scope": "span>span>span:nth-of-type(1)>span:nth-of-type(2)>span:nth-of-type(2)",
+      "tier": "sampled",
+      "action": "player-applied",
+      "verify": "warn",
+      "receipt": "1 track(s) replayed as time-based WAAPI in clone/motion-replay.js (parameters verbatim from motion-doc.json; owner probe unavailable); 1 track(s) skipped",
+      "source": "motion-pass",
+      "status": "pending",
+      "updatedAt": "2026-12-02T09:39:58.319Z"
+    },
+    {
+      "id": "pass-sampled-fc3a9d12",
+      "createdAt": "2026-12-02T09:19:48.428Z",
+      "selector": "div>div:nth-of-type(2)>div>div:nth-of-type(2)>div:nth-of-type(2)",
+      "scope": "div>div:nth-of-type(2)>div>div:nth-of-type(2)>div:nth-of-type(2)",
+      "tier": "sampled",
+      "action": "skipped",
+      "verify": "warn",
+      "receipt": "skipped — ongoing motion with no periodic fit — a clip that stops is a fabricated ending; sample longer so the marquee class can win, or the element stays static in the draft",
+      "source": "motion-pass",
+      "status": "pending",
+      "updatedAt": "2026-12-02T09:39:58.336Z",
+      "introspectedBinding": {
+        "provenance": "introspected",
+        "docTrackId": "t-a4e271f81ba2",
+        "trackFingerprint": "a4e271f81ba2e754e2cdca585b5701b247a4062d996d8e70c6293ab895025d22"
+      }
+    },
+    {
+      "id": "pass-sampled-6dc784e7",
+      "createdAt": "2026-12-02T09:19:48.429Z",
+      "selector": "div>div:nth-of-type(2)>div>svg>g:nth-of-type(3)",
+      "scope": "div>div:nth-of-type(2)>div>svg>g:nth-of-type(3)",
+      "tier": "sampled",
+      "action": "skipped",
+      "verify": "warn",
+      "receipt": "skipped — ongoing motion with no periodic fit — a clip that stops is a fabricated ending; sample longer so the marquee class can win, or the element stays static in the draft",
+      "source": "motion-pass",
+      "status": "pending",
+      "updatedAt": "2026-12-02T09:39:58.337Z"
+    },
+    {
+      "id": "pass-sampled-0f40c250",
+      "createdAt": "2026-12-02T09:19:48.429Z",
+      "selector": "div>div:nth-of-type(2)>div>svg>g:nth-of-type(4)",
+      "scope": "div>div:nth-of-type(2)>div>svg>g:nth-of-type(4)",
+      "tier": "sampled",
+      "action": "skipped",
+      "verify": "warn",
+      "receipt": "skipped — ongoing motion with no periodic fit — a clip that stops is a fabricated ending; sample longer so the marquee class can win, or the element stays static in the draft",
+      "source": "motion-pass",
+      "status": "pending",
+      "updatedAt": "2026-12-02T09:39:58.337Z"
+    },
+    {
+      "id": "pass-sampled-a98379a5",
+      "createdAt": "2026-12-02T09:19:48.429Z",
+      "selector": "div>div:nth-of-type(2)>div>div:nth-of-type(2)>div:nth-of-type(1)",
+      "scope": "div>div:nth-of-type(2)>div>div:nth-of-type(2)>div:nth-of-type(1)",
+      "tier": "sampled",
+      "action": "skipped",
+      "verify": "skipped",
+      "receipt": "skipped — the captured CSS already animates transform on this element — a player would stack a second writer (css-inherited wins)",
+      "source": "motion-pass",
+      "status": "skipped",
+      "updatedAt": "2026-12-02T09:39:58.338Z",
+      "introspectedBinding": {
+        "provenance": "introspected",
+        "docTrackId": "t-a50d4fec9ae8",
+        "trackFingerprint": "a50d4fec9ae8df068afdd53298a1956801bed44406d7b41a0e8b19b667ca69ba"
+      }
+    },
+    {
+      "id": "pass-waapi-fa768c1e",
+      "createdAt": "2026-12-02T09:26:07.301Z",
+      "selector": "span:nth-of-type(6)>span:nth-of-type(1)>span:nth-of-type(2)>span>span:nth-of-type(3)",
+      "scope": "span:nth-of-type(6)>span:nth-of-type(1)>span:nth-of-type(2)>span>span:nth-of-type(3)",
+      "tier": "introspected-waapi",
+      "action": "player-applied",
+      "verify": "warn",
+      "receipt": "1 track(s) replayed as time-based WAAPI in clone/motion-replay.js (parameters verbatim from motion-doc.json; owner probe unavailable)",
+      "source": "motion-pass",
+      "status": "pending",
+      "updatedAt": "2026-12-02T09:39:58.317Z",
+      "introspectedBinding": {
+        "provenance": "introspected",
+        "docTrackId": "t-2e1e8dbfc6a9",
+        "trackFingerprint": "2e1e8dbfc6a91a5fa9e042a0db2c1256212679986d31c5a212f5a211cefad5b1"
+      }
+    }
+  ]
+}

@@ -16,6 +16,7 @@
     "dev:aster": "npm run dev --workspace=@templates/aster",
     "dev:blackplus": "npm run dev --workspace=@templates/blackplus",
     "dev:crema": "npm run dev --workspace=@templates/crema",
+    "dev:docagent": "npm run dev --workspace=@templates/docagent",
     "dev:fieldhand": "npm run dev --workspace=@templates/fieldhand",
     "dev:flowcraft": "npm run dev --workspace=@templates/flowcraft",
     "dev:forge": "npm run dev --workspace=@templates/forge",

@@ -1,0 +1,795 @@
+{
+  "url": "http://127.0.0.1:51642/",
+  "viewport": {
+    "width": 1728,
+    "height": 982,
+    "dpr": 2
+  },
+  "mode": "CSS1Compat",
+  "discovery": {
+    "startedAt": "2026-12-02T09:45:10.301Z",
+    "endedAt": "2026-12-02T09:45:12.553Z",
+    "durationMs": 2250.5,
+    "documentHidden": false,
+    "scrollSweep": {
+      "from": 0,
+      "to": 13824,
+      "steps": 6,
+      "positions": [
+        0,
+        2304,
+        4608,
+        6912,
+        9216,
+        11520,
+        13824
+      ]
+    },
+    "observeMs": 1500,
+    "elementsScanned": 2637,
+    "staticCandidateCount": 160,
+    "keyframesFound": [
+      "marquee-x",
+      "shimmer-text",
+      "pill-shimmer",
+      "caret-blink",
+      "typing-dot",
+      "scan-line",
+      "spin-slow",
+      "flow-dash",
+      "border-angle",
+      "spin",
+      "ping",
+      "pulse",
+      "enter",
+      "exit"
+    ],
+    "hoverTriggersProbed": [],
+    "marqueeSelectorsProbed": [],
+    "earlyMotionRecorder": {
+      "ran": true,
+      "durationMs": 3326.7,
+      "rowsObserved": 1,
+      "strongRows": 0
+    },
+    "runner": {
+      "kitVersion": "0.18.0",
+      "mode": "cdp-launched",
+      "chromeVersion": "Chrome/158.0.8127.107",
+      "headless": true,
+      "profile": "temp",
+      "viewport": {
+        "width": 1728,
+        "height": 982,
+        "dpr": 2,
+        "sources": {
+          "width": "target.json",
+          "height": "live.json",
+          "dpr": "live.json"
+        }
+      },
+      "rafProbe": {
+        "frames": 31,
+        "ms": 701,
+        "hz": 62,
+        "attempts": 1
+      },
+      "animProbe": {
+        "expectedPxPerSec": 100,
+        "measuredPxPerSec": 98.86
+      }
+    }
+  },
+  "behaviors": {
+    "mutation:span.inline-flex.shrink-0": {
+      "trigger": "mutation",
+      "kind": "observed-mutation",
+      "selector": "div:nth-of-type(2)>div:nth-of-type(3)>div>div:nth-of-type(2)>span:nth-of-type(1)",
+      "measured": {
+        "after": {
+          "opacity": 1,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "flex"
+        },
+        "sampleCount": 1
+      }
+    },
+    "mutation:span.flex.h-8": {
+      "trigger": "mutation",
+      "kind": "observed-mutation",
+      "selector": "div:nth-of-type(2)>div>div:nth-of-type(1)>div:nth-of-type(2)>span",
+      "measured": {
+        "after": {
+          "opacity": 1,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "flex"
+        },
+        "sampleCount": 1
+      }
+    }
+  },
+  "declared": {
+    "declared:div.h-full.w-[32vw]": {
+      "hints": [
+        "class-marker"
+      ],
+      "startState": {
+        "opacity": 0,
+        "transform": "matrix(1, 0, 0, 1, -552.953, 0)",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "block"
+      },
+      "text": null
+    },
+    "declared:header.fixed.inset-x-0": {
+      "hints": [
+        "class-marker"
+      ],
+      "startState": {
+        "opacity": 1,
+        "transform": "none",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "block"
+      },
+      "text": "DocAgentProductCustomersPricingDocsBook a demo"
+    },
+    "declared:span.mb-fill.bg-brand": {
+      "hints": [
+        "transition-from-start-state"
+      ],
+      "temporal": {
+        "candidate": "weak",
+        "mechanism": "css-transition",
+        "durationMs": 600,
+        "delayMs": 0,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)",
+        "signals": [
+          "transition-from-start-state"
+        ]
+      },
+      "startState": {
+        "opacity": 1,
+        "transform": "matrix(0, 0, 0, 0, 0, 0)",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "block"
+      },
+      "text": null
+    },
+    "declared:span>span>span>svg[1][0][1]": {
+      "hints": [
+        "transition-from-start-state"
+      ],
+      "temporal": {
+        "candidate": "weak",
+        "mechanism": "css-transition",
+        "durationMs": 500,
+        "delayMs": 0,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)",
+        "signals": [
+          "transition-from-start-state"
+        ]
+      },
+      "startState": {
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, -17.55, 0)",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "block"
+      },
+      "text": null
+    },
+    "declared:div>h1>span>span[0][1][1]": {
+      "hints": [
+        "attr:data-revealed"
+      ],
+      "startState": {
+        "opacity": 1,
+        "transform": "none",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "inline"
+      },
+      "text": "Every release, documented for your customersagentsteamagents"
+    },
+    "declared:span.mb-fill.bg-ink/[0.06]": {
+      "hints": [
+        "transition-from-start-state"
+      ],
+      "temporal": {
+        "candidate": "weak",
+        "mechanism": "css-transition",
+        "durationMs": 600,
+        "delayMs": 0,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)",
+        "signals": [
+          "transition-from-start-state"
+        ]
+      },
+      "startState": {
+        "opacity": 1,
+        "transform": "matrix(0, 0, 0, 0, 0, 0)",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "block"
+      },
+      "text": null
+    },
+    "declared:div.marquee-track": {
+      "hints": [
+        "animation-name:marquee-x"
+      ],
+      "temporal": {
+        "candidate": "strong",
+        "kind": "css-animation",
+        "trigger": "load",
+        "animationName": "marquee-x",
+        "durationMs": 36000,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterationCount": "infinite",
+        "signals": [
+          "animation-name:marquee-x"
+        ],
+        "reason": "named CSS animation marquee-x with 36000ms duration"
+      },
+      "startState": {
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "flex"
+      },
+      "text": "NorthstackParcelwiseKestrelLumoraTidewaterFieldnote"
+    },
+    "declared:problem-title": {
+      "hints": [
+        "attr:data-revealed"
+      ],
+      "startState": {
+        "opacity": 1,
+        "transform": "none",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "block"
+      },
+      "text": "Your team ships twice a week. Your docs fall further behind."
+    },
+    "declared:div>div>span>span[0][1][1]": {
+      "hints": [
+        "animation-name:typing-dot"
+      ],
+      "temporal": {
+        "candidate": "strong",
+        "kind": "css-animation",
+        "trigger": "load",
+        "animationName": "typing-dot",
+        "durationMs": 1200,
+        "delayMs": 0,
+        "easing": "ease-in-out",
+        "iterationCount": "infinite",
+        "signals": [
+          "animation-name:typing-dot"
+        ],
+        "reason": "named CSS animation typing-dot with 1200ms duration"
+      },
+      "startState": {
+        "opacity": 0.3,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "block"
+      },
+      "text": null
+    },
+    "declared:div>div>span>span[1][1][1]": {
+      "hints": [
+        "animation-name:typing-dot"
+      ],
+      "temporal": {
+        "candidate": "strong",
+        "kind": "css-animation",
+        "trigger": "load",
+        "animationName": "typing-dot",
+        "durationMs": 1200,
+        "delayMs": 150,
+        "easing": "ease-in-out",
+        "iterationCount": "infinite",
+        "signals": [
+          "animation-name:typing-dot"
+        ],
+        "reason": "named CSS animation typing-dot with 1200ms duration"
+      },
+      "startState": {
+        "opacity": 0.3,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "block"
+      },
+      "text": null
+    },
+    "declared:div>div>span>span[2][1][1]": {
+      "hints": [
+        "animation-name:typing-dot"
+      ],
+      "temporal": {
+        "candidate": "strong",
+        "kind": "css-animation",
+        "trigger": "load",
+        "animationName": "typing-dot",
+        "durationMs": 1200,
+        "delayMs": 300,
+        "easing": "ease-in-out",
+        "iterationCount": "infinite",
+        "signals": [
+          "animation-name:typing-dot"
+        ],
+        "reason": "named CSS animation typing-dot with 1200ms duration"
+      },
+      "startState": {
+        "opacity": 0.3,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "block"
+      },
+      "text": null
+    },
+    "declared:inbox-title": {
+      "hints": [
+        "attr:data-revealed"
+      ],
+      "startState": {
+        "opacity": 1,
+        "transform": "none",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "block"
+      },
+      "text": "Each release lands as a task, ready to review."
+    },
+    "declared:button.ml-auto.inline-flex": {
+      "hints": [
+        "class-marker",
+        "transition-from-start-state"
+      ],
+      "temporal": {
+        "candidate": "weak",
+        "mechanism": "css-transition",
+        "durationMs": 300,
+        "delayMs": 0,
+        "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+        "signals": [
+          "transition-from-start-state"
+        ]
+      },
+      "startState": {
+        "opacity": 0,
+        "transform": "none",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "flex"
+      },
+      "text": "Replay"
+    },
+    "declared:span.absolute.inset-x-0": {
+      "hints": [
+        "transition-from-start-state"
+      ],
+      "temporal": {
+        "candidate": "weak",
+        "mechanism": "css-transition",
+        "durationMs": 800,
+        "delayMs": 60,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)",
+        "signals": [
+          "transition-from-start-state"
+        ]
+      },
+      "startState": {
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, -10.5)",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "flex"
+      },
+      "text": "0123456789"
+    },
+    "declared:span.pointer-events-none.absolute": {
+      "hints": [
+        "class-marker",
+        "transition-from-start-state"
+      ],
+      "temporal": {
+        "candidate": "weak",
+        "mechanism": "css-transition",
+        "durationMs": 200,
+        "delayMs": 0,
+        "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+        "signals": [
+          "transition-from-start-state"
+        ]
+      },
+      "startState": {
+        "opacity": 0,
+        "transform": "none",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "block"
+      },
+      "text": "Scheduled weekly scan"
+    },
+    "declared:introducing-title": {
+      "hints": [
+        "attr:data-revealed"
+      ],
+      "startState": {
+        "opacity": 1,
+        "transform": "none",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "block"
+      },
+      "text": "DocAgent keeps pace with every release, on its own or when a"
+    },
+    "declared:collaboration-title": {
+      "hints": [
+        "attr:data-revealed"
+      ],
+      "startState": {
+        "opacity": 1,
+        "transform": "none",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "block"
+      },
+      "text": "One review, shared by your team and DocAgent."
+    },
+    "declared:span.inline-block.transition-[opacity,filter,translate]": {
+      "hints": [
+        "class-marker",
+        "transition-from-start-state"
+      ],
+      "temporal": {
+        "candidate": "weak",
+        "mechanism": "css-transition",
+        "durationMs": 300,
+        "delayMs": 0,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)",
+        "signals": [
+          "transition-from-start-state"
+        ]
+      },
+      "startState": {
+        "opacity": 0,
+        "transform": "none",
+        "filter": "blur(2px)",
+        "visibility": "visible",
+        "display": "inline-block"
+      },
+      "text": "T"
+    },
+    "declared:workflows-title": {
+      "hints": [
+        "attr:data-revealed"
+      ],
+      "startState": {
+        "opacity": 1,
+        "transform": "none",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "block"
+      },
+      "text": "Wired into the tools you already use."
+    },
+    "declared:div>svg>g>path[1][1][0]": {
+      "hints": [
+        "animation-name:flow-dash"
+      ],
+      "temporal": {
+        "candidate": "strong",
+        "kind": "css-animation",
+        "trigger": "load",
+        "animationName": "flow-dash",
+        "durationMs": 1200,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterationCount": "infinite",
+        "signals": [
+          "animation-name:flow-dash"
+        ],
+        "reason": "named CSS animation flow-dash with 1200ms duration"
+      },
+      "startState": {
+        "opacity": 1,
+        "transform": "none",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "inline"
+      },
+      "text": null
+    },
+    "declared:div>svg>g>path[1][2][0]": {
+      "hints": [
+        "animation-name:flow-dash"
+      ],
+      "temporal": {
+        "candidate": "strong",
+        "kind": "css-animation",
+        "trigger": "load",
+        "animationName": "flow-dash",
+        "durationMs": 1200,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterationCount": "infinite",
+        "signals": [
+          "animation-name:flow-dash"
+        ],
+        "reason": "named CSS animation flow-dash with 1200ms duration"
+      },
+      "startState": {
+        "opacity": 1,
+        "transform": "none",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "inline"
+      },
+      "text": null
+    },
+    "declared:span.size-1.5.shrink-0": {
+      "hints": [
+        "animation-name:pulse"
+      ],
+      "temporal": {
+        "candidate": "strong",
+        "kind": "css-animation",
+        "trigger": "load",
+        "animationName": "pulse",
+        "durationMs": 2000,
+        "delayMs": 0,
+        "easing": "cubic-bezier(0.4, 0, 0.6, 1)",
+        "iterationCount": "infinite",
+        "signals": [
+          "animation-name:pulse"
+        ],
+        "reason": "named CSS animation pulse with 2000ms duration"
+      },
+      "startState": {
+        "opacity": 1,
+        "transform": "none",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "block"
+      },
+      "text": null
+    },
+    "declared:div>div>svg>path[1][2][0]": {
+      "hints": [
+        "animation-name:flow-dash"
+      ],
+      "temporal": {
+        "candidate": "strong",
+        "kind": "css-animation",
+        "trigger": "load",
+        "animationName": "flow-dash",
+        "durationMs": 1200,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterationCount": "infinite",
+        "signals": [
+          "animation-name:flow-dash"
+        ],
+        "reason": "named CSS animation flow-dash with 1200ms duration"
+      },
+      "startState": {
+        "opacity": 1,
+        "transform": "none",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "inline"
+      },
+      "text": null
+    },
+    "declared:div>div>svg>circle[4][2][0]": {
+      "hints": [
+        "transition-from-start-state"
+      ],
+      "temporal": {
+        "candidate": "weak",
+        "mechanism": "css-transition",
+        "durationMs": 500,
+        "delayMs": 0,
+        "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+        "signals": [
+          "transition-from-start-state"
+        ]
+      },
+      "startState": {
+        "opacity": 0,
+        "transform": "matrix(0.6, 0, 0, 0.6, 0, 0)",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "inline"
+      },
+      "text": null
+    },
+    "declared:testimonials-title": {
+      "hints": [
+        "attr:data-revealed"
+      ],
+      "startState": {
+        "opacity": 1,
+        "transform": "none",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "block"
+      },
+      "text": "From the people who review the drafts."
+    },
+    "declared:span.link-arrow": {
+      "hints": [
+        "transition-from-start-state"
+      ],
+      "temporal": {
+        "candidate": "weak",
+        "mechanism": "css-transition",
+        "durationMs": 450,
+        "delayMs": 0,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1), ease",
+        "signals": [
+          "transition-from-start-state"
+        ]
+      },
+      "startState": {
+        "opacity": 0,
+        "transform": "matrix(1, 0, 0, 1, -6, 0)",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "flex"
+      },
+      "text": null
+    },
+    "declared:closing-title": {
+      "hints": [
+        "attr:data-revealed"
+      ],
+      "startState": {
+        "opacity": 1,
+        "transform": "none",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "block"
+      },
+      "text": "Your product keeps moving. Your docs can keep pace."
+    },
+    "declared:span.mb-fill.bg-[#dfe7ef]": {
+      "hints": [
+        "transition-from-start-state"
+      ],
+      "temporal": {
+        "candidate": "weak",
+        "mechanism": "css-transition",
+        "durationMs": 600,
+        "delayMs": 0,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)",
+        "signals": [
+          "transition-from-start-state"
+        ]
+      },
+      "startState": {
+        "opacity": 1,
+        "transform": "matrix(0, 0, 0, 0, 0, 0)",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "block"
+      },
+      "text": null
+    },
+    "declared:div.cursor-root": {
+      "hints": [
+        "data-state",
+        "transition-from-start-state"
+      ],
+      "temporal": {
+        "candidate": "weak",
+        "mechanism": "css-transition",
+        "durationMs": 300,
+        "delayMs": 0,
+        "easing": "ease",
+        "signals": [
+          "transition-from-start-state"
+        ]
+      },
+      "startState": {
+        "opacity": 0,
+        "transform": "none",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "block"
+      },
+      "text": "Try it"
+    },
+    "declared:div.cursor-ring": {
+      "hints": [
+        "will-change:transform"
+      ],
+      "startState": {
+        "opacity": 1,
+        "transform": "none",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "block"
+      },
+      "text": null
+    },
+    "declared:div.cursor-dot": {
+      "hints": [
+        "will-change:transform"
+      ],
+      "startState": {
+        "opacity": 1,
+        "transform": "none",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "block"
+      },
+      "text": null
+    },
+    "declared:div.cursor-label": {
+      "hints": [
+        "will-change:transform"
+      ],
+      "startState": {
+        "opacity": 1,
+        "transform": "none",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "block"
+      },
+      "text": "Try it"
+    },
+    "declared:div.cursor-label-inner": {
+      "hints": [
+        "transition-from-start-state"
+      ],
+      "temporal": {
+        "candidate": "weak",
+        "mechanism": "css-transition",
+        "durationMs": 350,
+        "delayMs": 0,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1), ease",
+        "signals": [
+          "transition-from-start-state"
+        ]
+      },
+      "startState": {
+        "opacity": 0,
+        "transform": "matrix(0.6, 0, 0, 0.6, 0, 0)",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "inline-flex"
+      },
+      "text": "Try it"
+    },
+    "declared:html>body>a[2][1]": {
+      "hints": [
+        "will-change:transform"
+      ],
+      "startState": {
+        "opacity": 1,
+        "transform": "none",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "block"
+      },
+      "text": null
+    }
+  }
+}

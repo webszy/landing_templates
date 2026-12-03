@@ -1,0 +1,139 @@
+{
+  "kitVersion": "0.18.0",
+  "at": "2026-12-02T09:44:32.401Z",
+  "mode": "cdp-launched",
+  "chromeVersion": "Chrome/158.0.8127.107",
+  "headless": true,
+  "profile": "temp",
+  "viewport": {
+    "width": 1728,
+    "height": 982,
+    "dpr": 2,
+    "sources": {
+      "width": "target.json",
+      "height": "live.json",
+      "dpr": "live.json"
+    }
+  },
+  "sides": [
+    {
+      "side": "clone",
+      "url": "http://127.0.0.1:51487/",
+      "leaves": 1423,
+      "byKind": {
+        "painted-box": 113,
+        "text": 972,
+        "media": 169,
+        "painted-container": 163,
+        "bg-image": 6
+      },
+      "settle": {
+        "stable": true,
+        "scrolledTo": 14806,
+        "imagesPending": 0
+      },
+      "files": [
+        {
+          "file": "clone.json",
+          "bytes": 1138990
+        }
+      ],
+      "tookMs": 11985,
+      "viewportRead": {
+        "iw": 1728,
+        "cw": 1728,
+        "ih": 982,
+        "dpr": 2
+      },
+      "probe": {
+        "rafHz": 64,
+        "anim": {
+          "expectedPxPerSec": 100,
+          "measuredPxPerSec": 97.87
+        },
+        "attempts": 1
+      },
+      "paint": {
+        "stat": {
+          "width": 3456,
+          "height": 1964,
+          "sampled": 212112,
+          "nonUniformRatio": 0.0505,
+          "lumaMean": 236.9,
+          "lumaStdev": 47.1,
+          "nearBlank": false
+        }
+      },
+      "freeze": {
+        "supported": true,
+        "frozen": 13,
+        "ids": [
+          "css:pill-shimmer@main>section:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>a",
+          "css:marquee-x@section:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(3)>div>div:nth-of-type(1)",
+          "css:marquee-x@section:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(3)>div>div:nth-of-type(2)",
+          "css:caret-blink@div:nth-of-type(2)>div>p:nth-of-type(2)>span:nth-of-type(3)>span:nth-of-type(2)",
+          "css:caret-blink@div>div>div:nth-of-type(2)>p:nth-of-type(3)>span",
+          "css:typing-dot@div:nth-of-type(2)>div>div>span>span:nth-of-type(1)",
+          "css:typing-dot@div:nth-of-type(2)>div>div>span>span:nth-of-type(2)",
+          "css:typing-dot@div:nth-of-type(2)>div>div>span>span:nth-of-type(3)",
+          "css:flow-dash@div>div:nth-of-type(4)>div>svg>path:nth-of-type(1)",
+          "css:marquee-x@div>div:nth-of-type(2)>div>div:nth-of-type(1)>div:nth-of-type(1)",
+          "css:marquee-x@div>div:nth-of-type(2)>div>div:nth-of-type(1)>div:nth-of-type(2)",
+          "css:marquee-x@div>div:nth-of-type(2)>div>div:nth-of-type(2)>div:nth-of-type(1)",
+          "css:marquee-x@div>div:nth-of-type(2)>div>div:nth-of-type(2)>div:nth-of-type(2)"
+        ],
+        "players": [
+          {
+            "player": "motion-replay",
+            "frozen": 14,
+            "ids": [
+              "pingfusi:motion-replay",
+              "pingfusi:motion-replay",
+              "pingfusi:motion-replay",
+              "pingfusi:motion-replay",
+              "pingfusi:motion-replay",
+              "pingfusi:motion-replay",
+              "pingfusi:motion-replay",
+              "pingfusi:motion-replay",
+              "pingfusi:motion-replay",
+              "pingfusi:motion-replay",
+              "pingfusi:motion-replay",
+              "pingfusi:motion-replay",
+              "pingfusi:motion-replay",
+              "pingfusi:motion-replay"
+            ]
+          }
+        ],
+        "alreadyPaused": 4,
+        "skipped": {
+          "finished": 0,
+          "scrollLinked": 0,
+          "agentDom": 0,
+          "kitPlayer": 14,
+          "failed": 0
+        },
+        "unfreezable": [
+          "div>div:nth-of-type(2)>div>div:nth-of-type(2)>div:nth-of-type(2)",
+          "div>div:nth-of-type(2)>div>svg>g:nth-of-type(3)",
+          "div>div:nth-of-type(2)>div>svg>g:nth-of-type(4)",
+          "div>div:nth-of-type(2)>div>svg>g:nth-of-type(5)",
+          "div>div:nth-of-type(2)>div>svg>g:nth-of-type(6)",
+          "div>main>section:nth-of-type(3)>div>div:nth-of-type(2)",
+          "main>section:nth-of-type(5)>div>div>div:nth-of-type(2)",
+          "main>section:nth-of-type(6)>div>div>div:nth-of-type(2)",
+          "span>span>span:nth-of-type(1)>span:nth-of-type(2)>span:nth-of-type(2)"
+        ],
+        "stillMoving": [],
+        "watch": {
+          "ran": true,
+          "intervals": 2,
+          "intervalMs": 180,
+          "tracked": 126,
+          "writes": 0,
+          "truncated": false
+        },
+        "excludedMarkCount": 753
+      }
+    }
+  ]
+}

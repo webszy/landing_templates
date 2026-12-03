@@ -1,0 +1,4 @@
+{"ts":"2026-12-02T09:24:56.388Z","targets":1423,"visualComparisons":9339,"visualFails":42,"visualOk":false,"strictComparisons":31867,"strictFails":81,"widthMismatch":false,"heightMismatch":false}
+{"ts":"2026-12-02T09:26:31.631Z","targets":1423,"visualComparisons":9400,"visualFails":4,"visualOk":false,"strictComparisons":32018,"strictFails":4,"widthMismatch":false,"heightMismatch":false}
+{"ts":"2026-12-02T09:40:37.618Z","targets":1423,"visualComparisons":9400,"visualFails":41,"visualOk":false,"strictComparisons":32018,"strictFails":91,"widthMismatch":false,"heightMismatch":false}
+{"ts":"2026-12-02T09:44:37.552Z","targets":1423,"visualComparisons":9400,"visualFails":0,"visualOk":true,"strictComparisons":32018,"strictFails":0,"widthMismatch":false,"heightMismatch":false}

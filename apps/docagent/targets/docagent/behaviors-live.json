@@ -1,0 +1,2696 @@
+{
+  "url": "https://docagent-template.modulify.website/",
+  "viewport": {
+    "width": 1728,
+    "height": 982,
+    "dpr": 2
+  },
+  "mode": "CSS1Compat",
+  "discovery": {
+    "startedAt": "2026-12-02T09:31:45.270Z",
+    "endedAt": "2026-12-02T09:31:48.827Z",
+    "durationMs": 3556.2,
+    "documentHidden": false,
+    "scrollSweep": {
+      "from": 0,
+      "to": 13824,
+      "steps": 6,
+      "positions": [
+        0,
+        2304,
+        4608,
+        6912,
+        9216,
+        11520,
+        13824
+      ]
+    },
+    "observeMs": 1500,
+    "elementsScanned": 2640,
+    "staticCandidateCount": 224,
+    "keyframesFound": [
+      "marquee-x",
+      "shimmer-text",
+      "pill-shimmer",
+      "caret-blink",
+      "typing-dot",
+      "scan-line",
+      "spin-slow",
+      "flow-dash",
+      "border-angle",
+      "spin",
+      "ping",
+      "pulse",
+      "enter",
+      "exit"
+    ],
+    "hoverTriggersProbed": [],
+    "marqueeSelectorsProbed": [],
+    "earlyMotionRecorder": {
+      "ran": true,
+      "durationMs": 5031.7,
+      "rowsObserved": 93,
+      "strongRows": 4
+    },
+    "runner": {
+      "kitVersion": "0.18.0",
+      "mode": "cdp-launched",
+      "chromeVersion": "Chrome/158.0.8127.107",
+      "headless": true,
+      "profile": "temp",
+      "viewport": {
+        "width": 1728,
+        "height": 982,
+        "dpr": 2,
+        "sources": {
+          "width": "target.json",
+          "height": "live.json",
+          "dpr": "live.json"
+        }
+      },
+      "rafProbe": {
+        "frames": 31,
+        "ms": 702,
+        "hz": 62,
+        "attempts": 1
+      },
+      "animProbe": {
+        "expectedPxPerSec": 100,
+        "measuredPxPerSec": 97.87
+      }
+    }
+  },
+  "behaviors": {
+    "reveal:div.marquee-track": {
+      "trigger": "load",
+      "kind": "class-toggle-or-style-mutation",
+      "selector": "div>div:nth-of-type(2)>div>div:nth-of-type(2)>div:nth-of-type(2)",
+      "hints": [
+        "animation-name:marquee-x"
+      ],
+      "temporal": {
+        "candidate": "strong",
+        "kind": "css-animation",
+        "trigger": "load",
+        "animationName": "marquee-x",
+        "durationMs": 96000,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterationCount": "infinite",
+        "signals": [
+          "animation-name:marquee-x"
+        ],
+        "reason": "computed style changed during the measured scroll sweep"
+      },
+      "measured": {
+        "before": {
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -2524.96, 0)",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "flex"
+        },
+        "after": {
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -2427.8, 0)",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "flex"
+        },
+        "during": {
+          "atY": 0,
+          "snapshot": {
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, -2517.63, 0)",
+            "filter": "none",
+            "visibility": "visible",
+            "display": "flex"
+          }
+        },
+        "changedDuringSweep": true,
+        "returnedToStart": false,
+        "maxChangedProperties": 1,
+        "sampleCount": 7,
+        "mutatedDuringSweep": false
+      }
+    },
+    "reveal:span.rv-inner": {
+      "trigger": "scroll-sweep",
+      "kind": "class-toggle-or-style-mutation",
+      "selector": "div>div:nth-of-type(1)>h2>span:nth-of-type(7)>span",
+      "hints": [
+        "transition-from-start-state"
+      ],
+      "temporal": {
+        "candidate": "weak",
+        "mechanism": "css-transition",
+        "durationMs": 1100,
+        "delayMs": 90,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)",
+        "signals": [
+          "transition-from-start-state"
+        ],
+        "trigger": "scroll-sweep",
+        "reason": "computed style changed during the measured scroll sweep"
+      },
+      "measured": {
+        "before": {
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, 0, 73.815)",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "inline-block"
+        },
+        "after": {
+          "opacity": 1,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "inline-block"
+        },
+        "during": {
+          "atY": 11520,
+          "snapshot": {
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 44.219)",
+            "filter": "none",
+            "visibility": "visible",
+            "display": "inline-block"
+          }
+        },
+        "changedDuringSweep": true,
+        "returnedToStart": false,
+        "maxChangedProperties": 1,
+        "sampleCount": 7,
+        "mutatedDuringSweep": false
+      }
+    },
+    "reveal:div>div>span>span[0][1][1]": {
+      "trigger": "load",
+      "kind": "class-toggle-or-style-mutation",
+      "selector": "div:nth-of-type(2)>div>div>span>span:nth-of-type(1)",
+      "hints": [
+        "animation-name:typing-dot"
+      ],
+      "temporal": {
+        "candidate": "strong",
+        "kind": "css-animation",
+        "trigger": "load",
+        "animationName": "typing-dot",
+        "durationMs": 1200,
+        "delayMs": 0,
+        "easing": "ease-in-out",
+        "iterationCount": "infinite",
+        "signals": [
+          "animation-name:typing-dot"
+        ],
+        "reason": "computed style changed during the measured scroll sweep"
+      },
+      "measured": {
+        "before": {
+          "opacity": 0.481,
+          "transform": "matrix(1, 0, 0, 1, 0, -0.601788)",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "after": {
+          "opacity": 0.667,
+          "transform": "matrix(1, 0, 0, 1, 0, -1.22455)",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "during": {
+          "atY": 0,
+          "snapshot": {
+            "opacity": 0.3,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "filter": "none",
+            "visibility": "visible",
+            "display": "block"
+          }
+        },
+        "changedDuringSweep": true,
+        "returnedToStart": false,
+        "maxChangedProperties": 2,
+        "sampleCount": 7,
+        "mutatedDuringSweep": false
+      }
+    },
+    "reveal:div>div>span>span[1][1][1]": {
+      "trigger": "load",
+      "kind": "class-toggle-or-style-mutation",
+      "selector": "div:nth-of-type(2)>div>div>span>span:nth-of-type(2)",
+      "hints": [
+        "animation-name:typing-dot"
+      ],
+      "temporal": {
+        "candidate": "strong",
+        "kind": "css-animation",
+        "trigger": "load",
+        "animationName": "typing-dot",
+        "durationMs": 1200,
+        "delayMs": 150,
+        "easing": "ease-in-out",
+        "iterationCount": "infinite",
+        "signals": [
+          "animation-name:typing-dot"
+        ],
+        "reason": "computed style changed during the measured scroll sweep"
+      },
+      "measured": {
+        "before": {
+          "opacity": 0.849,
+          "transform": "matrix(1, 0, 0, 1, 0, -1.83152)",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "after": {
+          "opacity": 0.9,
+          "transform": "matrix(1, 0, 0, 1, 0, -1.99883)",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "during": {
+          "atY": 0,
+          "snapshot": {
+            "opacity": 0.304,
+            "transform": "matrix(1, 0, 0, 1, 0, -0.0121993)",
+            "filter": "none",
+            "visibility": "visible",
+            "display": "block"
+          }
+        },
+        "changedDuringSweep": true,
+        "returnedToStart": false,
+        "maxChangedProperties": 2,
+        "sampleCount": 7,
+        "mutatedDuringSweep": false
+      }
+    },
+    "reveal:div>div>span>span[2][1][1]": {
+      "trigger": "load",
+      "kind": "class-toggle-or-style-mutation",
+      "selector": "div:nth-of-type(2)>div>div>span>span:nth-of-type(3)",
+      "hints": [
+        "animation-name:typing-dot"
+      ],
+      "temporal": {
+        "candidate": "strong",
+        "kind": "css-animation",
+        "trigger": "load",
+        "animationName": "typing-dot",
+        "durationMs": 1200,
+        "delayMs": 300,
+        "easing": "ease-in-out",
+        "iterationCount": "infinite",
+        "signals": [
+          "animation-name:typing-dot"
+        ],
+        "reason": "computed style changed during the measured scroll sweep"
+      },
+      "measured": {
+        "before": {
+          "opacity": 0.844,
+          "transform": "matrix(1, 0, 0, 1, 0, -1.81299)",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "after": {
+          "opacity": 0.702,
+          "transform": "matrix(1, 0, 0, 1, 0, -1.33887)",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "during": {
+          "atY": 0,
+          "snapshot": {
+            "opacity": 0.572,
+            "transform": "matrix(1, 0, 0, 1, 0, -0.906326)",
+            "filter": "none",
+            "visibility": "visible",
+            "display": "block"
+          }
+        },
+        "changedDuringSweep": true,
+        "returnedToStart": false,
+        "maxChangedProperties": 2,
+        "sampleCount": 7,
+        "mutatedDuringSweep": false
+      }
+    },
+    "reveal:span.pointer-events-none.absolute": {
+      "trigger": "scroll-sweep",
+      "kind": "class-toggle-or-style-mutation",
+      "selector": "div:nth-of-type(1)>div:nth-of-type(4)>ul>li:nth-of-type(9)>span:nth-of-type(4)",
+      "hints": [
+        "class-marker",
+        "transition-from-start-state"
+      ],
+      "temporal": {
+        "candidate": "weak",
+        "mechanism": "css-transition",
+        "durationMs": 200,
+        "delayMs": 0,
+        "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+        "signals": [
+          "transition-from-start-state"
+        ],
+        "trigger": "scroll-sweep",
+        "reason": "computed style changed during the measured scroll sweep"
+      },
+      "measured": {
+        "before": {
+          "opacity": 0,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "after": {
+          "opacity": "",
+          "transform": "",
+          "filter": "",
+          "visibility": "",
+          "display": ""
+        },
+        "during": {
+          "atY": 11520,
+          "snapshot": {
+            "opacity": "",
+            "transform": "",
+            "filter": "",
+            "visibility": "",
+            "display": ""
+          }
+        },
+        "changedDuringSweep": true,
+        "returnedToStart": false,
+        "maxChangedProperties": 5,
+        "sampleCount": 7,
+        "mutatedDuringSweep": false
+      }
+    },
+    "reveal:span.inline-block.transition-[opacity,filter,translate]": {
+      "trigger": "scroll-sweep",
+      "kind": "class-toggle-or-style-mutation",
+      "selector": "span>span:nth-of-type(2)>span:nth-of-type(31)>span:nth-of-type(10)",
+      "hints": [
+        "class-marker",
+        "transition-from-start-state"
+      ],
+      "temporal": {
+        "candidate": "weak",
+        "mechanism": "css-transition",
+        "durationMs": 300,
+        "delayMs": 888,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)",
+        "signals": [
+          "transition-from-start-state"
+        ],
+        "trigger": "scroll-sweep",
+        "reason": "computed style changed during the measured scroll sweep"
+      },
+      "measured": {
+        "before": {
+          "opacity": 0,
+          "transform": "none",
+          "filter": "blur(2px)",
+          "visibility": "visible",
+          "display": "inline-block"
+        },
+        "after": {
+          "opacity": "",
+          "transform": "",
+          "filter": "",
+          "visibility": "",
+          "display": ""
+        },
+        "during": {
+          "atY": 9216,
+          "snapshot": {
+            "opacity": "",
+            "transform": "",
+            "filter": "",
+            "visibility": "",
+            "display": ""
+          }
+        },
+        "changedDuringSweep": true,
+        "returnedToStart": false,
+        "maxChangedProperties": 5,
+        "sampleCount": 7,
+        "mutatedDuringSweep": false
+      }
+    },
+    "mutation:div>p>span>span[0][2][1]": {
+      "trigger": "mutation",
+      "kind": "observed-mutation",
+      "selector": "div:nth-of-type(2)>div>p:nth-of-type(2)>span:nth-of-type(3)>span:nth-of-type(1)",
+      "measured": {
+        "after": {
+          "opacity": 1,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "inline"
+        },
+        "sampleCount": 1
+      }
+    },
+    "mutation:div.pointer-events-none.fixed": {
+      "trigger": "mutation",
+      "kind": "observed-mutation",
+      "selector": "html>body>div>div>div:nth-of-type(1)",
+      "measured": {
+        "before": {
+          "opacity": 1,
+          "transform": "matrix(0.79305, 0, 0, 1, 0, 0)",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "after": {
+          "opacity": 1,
+          "transform": "matrix(0, 0, 0, 1, 0, 0)",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "during": {
+          "opacity": 1,
+          "transform": "matrix(0.806212, 0, 0, 1, 0, 0)",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "sampleCount": 80,
+        "returnedToStart": false
+      }
+    },
+    "mutation:h2>span>span>span[0][0][9]": {
+      "trigger": "mutation",
+      "kind": "observed-mutation",
+      "selector": "div>h2>span:nth-of-type(9)>span>span",
+      "measured": {
+        "after": {
+          "opacity": 1,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "inline"
+        },
+        "sampleCount": 1
+      }
+    },
+    "mutation:h2>span>span>span[0][0][10]": {
+      "trigger": "mutation",
+      "kind": "observed-mutation",
+      "selector": "div>h2>span:nth-of-type(10)>span>span",
+      "measured": {
+        "after": {
+          "opacity": 1,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "inline"
+        },
+        "sampleCount": 1
+      }
+    },
+    "mutation:h2>span>span>span[0][0][11]": {
+      "trigger": "mutation",
+      "kind": "observed-mutation",
+      "selector": "div>h2>span:nth-of-type(11)>span>span",
+      "measured": {
+        "after": {
+          "opacity": 1,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "inline"
+        },
+        "sampleCount": 1
+      }
+    },
+    "mutation:p.mt-1.text-ink-3": {
+      "trigger": "mutation",
+      "kind": "observed-mutation",
+      "selector": "div>div>div:nth-of-type(1)>div>p",
+      "measured": {
+        "before": {
+          "opacity": 0.102,
+          "transform": "matrix(1, 0, 0, 1, 0, 12.5512)",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "after": {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 14)",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "during": {
+          "opacity": 1,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "sampleCount": 3,
+        "returnedToStart": false
+      }
+    },
+    "mutation:span.absolute.inset-0": {
+      "trigger": "mutation",
+      "kind": "observed-mutation",
+      "selector": "div>div>div>span>span",
+      "measured": {
+        "before": {
+          "opacity": 1,
+          "transform": "matrix(0.505516, 0, 0, 1, 0, 0)",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "after": {
+          "opacity": 1,
+          "transform": "matrix(0, 0, 0, 1, 0, 0)",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "during": {
+          "opacity": 1,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "sampleCount": 3,
+        "returnedToStart": false
+      }
+    },
+    "mutation:span.mt-1.5.flex": {
+      "trigger": "mutation",
+      "kind": "observed-mutation",
+      "selector": "div>div>div:nth-of-type(2)>div>span",
+      "measured": {
+        "after": {
+          "opacity": 0,
+          "transform": "matrix(0.6, 0, 0, 0.6, 0, 0)",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "flex"
+        },
+        "sampleCount": 2
+      }
+    },
+    "mutation:p.flex.items-center": {
+      "trigger": "mutation",
+      "kind": "observed-mutation",
+      "selector": "div>div>div>div:nth-of-type(2)>p:nth-of-type(2)",
+      "measured": {
+        "after": {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 4)",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "flex"
+        },
+        "sampleCount": 2
+      }
+    },
+    "mutation:span.pointer-events-none.absolute": {
+      "trigger": "mutation",
+      "kind": "observed-mutation",
+      "selector": "div>div>div:nth-of-type(2)>div:nth-of-type(2)>span",
+      "measured": {
+        "after": {
+          "opacity": 0,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "sampleCount": 2
+      }
+    },
+    "mutation:div.@container.relative": {
+      "trigger": "mutation",
+      "kind": "observed-mutation",
+      "selector": "div>div>div>div:nth-of-type(2)>div:nth-of-type(2)",
+      "measured": {
+        "before": {
+          "opacity": 1,
+          "transform": "matrix(0.999849, 0.0173735, -0.0173735, 0.999849, 165.861, 0)",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "after": {
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, 0, 0)",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "during": {
+          "opacity": 1,
+          "transform": "matrix(1, 5.12979e-18, -5.12979e-18, 1, 192, 0)",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "sampleCount": 3,
+        "returnedToStart": false
+      }
+    },
+    "mutation:div.mx-auto.w-full": {
+      "trigger": "mutation",
+      "kind": "observed-mutation",
+      "selector": "div>div>header>div>div",
+      "measured": {
+        "after": {
+          "opacity": 1,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "flex"
+        },
+        "sampleCount": 1
+      }
+    },
+    "mutation:div.border-b.transition-[background-color,border-color,backdrop-filter]": {
+      "trigger": "mutation",
+      "kind": "observed-mutation",
+      "selector": "body>div>div>header>div",
+      "measured": {
+        "after": {
+          "opacity": 1,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "sampleCount": 1
+      }
+    },
+    "mutation:div.border.border-line": {
+      "trigger": "mutation",
+      "kind": "observed-mutation",
+      "selector": "div>div>div>div>div",
+      "measured": {
+        "after": {
+          "opacity": 1,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "flex"
+        },
+        "sampleCount": 1
+      }
+    },
+    "mutation:div.relative.rounded-[12px]": {
+      "trigger": "mutation",
+      "kind": "observed-mutation",
+      "selector": "div:nth-of-type(2)>div:nth-of-type(1)>div>div>div",
+      "measured": {
+        "after": {
+          "opacity": 1,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "sampleCount": 1
+      }
+    },
+    "mutation:span.absolute.left-px": {
+      "trigger": "mutation",
+      "kind": "observed-mutation",
+      "selector": "div>div:nth-of-type(3)>ol>li:nth-of-type(1)>span",
+      "measured": {
+        "after": {
+          "opacity": 1,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "sampleCount": 1
+      }
+    },
+    "mutation:Backlog ticket KB-208": {
+      "trigger": "mutation",
+      "kind": "observed-mutation",
+      "selector": "div:nth-of-type(4)>div:nth-of-type(1)>div>div>div",
+      "measured": {
+        "after": {
+          "opacity": 1,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "sampleCount": 1
+      }
+    },
+    "mutation:Slack request in #docs-help": {
+      "trigger": "mutation",
+      "kind": "observed-mutation",
+      "selector": "div:nth-of-type(4)>div:nth-of-type(2)>div>div>div",
+      "measured": {
+        "after": {
+          "opacity": 1,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "sampleCount": 1
+      }
+    },
+    "mutation:Agent skill /sync-docs": {
+      "trigger": "mutation",
+      "kind": "observed-mutation",
+      "selector": "div:nth-of-type(4)>div:nth-of-type(3)>div>div>div",
+      "measured": {
+        "after": {
+          "opacity": 1,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "sampleCount": 1
+      }
+    },
+    "mutation:Customer asks the help bot": {
+      "trigger": "mutation",
+      "kind": "observed-mutation",
+      "selector": "div:nth-of-type(4)>div:nth-of-type(4)>div>div>div",
+      "measured": {
+        "after": {
+          "opacity": 1,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "sampleCount": 1
+      }
+    },
+    "mutation:span.rolling-underline.pointer-events-none": {
+      "trigger": "mutation",
+      "kind": "observed-mutation",
+      "selector": "span",
+      "measured": {
+        "after": {
+          "opacity": "",
+          "transform": "",
+          "filter": "",
+          "visibility": "",
+          "display": ""
+        },
+        "sampleCount": 1
+      }
+    },
+    "mutation:span.absolute.inset-x-0": {
+      "trigger": "mutation",
+      "kind": "observed-mutation",
+      "selector": "p>span:nth-of-type(2)>span:nth-of-type(1)>span>span:nth-of-type(2)",
+      "measured": {
+        "after": {
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, 0, 0)",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "flex"
+        },
+        "sampleCount": 2
+      }
+    },
+    "mutation:div.flex.h-[26px]": {
+      "trigger": "mutation",
+      "kind": "observed-mutation",
+      "selector": "div>div:nth-of-type(3)>ol>li:nth-of-type(1)>div",
+      "measured": {
+        "before": {
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, 0, 1.41317)",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "flex"
+        },
+        "after": {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, -22)",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "flex"
+        },
+        "during": {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, -22)",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "flex"
+        },
+        "sampleCount": 3,
+        "returnedToStart": false
+      }
+    },
+    "mutation:p.mt-1.5.flex": {
+      "trigger": "mutation",
+      "kind": "observed-mutation",
+      "selector": "div>div>div:nth-of-type(2)>div:nth-of-type(2)>p:nth-of-type(3)",
+      "measured": {
+        "after": {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 4)",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "flex"
+        },
+        "sampleCount": 2
+      }
+    },
+    "mutation:div.h-px.origin-center": {
+      "trigger": "mutation",
+      "kind": "observed-mutation",
+      "selector": "section:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(2)>div>div",
+      "measured": {
+        "after": {
+          "opacity": 1,
+          "transform": "matrix(0, 0, 0, 1, 0, 0)",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "sampleCount": 2
+      }
+    },
+    "mutation:div.origin-center": {
+      "trigger": "mutation",
+      "kind": "observed-mutation",
+      "selector": "div>div>div:nth-of-type(2)>div:nth-of-type(1)>div",
+      "measured": {
+        "after": {
+          "opacity": 1,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "sampleCount": 2
+      }
+    },
+    "mutation:div.mt-14.md:mt-20": {
+      "trigger": "mutation",
+      "kind": "observed-mutation",
+      "selector": "div>main>section:nth-of-type(3)>div>div:nth-of-type(2)",
+      "measured": {
+        "before": {
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, 0, 15.4083)",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "after": {
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, 0, 24.9636)",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "during": {
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, 0, 15.9993)",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "sampleCount": 80,
+        "returnedToStart": false
+      }
+    },
+    "mutation:span.text-[19px].font-medium": {
+      "trigger": "mutation",
+      "kind": "observed-mutation",
+      "selector": "div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>button>span:nth-of-type(2)",
+      "measured": {
+        "after": {
+          "opacity": 1,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "sampleCount": 1
+      }
+    },
+    "mutation:_r_0_-panel": {
+      "trigger": "mutation",
+      "kind": "observed-mutation",
+      "selector": "#_r_0_-panel",
+      "measured": {
+        "after": {
+          "opacity": 1,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "sampleCount": 1
+      }
+    },
+    "mutation:_r_0_-description-0": {
+      "trigger": "mutation",
+      "kind": "observed-mutation",
+      "selector": "#_r_0_-description-0",
+      "measured": {
+        "before": {
+          "opacity": 0.921,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "after": {
+          "opacity": 1,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "during": {
+          "opacity": 0.655,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "sampleCount": 40,
+        "returnedToStart": false
+      }
+    },
+    "mutation:_r_0_-description-2": {
+      "trigger": "mutation",
+      "kind": "observed-mutation",
+      "selector": "#_r_0_-description-2",
+      "measured": {
+        "before": {
+          "opacity": 0,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "after": {
+          "opacity": 0,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "during": {
+          "opacity": 0.009,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "sampleCount": 41,
+        "returnedToStart": true
+      }
+    },
+    "mutation:div>div>div>div[0][0][0]": {
+      "trigger": "mutation",
+      "kind": "observed-mutation",
+      "selector": "div>div>div:nth-of-type(1)>div:nth-of-type(1)>div",
+      "measured": {
+        "after": {
+          "opacity": 1,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "sampleCount": 2
+      }
+    },
+    "mutation:span.size-1.5.shrink-0": {
+      "trigger": "mutation",
+      "kind": "observed-mutation",
+      "selector": "span",
+      "measured": {
+        "after": {
+          "opacity": "",
+          "transform": "",
+          "filter": "",
+          "visibility": "",
+          "display": ""
+        },
+        "sampleCount": 2
+      }
+    },
+    "mutation:div>blockquote>p>span[0][1][0]": {
+      "trigger": "mutation",
+      "kind": "observed-mutation",
+      "selector": "figure>div>blockquote>p:nth-of-type(2)>span:nth-of-type(1)",
+      "measured": {
+        "after": {
+          "opacity": 0.15,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "inline"
+        },
+        "sampleCount": 2
+      }
+    },
+    "mutation:div>blockquote>p>span[1][1][0]": {
+      "trigger": "mutation",
+      "kind": "observed-mutation",
+      "selector": "figure>div>blockquote>p:nth-of-type(2)>span:nth-of-type(2)",
+      "measured": {
+        "after": {
+          "opacity": 0.15,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "inline"
+        },
+        "sampleCount": 2
+      }
+    },
+    "mutation:div>blockquote>p>span[2][1][0]": {
+      "trigger": "mutation",
+      "kind": "observed-mutation",
+      "selector": "figure>div>blockquote>p:nth-of-type(2)>span:nth-of-type(3)",
+      "measured": {
+        "after": {
+          "opacity": 0.15,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "inline"
+        },
+        "sampleCount": 2
+      }
+    },
+    "mutation:div>blockquote>p>span[3][1][0]": {
+      "trigger": "mutation",
+      "kind": "observed-mutation",
+      "selector": "figure>div>blockquote>p:nth-of-type(2)>span:nth-of-type(4)",
+      "measured": {
+        "after": {
+          "opacity": 0.15,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "inline"
+        },
+        "sampleCount": 2
+      }
+    },
+    "mutation:div>blockquote>p>span[4][1][0]": {
+      "trigger": "mutation",
+      "kind": "observed-mutation",
+      "selector": "figure>div>blockquote>p:nth-of-type(2)>span:nth-of-type(5)",
+      "measured": {
+        "after": {
+          "opacity": 0.15,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "inline"
+        },
+        "sampleCount": 2
+      }
+    },
+    "mutation:div>blockquote>p>span[5][1][0]": {
+      "trigger": "mutation",
+      "kind": "observed-mutation",
+      "selector": "figure>div>blockquote>p:nth-of-type(2)>span:nth-of-type(6)",
+      "measured": {
+        "after": {
+          "opacity": 0.15,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "inline"
+        },
+        "sampleCount": 2
+      }
+    },
+    "mutation:div>blockquote>p>span[6][1][0]": {
+      "trigger": "mutation",
+      "kind": "observed-mutation",
+      "selector": "figure>div>blockquote>p:nth-of-type(2)>span:nth-of-type(7)",
+      "measured": {
+        "after": {
+          "opacity": 0.15,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "inline"
+        },
+        "sampleCount": 2
+      }
+    },
+    "mutation:div>blockquote>p>span[7][1][0]": {
+      "trigger": "mutation",
+      "kind": "observed-mutation",
+      "selector": "figure>div>blockquote>p:nth-of-type(2)>span:nth-of-type(8)",
+      "measured": {
+        "after": {
+          "opacity": 0.15,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "inline"
+        },
+        "sampleCount": 2
+      }
+    },
+    "mutation:div>blockquote>p>span[8][1][0]": {
+      "trigger": "mutation",
+      "kind": "observed-mutation",
+      "selector": "figure>div>blockquote>p:nth-of-type(2)>span:nth-of-type(9)",
+      "measured": {
+        "after": {
+          "opacity": 0.15,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "inline"
+        },
+        "sampleCount": 2
+      }
+    },
+    "mutation:div>blockquote>p>span[9][1][0]": {
+      "trigger": "mutation",
+      "kind": "observed-mutation",
+      "selector": "figure>div>blockquote>p:nth-of-type(2)>span:nth-of-type(10)",
+      "measured": {
+        "after": {
+          "opacity": 0.15,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "inline"
+        },
+        "sampleCount": 2
+      }
+    },
+    "mutation:div>blockquote>p>span[10][1][0]": {
+      "trigger": "mutation",
+      "kind": "observed-mutation",
+      "selector": "figure>div>blockquote>p:nth-of-type(2)>span:nth-of-type(11)",
+      "measured": {
+        "after": {
+          "opacity": 0.15,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "inline"
+        },
+        "sampleCount": 2
+      }
+    },
+    "mutation:div>blockquote>p>span[11][1][0]": {
+      "trigger": "mutation",
+      "kind": "observed-mutation",
+      "selector": "figure>div>blockquote>p:nth-of-type(2)>span:nth-of-type(12)",
+      "measured": {
+        "after": {
+          "opacity": 0.15,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "inline"
+        },
+        "sampleCount": 2
+      }
+    },
+    "mutation:div>blockquote>p>span[12][1][0]": {
+      "trigger": "mutation",
+      "kind": "observed-mutation",
+      "selector": "figure>div>blockquote>p:nth-of-type(2)>span:nth-of-type(13)",
+      "measured": {
+        "after": {
+          "opacity": 0.15,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "inline"
+        },
+        "sampleCount": 2
+      }
+    },
+    "mutation:div>blockquote>p>span[13][1][0]": {
+      "trigger": "mutation",
+      "kind": "observed-mutation",
+      "selector": "figure>div>blockquote>p:nth-of-type(2)>span:nth-of-type(14)",
+      "measured": {
+        "after": {
+          "opacity": 0.15,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "inline"
+        },
+        "sampleCount": 2
+      }
+    },
+    "mutation:div>blockquote>p>span[14][1][0]": {
+      "trigger": "mutation",
+      "kind": "observed-mutation",
+      "selector": "figure>div>blockquote>p:nth-of-type(2)>span:nth-of-type(15)",
+      "measured": {
+        "after": {
+          "opacity": 0.15,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "inline"
+        },
+        "sampleCount": 2
+      }
+    },
+    "mutation:div>blockquote>p>span[15][1][0]": {
+      "trigger": "mutation",
+      "kind": "observed-mutation",
+      "selector": "figure>div>blockquote>p:nth-of-type(2)>span:nth-of-type(16)",
+      "measured": {
+        "after": {
+          "opacity": 0.15,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "inline"
+        },
+        "sampleCount": 2
+      }
+    },
+    "mutation:div>blockquote>p>span[16][1][0]": {
+      "trigger": "mutation",
+      "kind": "observed-mutation",
+      "selector": "figure>div>blockquote>p:nth-of-type(2)>span:nth-of-type(17)",
+      "measured": {
+        "after": {
+          "opacity": 0.15,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "inline"
+        },
+        "sampleCount": 2
+      }
+    },
+    "mutation:div>blockquote>p>span[17][1][0]": {
+      "trigger": "mutation",
+      "kind": "observed-mutation",
+      "selector": "figure>div>blockquote>p:nth-of-type(2)>span:nth-of-type(18)",
+      "measured": {
+        "after": {
+          "opacity": 0.15,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "inline"
+        },
+        "sampleCount": 2
+      }
+    },
+    "mutation:div>blockquote>p>span[18][1][0]": {
+      "trigger": "mutation",
+      "kind": "observed-mutation",
+      "selector": "figure>div>blockquote>p:nth-of-type(2)>span:nth-of-type(19)",
+      "measured": {
+        "after": {
+          "opacity": 0.15,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "inline"
+        },
+        "sampleCount": 2
+      }
+    },
+    "mutation:div>div>div>div[0][1][0]": {
+      "trigger": "mutation",
+      "kind": "observed-mutation",
+      "selector": "section:nth-of-type(5)>div>div>div:nth-of-type(2)>div",
+      "measured": {
+        "before": {
+          "opacity": 0,
+          "transform": "matrix(0.960158, 0, 0, 0.960158, 0, 63.7472)",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "after": {
+          "opacity": 1,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "during": {
+          "opacity": 0.033,
+          "transform": "matrix(0.962187, 0, 0, 0.962187, 0, 60.5013)",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "sampleCount": 74,
+        "returnedToStart": false
+      }
+    },
+    "mutation:div.origin-top-left": {
+      "trigger": "mutation",
+      "kind": "observed-mutation",
+      "selector": "main>section:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div",
+      "measured": {
+        "after": {
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, 0, 56.64)",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "sampleCount": 1
+      }
+    },
+    "mutation:div.col-span-8": {
+      "trigger": "mutation",
+      "kind": "observed-mutation",
+      "selector": "div>div>div>div>div:nth-of-type(2)",
+      "measured": {
+        "before": {
+          "opacity": 0.688,
+          "transform": "matrix(0.988862, 0, 0, 0.988862, 0, 17.8214)",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "after": {
+          "opacity": 1,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "during": {
+          "opacity": 0.716,
+          "transform": "matrix(0.988988, 0, 0, 0.988988, 0, 17.6198)",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "sampleCount": 58,
+        "returnedToStart": false
+      }
+    },
+    "mutation:div.absolute.inset-0": {
+      "trigger": "mutation",
+      "kind": "observed-mutation",
+      "selector": "div",
+      "measured": {
+        "before": {
+          "opacity": 0.915,
+          "transform": "matrix(1.00134, 0, 0, 1.00134, 0, 0)",
+          "filter": "blur(0px)",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "after": {
+          "opacity": 0,
+          "transform": "matrix(0.98, 0, 0, 0.98, 0, 0)",
+          "filter": "blur(6px)",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "during": {
+          "opacity": 0,
+          "transform": "matrix(0.98, 0, 0, 0.98, 0, 0)",
+          "filter": "blur(6px)",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "sampleCount": 22,
+        "returnedToStart": false
+      }
+    },
+    "mutation:p.-mx-2.rounded-[6px]": {
+      "trigger": "mutation",
+      "kind": "observed-mutation",
+      "selector": "div:nth-of-type(2)>div:nth-of-type(1)>article>div>p:nth-of-type(2)",
+      "measured": {
+        "after": {
+          "opacity": 1,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "sampleCount": 1
+      }
+    },
+    "mutation:div.no-scrollbar.max-h-[420px]": {
+      "trigger": "mutation",
+      "kind": "observed-mutation",
+      "selector": "div>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(2)",
+      "measured": {
+        "after": {
+          "opacity": 1,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "sampleCount": 1
+      }
+    },
+    "mutation:div.relative.z-10": {
+      "trigger": "mutation",
+      "kind": "observed-mutation",
+      "selector": "div>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(3)",
+      "measured": {
+        "after": {
+          "opacity": 1,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "sampleCount": 1
+      }
+    },
+    "mutation:div.absolute.left-0": {
+      "trigger": "mutation",
+      "kind": "observed-mutation",
+      "selector": "div>div:nth-of-type(2)>div>div:nth-of-type(2)>div:nth-of-type(1)",
+      "measured": {
+        "after": {
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, 366.6, 276.66)",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "sampleCount": 2
+      }
+    },
+    "mutation:span.inline-block": {
+      "trigger": "mutation",
+      "kind": "observed-mutation",
+      "selector": "span",
+      "measured": {
+        "after": {
+          "opacity": "",
+          "transform": "",
+          "filter": "",
+          "visibility": "",
+          "display": ""
+        },
+        "sampleCount": 1
+      }
+    },
+    "mutation:div.pointer-events-none.absolute": {
+      "trigger": "mutation",
+      "kind": "observed-mutation",
+      "selector": "div>div:nth-of-type(2)>div>div:nth-of-type(1)>div:nth-of-type(2)",
+      "measured": {
+        "after": {
+          "opacity": 1,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "sampleCount": 1
+      }
+    },
+    "mutation:div>div>div>div[0][0][1]": {
+      "trigger": "mutation",
+      "kind": "observed-mutation",
+      "selector": "div>div:nth-of-type(2)>div:nth-of-type(2)>div>div",
+      "measured": {
+        "before": {
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, 0, 0)",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "after": {
+          "opacity": 0,
+          "transform": "matrix(0.98, 0, 0, 0.98, 0, 18)",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "during": {
+          "opacity": 0,
+          "transform": "matrix(0.98, 0, 0, 0.98, 0, 18)",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "sampleCount": 3,
+        "returnedToStart": false
+      }
+    },
+    "mutation:div>div>div>div[0][0][2]": {
+      "trigger": "mutation",
+      "kind": "observed-mutation",
+      "selector": "div>div:nth-of-type(4)>div:nth-of-type(3)>div>div",
+      "measured": {
+        "before": {
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, 0, 0)",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "after": {
+          "opacity": 0,
+          "transform": "matrix(0.98, 0, 0, 0.98, 0, 18)",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "during": {
+          "opacity": 0,
+          "transform": "matrix(0.98, 0, 0, 0.98, 0, 18)",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "sampleCount": 3,
+        "returnedToStart": false
+      }
+    },
+    "mutation:div>div>div>div[0][0][3]": {
+      "trigger": "mutation",
+      "kind": "observed-mutation",
+      "selector": "div>div:nth-of-type(4)>div:nth-of-type(4)>div>div",
+      "measured": {
+        "before": {
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, 0, 0)",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "after": {
+          "opacity": 0,
+          "transform": "matrix(0.98, 0, 0, 0.98, 0, 18)",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "during": {
+          "opacity": 0,
+          "transform": "matrix(0.98, 0, 0, 0.98, 0, 18)",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "sampleCount": 3,
+        "returnedToStart": false
+      }
+    },
+    "mutation:button>span>svg>circle[1][0][0]": {
+      "trigger": "mutation",
+      "kind": "observed-mutation",
+      "selector": "div:nth-of-type(1)>button>span:nth-of-type(1)>svg>circle:nth-of-type(2)",
+      "measured": {
+        "after": {
+          "opacity": 1,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "inline"
+        },
+        "sampleCount": 2
+      }
+    },
+    "mutation:span.absolute.size-[5px]": {
+      "trigger": "mutation",
+      "kind": "observed-mutation",
+      "selector": "div:nth-of-type(2)>div:nth-of-type(1)>button>span:nth-of-type(1)>span",
+      "measured": {
+        "before": {
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, 0, 0)",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "after": {
+          "opacity": 0,
+          "transform": "matrix(0.4, 0, 0, 0.4, 0, 0)",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "during": {
+          "opacity": 0,
+          "transform": "matrix(0.4, 0, 0, 0.4, 0, 0)",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "sampleCount": 3,
+        "returnedToStart": false
+      }
+    },
+    "mutation:div.origin-top": {
+      "trigger": "mutation",
+      "kind": "observed-mutation",
+      "selector": "div:nth-of-type(3)>div>main>section:nth-of-type(5)>div",
+      "measured": {
+        "after": {
+          "opacity": 1,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "sampleCount": 2
+      }
+    },
+    "mutation:Owner: Ingrid Halvorsen. Pick someone else": {
+      "trigger": "mutation",
+      "kind": "observed-mutation",
+      "selector": "div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>button",
+      "measured": {
+        "before": {
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, 0, -30.1867)",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "inline-flex"
+        },
+        "after": {
+          "opacity": 1,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "inline-flex"
+        },
+        "during": {
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, 0, -29.3793)",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "inline-flex"
+        },
+        "sampleCount": 32,
+        "returnedToStart": false
+      }
+    },
+    "mutation:li.flex.gap-2.5": {
+      "trigger": "mutation",
+      "kind": "observed-mutation",
+      "selector": "div:nth-of-type(2)>div>div>ol>li",
+      "measured": {
+        "before": {
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, 0, -30.1868)",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "flex"
+        },
+        "after": {
+          "opacity": 1,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "flex"
+        },
+        "during": {
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, 0, -27.2355)",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "flex"
+        },
+        "sampleCount": 28,
+        "returnedToStart": false
+      }
+    },
+    "mutation:section>div>div>div[0][0][0]": {
+      "trigger": "mutation",
+      "kind": "observed-mutation",
+      "selector": "main>section:nth-of-type(7)>div>div:nth-of-type(1)>div",
+      "measured": {
+        "after": {
+          "opacity": 1,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "sampleCount": 2
+      }
+    },
+    "mutation:div.origin-top.py-28": {
+      "trigger": "mutation",
+      "kind": "observed-mutation",
+      "selector": "div:nth-of-type(3)>div>main>section:nth-of-type(7)>div",
+      "measured": {
+        "after": {
+          "opacity": 1,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "sampleCount": 2
+      }
+    },
+    "mutation:span.inline-block.bg-gradient-to-b": {
+      "trigger": "mutation",
+      "kind": "observed-mutation",
+      "selector": "div>footer>div:nth-of-type(2)>div>span:nth-of-type(1)",
+      "measured": {
+        "after": {
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, 0, 330.655)",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "sampleCount": 2
+      }
+    },
+    "mutation:body.min-h-full.flex": {
+      "trigger": "mutation",
+      "kind": "observed-mutation",
+      "selector": "html>body",
+      "measured": {
+        "after": {
+          "opacity": 1,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "flex"
+        },
+        "sampleCount": 1
+      }
+    },
+    "mutation:span.relative.-mb-[0.2em]": {
+      "trigger": "mutation",
+      "kind": "observed-mutation",
+      "selector": "span:nth-of-type(6)>span:nth-of-type(1)>span:nth-of-type(2)>span>span:nth-of-type(1)",
+      "measured": {
+        "after": {
+          "opacity": 1,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "inline-block"
+        },
+        "sampleCount": 1
+      }
+    },
+    "mutation:span.rv-inner.relative": {
+      "trigger": "mutation",
+      "kind": "observed-mutation",
+      "selector": "span>span:nth-of-type(6)>span:nth-of-type(1)>span:nth-of-type(2)>span",
+      "measured": {
+        "after": {
+          "opacity": 1,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "inline-block"
+        },
+        "sampleCount": 1
+      }
+    },
+    "mutation:div.relative": {
+      "trigger": "mutation",
+      "kind": "observed-mutation",
+      "selector": "section:nth-of-type(3)>div>div:nth-of-type(2)>div>div:nth-of-type(2)",
+      "measured": {
+        "after": {
+          "opacity": 1,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "sampleCount": 1
+      }
+    },
+    "mutation:p.text-[13.5px].font-medium": {
+      "trigger": "mutation",
+      "kind": "observed-mutation",
+      "selector": "div>div>div:nth-of-type(1)>div:nth-of-type(2)>p",
+      "measured": {
+        "after": {
+          "opacity": 1,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "flow-root"
+        },
+        "sampleCount": 1
+      }
+    },
+    "mutation:Files in this pull request": {
+      "trigger": "mutation",
+      "kind": "observed-mutation",
+      "selector": "div>div>div:nth-of-type(1)>div:nth-of-type(4)>ul",
+      "measured": {
+        "after": {
+          "opacity": 1,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "sampleCount": 1
+      }
+    },
+    "mutation:div.overflow-hidden.rounded-[10px]": {
+      "trigger": "mutation",
+      "kind": "observed-mutation",
+      "selector": "div:nth-of-type(2)>div>div>div>div:nth-of-type(1)",
+      "measured": {
+        "after": {
+          "opacity": 1,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "flex"
+        },
+        "sampleCount": 1
+      }
+    },
+    "mutation:div.flex.min-h-0": {
+      "trigger": "mutation",
+      "kind": "observed-mutation",
+      "selector": "div>div>div>div:nth-of-type(2)>div:nth-of-type(2)",
+      "measured": {
+        "after": {
+          "opacity": 1,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "flex"
+        },
+        "sampleCount": 1
+      }
+    },
+    "mutation:div.dot-grid.absolute": {
+      "trigger": "mutation",
+      "kind": "observed-mutation",
+      "selector": "div>div:nth-of-type(2)>div>div>div",
+      "measured": {
+        "after": {
+          "opacity": 1,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "grid"
+        },
+        "sampleCount": 1
+      }
+    },
+    "mutation:div.col-span-12.lg:col-span-4": {
+      "trigger": "mutation",
+      "kind": "observed-mutation",
+      "selector": "section:nth-of-type(5)>div>div>div:nth-of-type(1)>div:nth-of-type(2)",
+      "measured": {
+        "after": {
+          "opacity": 1,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "sampleCount": 2
+      }
+    },
+    "mutation:div.mt-16.border-t": {
+      "trigger": "mutation",
+      "kind": "observed-mutation",
+      "selector": "main>section:nth-of-type(6)>div>div>div:nth-of-type(4)",
+      "measured": {
+        "after": {
+          "opacity": 1,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "block"
+        },
+        "sampleCount": 2
+      }
+    },
+    "mutation:span.absolute.left-0": {
+      "trigger": "mutation",
+      "kind": "observed-mutation",
+      "selector": "span",
+      "measured": {
+        "after": {
+          "opacity": "",
+          "transform": "",
+          "filter": "",
+          "visibility": "",
+          "display": ""
+        },
+        "sampleCount": 1
+      }
+    },
+    "mutation:div.mt-20.flex": {
+      "trigger": "mutation",
+      "kind": "observed-mutation",
+      "selector": "div:nth-of-type(3)>div>section>div:nth-of-type(2)>div:nth-of-type(2)",
+      "measured": {
+        "after": {
+          "opacity": 1,
+          "transform": "none",
+          "filter": "none",
+          "visibility": "visible",
+          "display": "flex"
+        },
+        "sampleCount": 2
+      }
+    },
+    "startup:div>main>section:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div>main>section:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 1794,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0",
+          "transform": "matrix(1, 0, 0, 1, 0, 18)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "none",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "0.00544821",
+          "transform": "matrix(1, 0, 0, 1, 0, 17.7553)",
+          "filter": "none"
+        },
+        "sampleCount": 63,
+        "durationMs": 1794,
+        "returnedToStart": false
+      }
+    },
+    "startup:div:nth-of-type(2)>div>div:nth-of-type(2)>div>div": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div:nth-of-type(2)>div>div:nth-of-type(2)>div>div",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 496,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "0.00981271",
+          "transform": "matrix(1.00764, 0, 0, 1.00764, 0, 0)",
+          "filter": "blur(0px)"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "none",
+          "filter": "blur(0px)"
+        },
+        "during": {
+          "opacity": "0.666586",
+          "transform": "matrix(1.00592, 0, 0, 1.00592, 0, 0)",
+          "filter": "blur(0px)"
+        },
+        "sampleCount": 33,
+        "durationMs": 496,
+        "returnedToStart": false
+      }
+    },
+    "startup:div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>button": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>button",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 577,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "1",
+          "transform": "matrix(1, 0, 0, 1, 0, -530.485)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "none",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "1",
+          "transform": "matrix(1, 0, 0, 1, 0, -522.623)",
+          "filter": "none"
+        },
+        "sampleCount": 37,
+        "durationMs": 577,
+        "returnedToStart": false
+      }
+    },
+    "startup:div:nth-of-type(2)>div>div>ol>li": {
+      "trigger": "load",
+      "kind": "animation",
+      "selector": "div:nth-of-type(2)>div>div>ol>li",
+      "temporal": {
+        "candidate": "strong",
+        "kind": "raf-animation",
+        "trigger": "load",
+        "durationMs": 477,
+        "reason": "repeated temporal style changes were recorded from document start before the capture settle window"
+      },
+      "measured": {
+        "before": {
+          "opacity": "1",
+          "transform": "matrix(1, 0, 0, 1, 0, -530.484)",
+          "filter": "none"
+        },
+        "after": {
+          "opacity": "1",
+          "transform": "none",
+          "filter": "none"
+        },
+        "during": {
+          "opacity": "1",
+          "transform": "matrix(1, 0, 0, 1, 0, -492.521)",
+          "filter": "none"
+        },
+        "sampleCount": 31,
+        "durationMs": 477,
+        "returnedToStart": false
+      }
+    }
+  },
+  "declared": {
+    "declared:div.h-full.w-[32vw]": {
+      "hints": [
+        "class-marker"
+      ],
+      "startState": {
+        "opacity": 0,
+        "transform": "matrix(1, 0, 0, 1, -552.953, 0)",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "block"
+      },
+      "text": null
+    },
+    "declared:header.fixed.inset-x-0": {
+      "hints": [
+        "class-marker"
+      ],
+      "startState": {
+        "opacity": 1,
+        "transform": "none",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "block"
+      },
+      "text": "DocAgentProductCustomersPricingDocsBook a demo"
+    },
+    "declared:span.mb-fill.bg-brand": {
+      "hints": [
+        "transition-from-start-state"
+      ],
+      "temporal": {
+        "candidate": "weak",
+        "mechanism": "css-transition",
+        "durationMs": 600,
+        "delayMs": 0,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)",
+        "signals": [
+          "transition-from-start-state"
+        ]
+      },
+      "startState": {
+        "opacity": 1,
+        "transform": "matrix(0, 0, 0, 0, 0, 0)",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "block"
+      },
+      "text": null
+    },
+    "declared:span>span>span>svg[1][0][1]": {
+      "hints": [
+        "transition-from-start-state"
+      ],
+      "temporal": {
+        "candidate": "weak",
+        "mechanism": "css-transition",
+        "durationMs": 500,
+        "delayMs": 0,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)",
+        "signals": [
+          "transition-from-start-state"
+        ]
+      },
+      "startState": {
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, -17.55, 0)",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "block"
+      },
+      "text": null
+    },
+    "declared:div>h1>span>span[0][1][1]": {
+      "hints": [
+        "attr:data-revealed"
+      ],
+      "startState": {
+        "opacity": 1,
+        "transform": "none",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "inline"
+      },
+      "text": "Every release, documented for your customersagentsteamteamte"
+    },
+    "declared:span.mb-fill.bg-ink/[0.06]": {
+      "hints": [
+        "transition-from-start-state"
+      ],
+      "temporal": {
+        "candidate": "weak",
+        "mechanism": "css-transition",
+        "durationMs": 600,
+        "delayMs": 0,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)",
+        "signals": [
+          "transition-from-start-state"
+        ]
+      },
+      "startState": {
+        "opacity": 1,
+        "transform": "matrix(0, 0, 0, 0, 0, 0)",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "block"
+      },
+      "text": null
+    },
+    "declared:problem-title": {
+      "hints": [
+        "attr:data-revealed"
+      ],
+      "startState": {
+        "opacity": 1,
+        "transform": "none",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "block"
+      },
+      "text": "Your team ships twice a week. Your docs fall further behind."
+    },
+    "declared:inbox-title": {
+      "hints": [
+        "attr:data-revealed"
+      ],
+      "startState": {
+        "opacity": 1,
+        "transform": "none",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "block"
+      },
+      "text": "Each release lands as a task, ready to review."
+    },
+    "declared:span.rv-inner": {
+      "hints": [
+        "transition-from-start-state"
+      ],
+      "temporal": {
+        "candidate": "weak",
+        "mechanism": "css-transition",
+        "durationMs": 1100,
+        "delayMs": 0,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)",
+        "signals": [
+          "transition-from-start-state"
+        ]
+      },
+      "startState": {
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, 73.815)",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "inline-block"
+      },
+      "text": "Each"
+    },
+    "declared:button.ml-auto.inline-flex": {
+      "hints": [
+        "class-marker",
+        "transition-from-start-state"
+      ],
+      "temporal": {
+        "candidate": "weak",
+        "mechanism": "css-transition",
+        "durationMs": 300,
+        "delayMs": 0,
+        "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+        "signals": [
+          "transition-from-start-state"
+        ]
+      },
+      "startState": {
+        "opacity": 0,
+        "transform": "none",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "flex"
+      },
+      "text": "Replay"
+    },
+    "declared:span.absolute.inset-x-0": {
+      "hints": [
+        "transition-from-start-state"
+      ],
+      "temporal": {
+        "candidate": "weak",
+        "mechanism": "css-transition",
+        "durationMs": 800,
+        "delayMs": 60,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)",
+        "signals": [
+          "transition-from-start-state"
+        ]
+      },
+      "startState": {
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, -10.5)",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "flex"
+      },
+      "text": "0123456789"
+    },
+    "declared:span.pointer-events-none.absolute": {
+      "hints": [
+        "class-marker",
+        "transition-from-start-state"
+      ],
+      "temporal": {
+        "candidate": "weak",
+        "mechanism": "css-transition",
+        "durationMs": 200,
+        "delayMs": 0,
+        "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+        "signals": [
+          "transition-from-start-state"
+        ]
+      },
+      "startState": {
+        "opacity": 0,
+        "transform": "none",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "block"
+      },
+      "text": "Scheduled weekly scan"
+    },
+    "declared:introducing-title": {
+      "hints": [
+        "attr:data-revealed"
+      ],
+      "startState": {
+        "opacity": 1,
+        "transform": "none",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "block"
+      },
+      "text": "DocAgent keeps pace with every release, on its own or when a"
+    },
+    "declared:collaboration-title": {
+      "hints": [
+        "attr:data-revealed"
+      ],
+      "startState": {
+        "opacity": 1,
+        "transform": "none",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "block"
+      },
+      "text": "One review, shared by your team and DocAgent."
+    },
+    "declared:workflows-title": {
+      "hints": [
+        "attr:data-revealed"
+      ],
+      "startState": {
+        "opacity": 1,
+        "transform": "none",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "block"
+      },
+      "text": "Wired into the tools you already use."
+    },
+    "declared:div>svg>g>path[1][1][0]": {
+      "hints": [
+        "animation-name:flow-dash"
+      ],
+      "temporal": {
+        "candidate": "strong",
+        "kind": "css-animation",
+        "trigger": "load",
+        "animationName": "flow-dash",
+        "durationMs": 1200,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterationCount": "infinite",
+        "signals": [
+          "animation-name:flow-dash"
+        ],
+        "reason": "named CSS animation flow-dash with 1200ms duration"
+      },
+      "startState": {
+        "opacity": 1,
+        "transform": "none",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "inline"
+      },
+      "text": null
+    },
+    "declared:div>svg>g>path[1][2][0]": {
+      "hints": [
+        "animation-name:flow-dash"
+      ],
+      "temporal": {
+        "candidate": "strong",
+        "kind": "css-animation",
+        "trigger": "load",
+        "animationName": "flow-dash",
+        "durationMs": 1200,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterationCount": "infinite",
+        "signals": [
+          "animation-name:flow-dash"
+        ],
+        "reason": "named CSS animation flow-dash with 1200ms duration"
+      },
+      "startState": {
+        "opacity": 1,
+        "transform": "none",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "inline"
+      },
+      "text": null
+    },
+    "declared:span.size-1.5.shrink-0": {
+      "hints": [
+        "animation-name:pulse"
+      ],
+      "temporal": {
+        "candidate": "strong",
+        "kind": "css-animation",
+        "trigger": "load",
+        "animationName": "pulse",
+        "durationMs": 2000,
+        "delayMs": 0,
+        "easing": "cubic-bezier(0.4, 0, 0.6, 1)",
+        "iterationCount": "infinite",
+        "signals": [
+          "animation-name:pulse"
+        ],
+        "reason": "named CSS animation pulse with 2000ms duration"
+      },
+      "startState": {
+        "opacity": 1,
+        "transform": "none",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "block"
+      },
+      "text": null
+    },
+    "declared:div>div>svg>path[1][2][0]": {
+      "hints": [
+        "animation-name:flow-dash"
+      ],
+      "temporal": {
+        "candidate": "strong",
+        "kind": "css-animation",
+        "trigger": "load",
+        "animationName": "flow-dash",
+        "durationMs": 1200,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterationCount": "infinite",
+        "signals": [
+          "animation-name:flow-dash"
+        ],
+        "reason": "named CSS animation flow-dash with 1200ms duration"
+      },
+      "startState": {
+        "opacity": 1,
+        "transform": "none",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "inline"
+      },
+      "text": null
+    },
+    "declared:div>div>svg>circle[4][2][0]": {
+      "hints": [
+        "transition-from-start-state"
+      ],
+      "temporal": {
+        "candidate": "weak",
+        "mechanism": "css-transition",
+        "durationMs": 500,
+        "delayMs": 0,
+        "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+        "signals": [
+          "transition-from-start-state"
+        ]
+      },
+      "startState": {
+        "opacity": 0,
+        "transform": "matrix(0.6, 0, 0, 0.6, 0, 0)",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "inline"
+      },
+      "text": null
+    },
+    "declared:testimonials-title": {
+      "hints": [
+        "attr:data-revealed"
+      ],
+      "startState": {
+        "opacity": 1,
+        "transform": "none",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "block"
+      },
+      "text": "From the people who review the drafts."
+    },
+    "declared:span.link-arrow": {
+      "hints": [
+        "transition-from-start-state"
+      ],
+      "temporal": {
+        "candidate": "weak",
+        "mechanism": "css-transition",
+        "durationMs": 450,
+        "delayMs": 0,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1), ease",
+        "signals": [
+          "transition-from-start-state"
+        ]
+      },
+      "startState": {
+        "opacity": 0,
+        "transform": "matrix(1, 0, 0, 1, -6, 0)",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "flex"
+      },
+      "text": null
+    },
+    "declared:closing-title": {
+      "hints": [
+        "attr:data-revealed"
+      ],
+      "startState": {
+        "opacity": 1,
+        "transform": "none",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "block"
+      },
+      "text": "Your product keeps moving. Your docs can keep pace."
+    },
+    "declared:span.mb-fill.bg-[#dfe7ef]": {
+      "hints": [
+        "transition-from-start-state"
+      ],
+      "temporal": {
+        "candidate": "weak",
+        "mechanism": "css-transition",
+        "durationMs": 600,
+        "delayMs": 0,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)",
+        "signals": [
+          "transition-from-start-state"
+        ]
+      },
+      "startState": {
+        "opacity": 1,
+        "transform": "matrix(0, 0, 0, 0, 0, 0)",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "block"
+      },
+      "text": null
+    },
+    "declared:div.cursor-root": {
+      "hints": [
+        "data-state",
+        "transition-from-start-state"
+      ],
+      "temporal": {
+        "candidate": "weak",
+        "mechanism": "css-transition",
+        "durationMs": 300,
+        "delayMs": 0,
+        "easing": "ease",
+        "signals": [
+          "transition-from-start-state"
+        ]
+      },
+      "startState": {
+        "opacity": 0,
+        "transform": "none",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "block"
+      },
+      "text": "Try it"
+    },
+    "declared:div.cursor-ring": {
+      "hints": [
+        "will-change:transform"
+      ],
+      "startState": {
+        "opacity": 1,
+        "transform": "none",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "block"
+      },
+      "text": null
+    },
+    "declared:div.cursor-dot": {
+      "hints": [
+        "will-change:transform"
+      ],
+      "startState": {
+        "opacity": 1,
+        "transform": "none",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "block"
+      },
+      "text": null
+    },
+    "declared:div.cursor-label": {
+      "hints": [
+        "will-change:transform"
+      ],
+      "startState": {
+        "opacity": 1,
+        "transform": "none",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "block"
+      },
+      "text": "Try it"
+    },
+    "declared:div.cursor-label-inner": {
+      "hints": [
+        "transition-from-start-state"
+      ],
+      "temporal": {
+        "candidate": "weak",
+        "mechanism": "css-transition",
+        "durationMs": 350,
+        "delayMs": 0,
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1), ease",
+        "signals": [
+          "transition-from-start-state"
+        ]
+      },
+      "startState": {
+        "opacity": 0,
+        "transform": "matrix(0.6, 0, 0, 0.6, 0, 0)",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "inline-flex"
+      },
+      "text": "Try it"
+    },
+    "declared:html>body>a[3][1]": {
+      "hints": [
+        "will-change:transform"
+      ],
+      "startState": {
+        "opacity": 1,
+        "transform": "none",
+        "filter": "none",
+        "visibility": "visible",
+        "display": "block"
+      },
+      "text": null
+    }
+  }
+}

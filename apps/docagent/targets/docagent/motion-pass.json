@@ -1,0 +1,234 @@
+{
+  "schema": "pingfusi/motion-pass@1",
+  "at": "2026-12-02T09:39:49.260Z",
+  "target": "docagent",
+  "ok": true,
+  "doc": {
+    "file": "targets/docagent/motion-doc.json",
+    "sha256_16": "38e99686e75df7f5"
+  },
+  "tracks": {
+    "total": 63,
+    "cssInherited": 20,
+    "playersApplied": 23,
+    "skipped": 20
+  },
+  "ownerProbe": {
+    "mode": "unavailable",
+    "reason": "owner probe could not watch 5 element(s) beyond 5 viewport group(s) (first: main>section:nth-of-type(6)>div>div>div:nth-of-type(2)) — apply items separately or narrow their scopes",
+    "changed": [],
+    "elements": 0
+  },
+  "replay": {
+    "file": "targets/docagent/clone/motion-replay.js",
+    "sha256_16": "ccd7a95d86c3c59e",
+    "bytes": 404117,
+    "scriptTag": "inserted",
+    "tracks": 23
+  },
+  "items": {
+    "schema": "pingfusi/motion-items@2",
+    "ids": [
+      "pass-css-b871d4df",
+      "pass-css-79eb0f90",
+      "pass-css-758d3021",
+      "pass-css-b6e9c6ff",
+      "pass-css-2f80dabb",
+      "pass-css-fef77d8d",
+      "pass-css-08b71654",
+      "pass-css-01db178b",
+      "pass-css-b2365b14",
+      "pass-css-aaac44bc",
+      "pass-css-959c914b",
+      "pass-css-0965fdcc",
+      "pass-css-2df62782",
+      "pass-css-e90e7549",
+      "pass-css-a778976a",
+      "pass-css-8658ba03",
+      "pass-waapi-389f035a",
+      "pass-waapi-8b78f83f",
+      "pass-waapi-456b205c",
+      "pass-waapi-fa768c1e",
+      "pass-waapi-1c26ca8f",
+      "pass-sampled-5cbb019d",
+      "pass-sampled-c75cdf6c",
+      "pass-sampled-37d819b3",
+      "pass-sampled-ef1d121f",
+      "pass-sampled-7caa6fba",
+      "pass-sampled-d5dd735b",
+      "pass-sampled-83c03606",
+      "pass-sampled-cffdfcfb",
+      "pass-sampled-c03e7c2b",
+      "pass-sampled-e98c1f34",
+      "pass-sampled-116a2a5f",
+      "pass-sampled-86218c39",
+      "pass-sampled-f00d1774",
+      "pass-sampled-edaea5be",
+      "pass-sampled-d143e7c2",
+      "pass-sampled-7209a6cb",
+      "pass-sampled-443e8c55",
+      "pass-waapi-cf15e721",
+      "pass-waapi-fdba0be9",
+      "pass-waapi-f72d19b1",
+      "pass-waapi-5a4d345e",
+      "pass-waapi-fbb042db",
+      "pass-waapi-85feebba",
+      "pass-waapi-bc603cf5",
+      "pass-waapi-1e30d70f",
+      "pass-waapi-3d3b6133",
+      "pass-waapi-46e5716f",
+      "pass-waapi-aefbd45f",
+      "pass-sampled-fc3a9d12",
+      "pass-sampled-6dc784e7",
+      "pass-sampled-0f40c250",
+      "pass-sampled-a98379a5"
+    ]
+  },
+  "assets": [],
+  "skipped": [
+    {
+      "track": "t-85935d03a1a5",
+      "selector": "div>div>div:nth-of-type(1)>div>p",
+      "tier": "introspected-waapi",
+      "reason": "view-linked — no time-based player form (receipted; the input linkage cannot be reproduced by a clock)"
+    },
+    {
+      "track": "t-95963313d223",
+      "selector": "div>div>div>div:nth-of-type(1)>span:nth-of-type(1)",
+      "tier": "introspected-waapi",
+      "reason": "view-linked — no time-based player form (receipted; the input linkage cannot be reproduced by a clock)"
+    },
+    {
+      "track": "t-9f5709c07d43",
+      "selector": "div>div>div>div:nth-of-type(1)>span:nth-of-type(2)",
+      "tier": "introspected-waapi",
+      "reason": "view-linked — no time-based player form (receipted; the input linkage cannot be reproduced by a clock)"
+    },
+    {
+      "track": "t-2313ff0518a1",
+      "selector": "div:nth-of-type(2)>div:nth-of-type(2)>div>span:nth-of-type(2)>span:nth-of-type(1)",
+      "tier": "introspected-waapi",
+      "reason": "view-linked — no time-based player form (receipted; the input linkage cannot be reproduced by a clock)"
+    },
+    {
+      "track": "t-19cd334d14be",
+      "selector": "div:nth-of-type(2)>div:nth-of-type(2)>div>span:nth-of-type(2)>span:nth-of-type(2)",
+      "tier": "introspected-waapi",
+      "reason": "view-linked — no time-based player form (receipted; the input linkage cannot be reproduced by a clock)"
+    },
+    {
+      "track": "t-238de69c2646",
+      "selector": "div>div>div:nth-of-type(2)>div:nth-of-type(2)>p:nth-of-type(3)",
+      "tier": "introspected-waapi",
+      "reason": "view-linked — no time-based player form (receipted; the input linkage cannot be reproduced by a clock)"
+    },
+    {
+      "track": "t-af8d2ec2ac02",
+      "selector": "div>div>div:nth-of-type(2)>div>span",
+      "tier": "introspected-waapi",
+      "reason": "view-linked — no time-based player form (receipted; the input linkage cannot be reproduced by a clock)"
+    },
+    {
+      "track": "t-695d22ad610f",
+      "selector": "div>div:nth-of-type(2)>div>div>p",
+      "tier": "introspected-waapi",
+      "reason": "view-linked — no time-based player form (receipted; the input linkage cannot be reproduced by a clock)"
+    },
+    {
+      "track": "t-3abcdef71d0a",
+      "selector": "div>div:nth-of-type(2)>div>div>span",
+      "tier": "introspected-waapi",
+      "reason": "view-linked — no time-based player form (receipted; the input linkage cannot be reproduced by a clock)"
+    },
+    {
+      "track": "t-e71ce5a2edba",
+      "selector": "div>div>div>div:nth-of-type(2)>p:nth-of-type(2)",
+      "tier": "introspected-waapi",
+      "reason": "view-linked — no time-based player form (receipted; the input linkage cannot be reproduced by a clock)"
+    },
+    {
+      "track": "t-10b9c5e3915f",
+      "selector": "div>div>div>div:nth-of-type(2)>p:nth-of-type(3)",
+      "tier": "introspected-waapi",
+      "reason": "view-linked — no time-based player form (receipted; the input linkage cannot be reproduced by a clock)"
+    },
+    {
+      "track": "t-7704997b7298",
+      "selector": "span>span>span:nth-of-type(1)>span:nth-of-type(2)>span:nth-of-type(2)",
+      "tier": "sampled",
+      "reason": "ongoing motion with no periodic fit — a clip that stops is a fabricated ending; sample longer so the marquee class can win, or the element stays static in the draft"
+    },
+    {
+      "track": "t-0101d65a896b",
+      "selector": "div>div:nth-of-type(2)>div>div:nth-of-type(2)>div:nth-of-type(2)",
+      "tier": "sampled",
+      "reason": "ongoing motion with no periodic fit — a clip that stops is a fabricated ending; sample longer so the marquee class can win, or the element stays static in the draft"
+    },
+    {
+      "track": "t-5a69a08ace7c",
+      "selector": "div>div:nth-of-type(2)>div>svg>g:nth-of-type(3)",
+      "tier": "sampled",
+      "reason": "ongoing motion with no periodic fit — a clip that stops is a fabricated ending; sample longer so the marquee class can win, or the element stays static in the draft"
+    },
+    {
+      "track": "t-e74e7a4354fa",
+      "selector": "div>div:nth-of-type(2)>div>svg>g:nth-of-type(3)",
+      "tier": "sampled",
+      "reason": "ongoing motion with no periodic fit — a clip that stops is a fabricated ending; sample longer so the marquee class can win, or the element stays static in the draft"
+    },
+    {
+      "track": "t-e476078576b5",
+      "selector": "div>div:nth-of-type(2)>div>svg>g:nth-of-type(4)",
+      "tier": "sampled",
+      "reason": "ongoing motion with no periodic fit — a clip that stops is a fabricated ending; sample longer so the marquee class can win, or the element stays static in the draft"
+    },
+    {
+      "track": "t-51d56dd3140e",
+      "selector": "div>div:nth-of-type(2)>div>svg>g:nth-of-type(4)",
+      "tier": "sampled",
+      "reason": "ongoing motion with no periodic fit — a clip that stops is a fabricated ending; sample longer so the marquee class can win, or the element stays static in the draft"
+    },
+    {
+      "track": "t-e983fbc68387",
+      "selector": "div>div:nth-of-type(2)>div>svg>g:nth-of-type(5)",
+      "tier": "sampled",
+      "reason": "ongoing motion with no periodic fit — a clip that stops is a fabricated ending; sample longer so the marquee class can win, or the element stays static in the draft"
+    },
+    {
+      "track": "t-3b34dd02ee5c",
+      "selector": "div>div:nth-of-type(2)>div>svg>g:nth-of-type(6)",
+      "tier": "sampled",
+      "reason": "ongoing motion with no periodic fit — a clip that stops is a fabricated ending; sample longer so the marquee class can win, or the element stays static in the draft"
+    },
+    {
+      "track": "t-4be6683ef96c",
+      "selector": "div>div:nth-of-type(2)>div>div:nth-of-type(2)>div:nth-of-type(1)",
+      "tier": "sampled",
+      "reason": "the captured CSS already animates transform on this element — a player would stack a second writer (css-inherited wins)"
+    }
+  ],
+  "warnings": [
+    "introspected-waapi track on div>div>div:nth-of-type(1)>div>p is view-linked — skipped (no time-based player form)",
+    "introspected-waapi track on div>div>div>div:nth-of-type(1)>span:nth-of-type(1) is view-linked — skipped (no time-based player form)",
+    "introspected-waapi track on div>div>div>div:nth-of-type(1)>span:nth-of-type(2) is view-linked — skipped (no time-based player form)",
+    "introspected-waapi track on div:nth-of-type(2)>div:nth-of-type(2)>div>span:nth-of-type(2)>span:nth-of-type(1) is view-linked — skipped (no time-based player form)",
+    "introspected-waapi track on div:nth-of-type(2)>div:nth-of-type(2)>div>span:nth-of-type(2)>span:nth-of-type(2) is view-linked — skipped (no time-based player form)",
+    "introspected-waapi track on div>div>div:nth-of-type(2)>div:nth-of-type(2)>p:nth-of-type(3) is view-linked — skipped (no time-based player form)",
+    "introspected-waapi track on div>div>div:nth-of-type(2)>div>span is view-linked — skipped (no time-based player form)",
+    "introspected-waapi track on div>div:nth-of-type(2)>div>div>p is view-linked — skipped (no time-based player form)",
+    "introspected-waapi track on div>div:nth-of-type(2)>div>div>span is view-linked — skipped (no time-based player form)",
+    "introspected-waapi track on div>div>div>div:nth-of-type(2)>p:nth-of-type(2) is view-linked — skipped (no time-based player form)",
+    "introspected-waapi track on div>div>div>div:nth-of-type(2)>p:nth-of-type(3) is view-linked — skipped (no time-based player form)",
+    "span>span>span:nth-of-type(1)>span:nth-of-type(2)>span:nth-of-type(2) transform: ongoing motion with no periodic fit — skipped (a one-shot clip would freeze mid-motion; re-sample with more --frames)",
+    "div>div:nth-of-type(2)>div>div:nth-of-type(2)>div:nth-of-type(2) transform: ongoing motion with no periodic fit — skipped (a one-shot clip would freeze mid-motion; re-sample with more --frames)",
+    "div>div:nth-of-type(2)>div>svg>g:nth-of-type(3) transform: ongoing motion with no periodic fit — skipped (a one-shot clip would freeze mid-motion; re-sample with more --frames)",
+    "div>div:nth-of-type(2)>div>svg>g:nth-of-type(3) opacity: ongoing motion with no periodic fit — skipped (a one-shot clip would freeze mid-motion; re-sample with more --frames)",
+    "div>div:nth-of-type(2)>div>svg>g:nth-of-type(4) transform: ongoing motion with no periodic fit — skipped (a one-shot clip would freeze mid-motion; re-sample with more --frames)",
+    "div>div:nth-of-type(2)>div>svg>g:nth-of-type(4) opacity: ongoing motion with no periodic fit — skipped (a one-shot clip would freeze mid-motion; re-sample with more --frames)",
+    "div>div:nth-of-type(2)>div>svg>g:nth-of-type(5) opacity: ongoing motion with no periodic fit — skipped (a one-shot clip would freeze mid-motion; re-sample with more --frames)",
+    "div>div:nth-of-type(2)>div>svg>g:nth-of-type(6) opacity: ongoing motion with no periodic fit — skipped (a one-shot clip would freeze mid-motion; re-sample with more --frames)",
+    "div>div:nth-of-type(2)>div>div:nth-of-type(2)>div:nth-of-type(1) transform: captured CSS already animates it — sampled player skipped",
+    "owner probe unavailable (owner probe could not watch 5 element(s) beyond 5 viewport group(s) (first: main>section:nth-of-type(6)>div>div>div:nth-of-type(2)) — apply items separately or narrow their scopes) — players applied with ownership UNVERIFIED (receipted)"
+  ],
+  "summary": "63 track(s), 20 css-inherited, 23 player-applied, 20 skipped, 21 warning(s) — receipts and warnings only; motion never fails a build"
+}

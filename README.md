@@ -26,6 +26,7 @@ npm run dev -- onda kerning  # 只同时启动指定站点
 npm run dev:aster        # Aster 订阅页模板
 npm run dev:blackplus    # 单独启动一个站点
 npm run dev:crema        # Crema 点单落地页
+npm run dev:docagent      # DocAgent 文档落地页
 npm run dev:fieldhand
 npm run dev:flowcraft
 npm run dev:kerning
@@ -42,6 +43,7 @@ npm run dev:quayside
 | Aster | `@templates/aster` | 随机端口 3100–3200（见启动日志） | `apps/aster/dist/` |
 | Black Plus | `@templates/blackplus` | 随机端口 3100–3200（见启动日志） | `apps/blackplus/dist/` |
 | Crema | `@templates/crema` | 随机端口 3100–3200（见启动日志） | `apps/crema/dist/` |
+| DocAgent | `@templates/docagent` | 随机端口 3100–3200（见启动日志） | `apps/docagent/dist/` |
 | Fieldhand | `@templates/fieldhand` | 随机端口 3100–3200（见启动日志） | `apps/fieldhand/dist/` |
 | FlowCraft | `@templates/flowcraft` | 随机端口 3100–3200（见启动日志） | `apps/flowcraft/dist/` |
 | Kerning | `@templates/kerning` | 随机端口 3100–3200（见启动日志） | `apps/kerning/dist/` |
